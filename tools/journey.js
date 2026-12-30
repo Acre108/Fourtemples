@@ -1,9 +1,18 @@
 // Journey planner. Used by the build checks and copied into the page unchanged.
-const planJourney=(NET,from,to,o)=>{const{mode='wagon',winter=false,by='any',via=[]}=o||{},SP=NET.speeds[mode],T=NET.terrain;
- if(via.length){const stops=[from,...via,to],legs=stops.slice(1).map((b,i)=>planJourney(NET,stops[i],b,{mode,winter,by}));if(legs.some(l=>!l))return null;return{days:legs.reduce((s,l)=>s+l.days,0),km:legs.reduce((s,l)=>s+l.km,0),seaKm:legs.reduce((s,l)=>s+l.seaKm,0),edges:legs.flatMap(l=>l.edges),nodes:legs.flatMap(l=>l.nodes)}}
+const planJourney=(NET,from,to,o)=>{const{mode='wagon',winter=false,by='any',via=[],ship='medium'}=o||{},SP=NET.speeds[mode],T=NET.terrain;
+ if(via.length){const stops=[from,...via,to],legs=stops.slice(1).map((b,i)=>planJourney(NET,stops[i],b,{mode,winter,by,ship}));if(legs.some(l=>!l))return null;return{days:legs.reduce((s,l)=>s+l.days,0),km:legs.reduce((s,l)=>s+l.km,0),seaKm:legs.reduce((s,l)=>s+l.seaKm,0),edges:legs.flatMap(l=>l.edges),nodes:legs.flatMap(l=>l.nodes)}}
  const s=NET.places[from].n,t=NET.places[to].n,adj=NET.adj||(NET.adj=NET.nodes.map(()=>[]),NET.edges.forEach((e,i)=>{NET.adj[e.a].push([e.b,i]);NET.adj[e.b].push([e.a,i])}),NET.adj);
- const cost=(e,u)=>{const sea=e.t=='S'||e.t=='O';if(e.t=='E')return by=='land'?Infinity:NET.nodes[u].sea?0:SP.embark;if(sea)return by=='land'||(winter&&e.t=='O')?Infinity:e.km/SP[e.t]*(winter?T.winterSea:1);if(by=='sea')return e.km/SP[e.t]*50;return e.km/SP[e.t]*(1+T.hillSlowdown*e.h)*(winter?T.winterLand+T.winterHills*(e.clear?0:e.h):1)};
+ const Z=NET.ships,isBar=n=>Z.bars.includes(NET.nodes[n].id);
+ const cost=(e,u)=>{const sea=e.t=='S'||e.t=='O';if(e.t=='E')return by=='land'||(ship=='large'&&Z.landings.includes(e.port))?Infinity:NET.nodes[u].sea?0:SP.embark;if(sea){if(by=='land'||(winter&&e.t=='O')||(ship!='small'&&(isBar(e.a)||isBar(e.b))))return Infinity;return e.km/SP[e.t]*(winter?T.winterSea:1)+(isBar(e.a+e.b-u)?winter?T.barWinter:T.barTide:0)}if(by=='ship')return Infinity;if(by=='sea')return e.km/SP[e.t]*50;return e.km/SP[e.t]*(1+T.hillSlowdown*e.h)*(winter?T.winterLand+T.winterHills*(e.clear?0:e.h):1)};
  const d=NET.nodes.map(()=>Infinity),pv=[],done=[];d[s]=0;for(;;){let u=-1;d.forEach((v,i)=>{if(!done[i]&&v<Infinity&&(u<0||v<d[u]))u=i});if(u<0||u==t)break;done[u]=1;for(const[v,i]of adj[u]){const c=d[u]+cost(NET.edges[i],u);if(c<d[v]){d[v]=c;pv[v]=[u,i]}}}
  if(d[t]==Infinity)return null;const edges=[],nodes=[t];for(let u=t;u!=s;u=pv[u][0]){edges.unshift(pv[u][1]);nodes.unshift(pv[u][0])}
  const km=edges.reduce((a,i)=>a+(NET.edges[i].km||0),0),seaKm=edges.reduce((a,i)=>a+('SO'.includes(NET.edges[i].t)?NET.edges[i].km:0),0);return{days:d[t],km,seaKm,edges,nodes}};
-if(typeof module!='undefined')module.exports=planJourney;
+// By ship: the road to a harbour close by, one voyage, and the road from a harbour close to the other end. Null when no ship of this size can sail it.
+const planShip=(NET,from,to,o)=>{const ports=[...new Set(NET.edges.filter(e=>e.t=='E').map(e=>e.port))],none={days:0,km:0,seaKm:0,edges:[],nodes:[]};
+ const near=x=>{if(ports.includes(x))return[[x,none]];const l=ports.map(i=>[i,planJourney(NET,x,i,{...o,by:'land'})]).filter(a=>a[1]).sort((a,b)=>a[1].days-b[1].days);return l.filter(a=>a[1].days<=l[0][1].days+8)};
+ const back=j=>({...j,edges:[...j.edges].reverse(),nodes:[...j.nodes].reverse()});let best=null;for(const[p,a]of near(from))for(const[q,b]of near(to)){if(p==q)continue;const s=planJourney(NET,p,q,{...o,by:'ship',via:[]});if(!s)continue;const days=a.days+s.days+b.days;if(!best||days<best.days){const z=back(b);best={days,km:a.km+s.km+b.km,seaKm:s.seaKm,edges:[...a.edges,...s.edges,...z.edges],nodes:[...a.nodes,...s.nodes,...z.nodes],ports:[p,q]}}}return best};
+// Why no ship of this size can sail there now, as a reason that ends a sentence, or null when one can.
+const noShip=(NET,from,to,o)=>{if(planShip(NET,from,to,o))return null;const can=x=>planShip(NET,from,to,{...o,...x});if(!can({ship:'small',winter:false}))return'no sea lane joins them';
+ if(o.winter&&can({winter:false}))return'winter ice closes the outer sea lanes'+(o.ship!='small'&&can({ship:'small'})?', and the Zarrine Bar is too shallow for a ship this size':'');
+ if(can({ship:'medium'}))return'the harbour there is too shallow for a ship this size';return can({ship:'small'})?'the water is too shallow for a ship this size':'ice and shallow water close every way'};
+if(typeof module!='undefined'){module.exports=planJourney;planJourney.ship=planShip;planJourney.noShip=noShip}

@@ -1,6 +1,6 @@
 # Four Temples geography improvement plan
 
-**Status** — Agreed 30 December 2026. Stages 1 to 5 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
+**Status** — Agreed 30 December 2026. Stages 1 to 6 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
 
 Start with the local inconsistencies players can see, then the coasts, which shape the politics. Build the full elevation layer next, and use it to refine the climate. The food and trade reviews need only Stage 1, so they can run at any point after it and be confirmed at the end.
 
@@ -149,7 +149,7 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 ## Stage 6 — Refine elevation, coasts and navigation
 
-**Next, after Stages 5A and 5B.** Use the completed terrain, climate and trade work to check where rivers meet the sea and how ships reach each harbour. Start with the measurements below and repeat them against the current build before editing. The proposed dimensions are design options, not canon.
+**After Stages 5A and 5B.** Use the completed terrain, climate and trade work to check where rivers meet the sea and how ships reach each harbour. Start with the measurements below and repeat them against the current build before editing. The proposed dimensions are design options, not canon.
 
 ### Order of work
 
@@ -163,30 +163,49 @@ Then take the river mouths (6C), the northern valleys and mountain approaches (6
 
 ### 6A. Correct the Emberneck
 
-- [ ] Measure the shortest coast-to-coast crossing near (674,847). The review found roughly 21 km of land here. The marker at (666,858) is on wider ground, while the Aurenne sheet describes a crossing only a few kilometres wide.
-- [ ] Move the landmark to the constriction and classify it as an isthmus. Keep the existing coastline and revise the description to match the measured width. Consider a 5–10 km neck only if a tighter crossing turns out to matter between Aurenne and Qareth. Check the two customs posts, the route to Dervanah and the border before choosing. Flag any territorial change separately.
-- [ ] Reconcile the relative height of about 8 at the old marker with the target of 3 in `data/elevation.json`. Replace the pass-height exemption in `tools/check-elevation.js` with checks for a continuous land crossing, width and elevation at the agreed site.
+- [x] Measure the shortest coast-to-coast crossing near (674,847). The review found roughly 21 km of land here. The marker at (666,858) is on wider ground, while the Aurenne sheet describes a crossing only a few kilometres wide.
+- [x] Move the landmark to the constriction and classify it as an isthmus. Keep the existing coastline and revise the description to match the measured width. Consider a 5–10 km neck only if a tighter crossing turns out to matter between Aurenne and Qareth. Check the two customs posts, the route to Dervanah and the border before choosing. Flag any territorial change separately.
+- [x] Reconcile the relative height of about 8 at the old marker with the target of 3 in `data/elevation.json`. Replace the pass-height exemption in `tools/check-elevation.js` with checks for a continuous land crossing, width and elevation at the agreed site.
 
 ### 6B. Review drainage and mountain approaches
 
-- [ ] Rank the 36 areas the model automatically filled by extent and depth. Start near (313,443), (428,278), (631,260) and (642,589). Compare the original terrain with the adjusted surface and trace each outlet. Keep justified corrections. Where the terrain supports a marsh, lake or valley, show it and explain how it drains.
-- [ ] Plot road heights on both sides of Ashpeak Pass and the Garrow Gap. Check long level sections against the surrounding slopes. Treat the Pilgrim Pass as a gateway into a climbing valley and inspect the Marzan and Goat Door tracks separately from the main roads.
-- [ ] Add secondary spurs, foothills and erosion where they explain a watershed, settlement or route. Prioritise the Kingswall, Shieldback, Hallowmere and Mount Aurel. Preserve the White Floor’s closed basin and the Glass Sea’s outlet.
+- [x] Rank the 36 areas the model automatically filled by extent and depth. Start near (313,443), (428,278), (631,260) and (642,589). Compare the original terrain with the adjusted surface and trace each outlet. Keep justified corrections. Where the terrain supports a marsh, lake or valley, show it and explain how it drains.
+- [x] Plot road heights on both sides of Ashpeak Pass and the Garrow Gap. Check long level sections against the surrounding slopes. Treat the Pilgrim Pass as a gateway into a climbing valley and inspect the Marzan and Goat Door tracks separately from the main roads.
+- [x] Add secondary spurs, foothills and erosion where they explain a watershed, settlement or route. Prioritise the Kingswall, Shieldback, Hallowmere and Mount Aurel. Preserve the White Floor’s closed basin and the Glass Sea’s outlet.
 
 ### 6C. Connect rivers and relief to the shoreline
 
-- [ ] Inspect the Selath, Tarsin, Wethern, Tamber, Belka and Strela mouths. Use slope, sediment supply, waves and tides to decide where estuaries, deltas, bars or tidal creeks belong. Check nearby ports and settlements against the revised shore.
-- [ ] Distinguish the glacial inlets and exposed shores of Avastria and Fell, Garrow’s rocky headlands, the farming coasts of Carrick and Velmont, Aurenne’s volcanic bays and Brannoch’s cliffs. Follow the transition from Qareth’s dry headlands through Mirevale’s mudflats to Oriel’s floodplains and Saffrane’s rocky north.
-- [ ] Add broad depth classes for tidal shallows, ordinary coastal water and deep passages in `data/coasts.json`. Use the same boundaries in the world map, atlas and route checks. Verify that each anchorage has a usable approach.
+- [x] Inspect the Selath, Tarsin, Wethern, Tamber, Belka and Strela mouths. Use slope, sediment supply, waves and tides to decide where estuaries, deltas, bars or tidal creeks belong. Check nearby ports and settlements against the revised shore.
+- [x] Distinguish the glacial inlets and exposed shores of Avastria and Fell, Garrow’s rocky headlands, the farming coasts of Carrick and Velmont, Aurenne’s volcanic bays and Brannoch’s cliffs. Follow the transition from Qareth’s dry headlands through Mirevale’s mudflats to Oriel’s floodplains and Saffrane’s rocky north.
+- [x] Add broad depth classes for tidal shallows, ordinary coastal water and deep passages in `data/coasts.json`. Use the same boundaries in the world map, atlas and route checks. Verify that each anchorage has a usable approach.
 
 ### 6D. Test the maritime chokepoints
 
-- [ ] **Saltgate.** The nearest mapped lane passes about 9 km from Compline. Test the full width of navigable water across the 14 km strait. Compare moving the deep channel closer to the fort with using patrol boats, signals and Patience Bay to enforce tolls. Draw the point where guard boats intercept ships and the limit of safe water for a laden ship. Preserve a plausible shallow crossing for fishing boats.
-- [ ] **Qareth and Mirevale.** Give the planner shallow, ordinary and deep-draught vessel options. Restrict the Zarrine Bar to shallow vessels under suitable conditions. Route larger ships through the Salt Channels and apply winter closures to the outer passage. Keep the rules simple enough to explain on the map.
-- [ ] **Route tests.** Compare Swordhaven to Qareth by the direct crossing (about 1,750 km) and around Mirevale (about 3,350 km). Test each vessel class in summer and winter. When no sea passage exists, report that explicitly and present any overland alternative separately.
-- [ ] **Other approaches.** Confirm the Caltrops still explain Brannoch’s dependence on Swordhaven. Keep a risky but possible landing at the Western Temple and check the northern harbours against the winter ice.
+- [x] **Saltgate.** The nearest mapped lane passes about 9 km from Compline. Test the full width of navigable water across the 14 km strait. Compare moving the deep channel closer to the fort with using patrol boats, signals and Patience Bay to enforce tolls. Draw the point where guard boats intercept ships and the limit of safe water for a laden ship. Preserve a plausible shallow crossing for fishing boats.
+- [x] **Qareth and Mirevale.** Give the planner shallow, ordinary and deep-draught vessel options. Restrict the Zarrine Bar to shallow vessels under suitable conditions. Route larger ships through the Salt Channels and apply winter closures to the outer passage. Keep the rules simple enough to explain on the map.
+- [x] **Route tests.** Compare Swordhaven to Qareth by the direct crossing (about 1,750 km) and around Mirevale (about 3,350 km). Test each vessel class in summer and winter. When no sea passage exists, report that explicitly and present any overland alternative separately.
+- [x] **Other approaches.** Confirm the Caltrops still explain Brannoch’s dependence on Swordhaven. Keep a risky but possible landing at the Western Temple and check the northern harbours against the winter ice.
 
 **Complete when** the Emberneck’s description and dimensions agree, the largest terrain corrections have recorded explanations, and the same coastal features govern both the drawings and the planner. Rebuild both maps, rerun the sheet, geography, elevation, climate and economy checks, and compare all 18 trade itineraries with Stage 5B. Record any changes to access, travel times, tolls, borders or yields before Stage 7.
+
+**Done, 30 December 2026.** Coastline, borders, provinces, yields, rivers and all 18 trade itineraries are the same as in Stage 5B. What was measured and decided:
+
+- **Emberneck.** 21.3 km from sea to sea at (673.7,847.5), height about 9. It is now an isthmus on both sheets, and the width, height and lack of any other land route are checked. A strip about 17 km deep on the neck belongs to neither realm. It is a gap left by the drawn borders, reported here and not changed.
+- **Ship sizes.** Small, ordinary and large. Only small ships cross the Zarrine Bar, waiting a day for the tide, or ten days for calm weather in winter. Large ships cannot use Pilotsgate, Skerrow or the two landings on the contested strip. The planner uses an ordinary ship unless told otherwise.
+
+  | Swordhaven to Qareth | Spring to autumn | Winter |
+  |---|---|---|
+  | Small ship | 1,761 km, 25 days | 1,761 km, 41 days |
+  | Ordinary or large ship | 3,354 km, 52 days | No sea route |
+  | By road | 896 km, 46 days | 896 km, 61 days |
+
+- **Saltgate.** Safe water is 10.5 km wide at the toll line and its far edge is 13 km from Compline. The channel stays where it is and guard boats close the gap. The sands beyond the line still let fishing boats over.
+- **Hollows.** 16 entries in `data/elevation.json` explain every filled area of 300 squares or more, or 4 or more deep. Four became named wet ground: the Blatina, the Torfyana, the Rozlivy and the Namdasht. The rest are level plain, flood meadow or old lake bed.
+- **Passes.** Ashpeak Pass drops from 35 to 22 within about 25 km and then crosses the level heath of northern Dunmere, so the long flat section is real. The Garrow Gap falls from 32 to 14 on the Garrow side and to 26 on the Holt side, because Holt stands on the high plain. The Pilgrim Pass climbs steadily from 29 to 58. The Marzan track climbed 11 above its own pass, so its side valley has been cut lower. The Goat Door needed no change.
+- **Relief.** Spurs now follow the watersheds round every range, and Mount Aurel has ribs and gullies.
+- **River mouths.** Selath: delta. Tarsin: tidal creeks. Wethern: estuary with a bar. Tamber: short estuary. Belka: glacial inlet. Strela: gravel fan. They are drawn over the existing coast.
+- **Anchorages.** Vigil Bay and Elbow Bay were shut in by their own shoals. Both now have a channel.
+- **Other approaches.** The Caltrops and cliffs still rule out a harbour for Brannoch. An ordinary ship can land at the Western Temple and a large one cannot. The northern harbours close in winter.
 
 ## Stage 7 — Final review
 

@@ -4,7 +4,7 @@
   "army": {"name": "Army", "H": 20, "R": 17, "T": 12, "S": 60, "O": 25, "embark": 10},
   "wagon": {"name": "Merchant wagons", "H": 25, "R": 20, "T": 10, "S": 90, "O": 45, "embark": 4},
   "courier": {"name": "Courier", "H": 80, "R": 60, "T": 35, "S": 120, "O": 70, "embark": 1}},
- "terrain": {"bends": 1.15, "seaBends": 1.05, "hillSlowdown": 0.8, "winterLand": 1.3, "winterHills": 1.2, "winterSea": 1.4, "seasonDays": 90},
+ "terrain": {"bends": 1.15, "seaBends": 1.05, "hillSlowdown": 0.8, "winterLand": 1.3, "winterHills": 1.2, "winterSea": 1.4, "seasonDays":90,"barTide":1,"barWinter":10},
  "places": {
   "nt": ["Northern Temple", 500, 190], "wt": ["Western Temple", 190, 500], "st": ["Southern Temple", 500, 810],
   "iro": ["Ironford", 154.2, 378.2], "salt": ["Saltgate", 303.8, 816.2], "ash": ["Ashpeak", 723.8, 378.8], "fell": ["The Fell Commune", 633.8, 116.2],
@@ -16,17 +16,22 @@
   "avap": ["Avastria east harbour", 806, 232], "fellp": ["Fell harbour", 690, 105], "carp": ["Carrick harbour", 146, 648], "wtp": ["Temple landing", 172, 497],
   "salp": ["Matins Quay", 315, 823], "irop": ["Slagstaithe", 147, 387],
   "cstr": ["Carrick strip landing", 158, 706], "astr": ["Aurenne strip landing", 236, 789]},
- "seaPoints": {"nar": ["The Narrows", 343, 821], "cha": ["The Mirevale channels", 834, 729], "bar": ["The Zarrine Bar", 783, 798], "rnd": ["The way round Mirevale", 938, 700]},
+ "seaPoints": {"nar": ["The Narrows", 343, 821], "cha": ["The Mirevale channels", 834, 729], "bar":["The Zarrine Bar",783,798],"off":["Off the Zarrine Bar",785,813], "rnd": ["The way round Mirevale", 938, 700]},
  "land": [
   ["nt","np","H"],["ava","nt","H"],["np","kess","H"],["ava","em","H"],["nt","wm","H"],["kess","dun","H"],["dun","cal","H"],["cal","hg","H"],["hg","por","H"],["por","pp","H"],["pp","hal","R"],["cal","bra","H"],["bra","st","H"],["st","aur","H"],["por","vel","H"],["vel","car","H"],["car","gar","H"],["gar","wt","H"],["saf","ori","H"],["ori","qar","H"],
   ["kess","holt","R"],["holt","gg","R"],["gg","gar","R"],["holt","hp","T"],["hp","nt","T"],["hp","wm","T"],["wm","iro","R"],["wm","cf","R"],["cf","gar","R"],["iro","gar","R"],["iro","wt","R"],["car","wt","R"],["gar","por","R"],["por","car","R"],["dun","ap","R"],["ap","ash","R"],["ash","saf","R"],["em","saf","R"],["ava","fell","R"],["dun","ori","R"],["dun","qar","R"],["cal","qar","R"],["bra","qar","R"],["vel","salt","R"],
   ["cal","calp","R"],["vel","velp","R"],["aur","aurp","R"],["aur","aurs","R"],["bra","brap","R"],["mir","mirp","T"],["ori","orip","R"],["saf","safp","R"],["ava","avap","R"],["fell","fellp","T"],["car","carp","R"],["wt","wtp","T"],["cstr","astr","T"],["salt","salp","R"],["iro","irop","R"]],
  "sea": [
   ["por","calp","S"],["por","velp","S"],["por","aurp","S"],["calp","aurp","S"],["calp","velp","S"],["velp","aurp","S"],["por","nar","S"],["calp","nar","S"],["velp","nar","S"],["aurp","nar","S"],
-  ["nar","salp","S"],["nar","aurs","S"],["salp","astr","S"],["salp","carp","S"],["cstr","carp","S"],["aurs","brap","S"],["brap","bar","S"],["bar","qar","S"],["bar","rnd","O"],["rnd","orip","O"],["qar","cha","S"],["cha","mirp","S"],["cha","orip","S"],["orip","safp","S"],["carp","wtp","S"],["wtp","irop","S"],["safp","avap","O"],["avap","fellp","O"]],
+  ["nar","salp","S"],["nar","aurs","S"],["salp","astr","S"],["salp","carp","S"],["cstr","carp","S"],["aurs","brap","S"],["brap","off","S"],["off","bar","S"],["bar","qar","S"],["off","rnd","O"],["rnd","orip","O"],["qar","cha","S"],["cha","mirp","S"],["cha","orip","S"],["orip","safp","S"],["carp","wtp","S"],["wtp","irop","S"],["safp","avap","O"],["avap","fellp","O"]],
  "hazards": {"wtp": {"note": "A rocky approach, dangerous for ships.", "rocks": [[162,479],[158,484.5],[165.5,485],[169.5,489.5],[162.5,490.5],[173,498.5],[167,496.5],[171.5,504]]}},
+ "ships": {
+  "note": "Three sizes of ship, used by the planner. small crosses shallow water; medium and large do not. large also needs a deep harbour. bars = sea points in shallow water; landings = harbours too shallow for a large ship. Crossing a bar costs terrain.barTide days waiting for the tide, or terrain.barWinter days waiting for calm weather in winter. Trade routes use medium unless a route says otherwise.",
+  "small": "Small, shallow ship", "medium": "Ordinary ship", "large": "Large, deep ship",
+  "bars": ["bar"], "landings": ["cstr","astr","wtp","mirp"]
+ },
  "tolls": {"hg": "Porthaven", "pp": "Porthaven's Warden", "ap": "Ashpeak", "nar": "Saltgate", "cha": "Mirevale"},
- "notes": {"bar": "It crosses the Zarrine Bar, which only small, shallow ships can do.", "wtp": "Skerrow lies behind rocks and needs a local pilot.", "rnd": "It goes round the outside of Mirevale, which ice closes in winter."},
+ "notes": {"bar": "It crosses the Zarrine Bar at high tide, which only small, shallow ships can do. In winter they wait about ten days for calm weather.", "wtp": "Skerrow lies behind rocks and needs a local pilot.", "rnd": "It goes round the outside of Mirevale, which ice closes in winter."},
  "trade": [
   {"name": "Beef and cheese for Ordan", "path": ["vel","car","gar"], "by": "land", "who": "Velmont sells to Carrick and Garrow at one price for all.", "status": "briefing", "cargo": "Cattle on the hoof, hard cheese, salt beef", "season": "Cattle in spring and early summer, cheese all year", "wait": "A week resting the herd on the downs at Drovers' Rest"},
   {"name": "Food for Kessmark", "path": ["vel","por","cal","dun","kess"], "by": "land", "who": "Velmont sells it, and everyone knows some of it feeds Avastria. It goes round the war by Calderon and Dunmere.", "status": "route proposed", "cargo": "Cattle on the hoof, hard cheese, salt beef, and grain credit", "season": "Leaves in late spring to arrive before autumn", "wait": "About two weeks: loads change hands in Calderon and again in Dunmere, and brokers profit at both"},

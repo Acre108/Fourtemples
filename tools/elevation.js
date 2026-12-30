@@ -20,6 +20,10 @@ module.exports=()=>{
  const bump=(p,w,f)=>{const m=Math.ceil(w*3.2);for(let y=-m;y<=m;y++)for(let x=-m;x<=m;x++){const q=[p[0]+x,p[1]+y];if(q[0]<0||q[1]<0||q[0]>=N||q[1]>=N)continue;const c=cell(q);if(L.LAND[c])f(c,Math.exp(-(x*x+y*y)/(2*w*w)))}};
  for(const[x,y,s]of L.G.mtn)bump([x,y],3.6*Math.max(.7,s),(c,g)=>{R[c]+=(hyp(x-500,y-500)<150?7:19)*s*g});
  const pk=[...L.LF.volcanoes,...L.IDS.flatMap(i=>sheets[i].marks.filter(m=>m.k=='peak'))];for(const m of pk){const h=E.peaks[m.n];if(!h)continue;const b=R[cell(m.p)];bump(m.p,m.n=='Mount Aurel'?9:3.5,(c,g)=>{R[c]+=Math.max(0,h-b)*g});let top=0;bump(m.p,2,c=>top=Math.max(top,R[c]));bump(m.p,1.3,c=>top=Math.max(top,R[c]));const lift=Math.max(0,top+3-R[cell(m.p)]);if(lift)bump(m.p,1.8,(c,g)=>{R[c]+=lift*g})}
+ // foothills: spurs along the watersheds round every range, and ribs down the flanks of a volcano
+ {const V=E.spurs,near=new Float32Array(NN).fill(1e9),msk=new Float32Array(NN),lines=[...L.RIV.map(r=>r.l),...L.IDS.flatMap(i=>sheets[i].rivers.map(r=>r.pts))],m=V.full+1;for(const l of lines)for(const p of sample(l,1))for(let y=-m;y<=m;y++)for(let x=-m;x<=m;x++){const q=[p[0]+x,p[1]+y];if(q[0]<0||q[1]<0||q[0]>=N||q[1]>=N)continue;const c=cell(q),d=hyp(x,y);if(d<near[c])near[c]=d}
+  for(const[x,y]of L.G.mtn)bump([x,y],V.reach,(c,g)=>{if(g>msk[c])msk[c]=g});for(const[p,r]of[...E.passes.map(p=>[p.p,11]),...pk.map(p=>[p.p,5])])bump(p,r,(c,g)=>{msk[c]*=1-g});for(let c=0;c<NN;c++)if(msk[c]>.02){const u=Math.max(0,Math.min(1,(near[c]-V.start)/(V.full-V.start)));R[c]+=V.add*msk[c]*u*u*(3-2*u)}
+  for(const b of V.ribs){const o=pk.find(m=>m.n==b.n).p;for(let y=-b.to;y<=b.to;y++)for(let x=-b.to;x<=b.to;x++){const d=hyp(x,y);if(d<b.from||d>b.to)continue;const c=cell([o[0]+x,o[1]+y]),u=(d-b.from)/(b.to-b.from);if(L.LAND[c])R[c]=Math.max(.6,R[c]+b.add*Math.sin(Math.PI*u)*Math.cos(b.count*Math.atan2(y,x)+1.5*Math.sin(d/5)))}}}
  for(const m of L.IDS.flatMap(i=>sheets[i].marks.filter(m=>m.k=='gorge'))){bump(m.p,3.4,(c,g)=>{R[c]+=11*g})}
  for(const s of E.shelves)bump(s.p,s.r,(c,g)=>{const w=Math.min(1,g*1.25);R[c]=R[c]*(1-w)+s.h*w});
  for(const s of E.closed)bump(s.p,9,(c,g)=>{R[c]=R[c]*(1-g)+s.h*g});
@@ -27,7 +31,7 @@ module.exports=()=>{
  for(const p of E.passes){const m=34;for(let y=-m;y<=m;y++)for(let x=-m;x<=m;x++){const c=cell([p.p[0]+x,p.p[1]+y]),d=hyp(x,y);if(L.LAND[c]&&d<m){p.crest=Math.max(p.crest||0,d<16?R[c]:0)}}}
  // roads over a pass are cut to a steady climb; the pass itself is the low point of its ridge
  const roads=L.NET.edges.filter(e=>'HRT'.includes(e.t)&&e.d).map(e=>({e,l:sample(L.rings(e.d)[0],1)}));
- for(const p of[...E.gaps,...E.passes]){for(const{l}of roads)for(const q of l){const d=hyp(q[0]-p.p[0],q[1]-p.p[1]);if(d<30)bump(q,1.8,(c,g)=>{const up=p.up&&(q[0]-p.p[0])*(p.up[0]-p.p[0])+(q[1]-p.p[1])*(p.up[1]-p.p[1])>0,cap=p.h+(up?.55:-.12)*d+(1-g)*16;if(R[c]>cap)R[c]=cap})}bump(p.p,2.2,(c,g)=>{const cap=p.h+(1-g)*14;if(R[c]>cap)R[c]=cap;else if(g>.8&&R[c]<p.h)R[c]=p.h})}
+ for(const p of[...E.gaps,...E.passes]){for(const{l}of[...roads,...E.tracks.filter(t=>t.n==p.n).map(t=>({l:sample(t.at,1)}))])for(const q of l){const d=hyp(q[0]-p.p[0],q[1]-p.p[1]);if(d<30)bump(q,1.8,(c,g)=>{const up=p.up&&(q[0]-p.p[0])*(p.up[0]-p.p[0])+(q[1]-p.p[1])*(p.up[1]-p.p[1])>0,cap=p.h+(up?.55:-.12)*d+(1-g)*16;if(R[c]>cap)R[c]=cap})}bump(p.p,2.2,(c,g)=>{const cap=p.h+(1-g)*14;if(R[c]>cap)R[c]=cap;else if(g>.8&&R[c]<p.h)R[c]=p.h})}
  // ---- rivers: each runs downhill to the sea, a lake or another river
  const riv=[...L.RIV.map((r,i)=>({n:r.n,l:r.l,main:1})),...L.IDS.flatMap(id=>sheets[id].rivers.map(r=>({n:r.n,l:r.pts,id})))].map((r,i)=>({...r,i,s:sample(r.l)}));
  const wb=p=>{let b=body[cell(p)];if(b>=0)return b;for(let r=1;r<=2.5;r+=.5)for(let a=0;a<16;a++){b=body[cell([p[0]+r*Math.cos(a*.3927),p[1]+r*Math.sin(a*.3927)])];if(b>=0)return b}return-1};

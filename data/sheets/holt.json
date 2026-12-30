@@ -418,6 +418,16 @@
    ],
    "r": 8,
    "d": "Stony heights along the Garrow border. Goats cross as they like and are taxed by whoever sees them."
+  },
+  {
+   "n": "The Blatina",
+   "k": "marsh",
+   "p": [
+    435,
+    279
+   ],
+   "r": 8,
+   "d": "Peat bog in the trough below the Kingswall, dammed by banks of old glacier rubble. It drains slowly to the Zelna. The name means muddy ground."
   }
  ],
  "marks": [

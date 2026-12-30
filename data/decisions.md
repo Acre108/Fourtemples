@@ -48,7 +48,7 @@ Rulings by the project owner. These outrank every other source.
 - The big landforms and shared names in data/landforms.json: glaciers, Qareth's desert, western hills, the southern volcanic belt, and names for rivers, lakes and ranges. The Glass Sea is fresh water, because a river drains it.
 - Country sheets in data/sheets: every town, small river, landmark and harbour name.
 - Brannoch meets the Sunken Sea only at cliffs, so its one harbour (Swordhaven) stands on Aurenne's southern coast.
-- The Emberland (Aurenne's southern part) is joined to Qareth by a narrow neck of land, the Emberneck.
+- The Emberland (Aurenne's southern part) is joined to Qareth by a neck of land, the Emberneck, about 21 km wide.
 - Channels cut to free three isles from the Avastrian coast, harbours for Saltgate (Matins Quay) and Ironford (Slagstaithe), and high ground closing the gap beside the Ashpeak Pass.
 - Ashford, the old seat of House Ashby, is placed in eastern Carrick at (299,613), beside the Wethern. The briefings name the Ashford lands but not where they are. No strong view either way, so it stays.
 - Why the Glass Sea is round: a star fell there before the first kingdoms. Glass from the impact still washes up on its shores, which gives the sea its name.
@@ -60,7 +60,11 @@ Rulings by the project owner. These outrank every other source.
 - The Sowing Stone: the name, place and working of Aurenne's obelisk (ruling 30). It stands in the temple wheat at (484,806) and carries the Sovereign's spring blessing into the ground. Only the fields around it depend on it.
 - Food and trade (data/economy.json, and cargo, season and waiting in data/routes.json): why each realm buys or sells food, and the other ways each dependency could be met.
 - A new outer lane runs round the outside of Mirevale and closes in winter.
+- Three ship sizes and their limits (`ships` in data/routes.json), including the wait at the Zarrine Bar and the four landings too shallow for large ships.
+- Saltgate's toll line: guard boats lie from Compline to the Tithe Sands across about 10 km of safe water.
+- Depth classes, mudflats, rocky shores and the shape of six river mouths (data/coasts.json).
+- Four named wetlands where the ground holds water: the Blatina (Holt), the Torfyana (Kessmark), the Rozlivy (Avastria) and the Namdasht (Qareth). The reasons for the other hollows are in data/elevation.json.
 
 ## Open
 
-- None on geography at present.
+- Who holds the strip of land on the Emberneck between the drawn borders of Aurenne and Qareth, about 21 km wide and 17 km deep.

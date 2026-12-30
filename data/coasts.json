@@ -13,7 +13,44 @@
   {"n":"","poly":[[126,560],[136,552],[152,555],[160,562],[158,572],[144,574],[128,574]]},
   {"n":"","poly":[[290,100],[304,106],[322,100],[330,110],[322,120],[324,134],[308,134],[296,128],[300,116],[288,110]]},
   {"n":"","poly":[[184,808],[194,804],[206,816],[212,830],[202,833],[194,824],[185,820]]},
-  {"n":"","poly":[[158,476],[168,478],[176,488],[180,500],[176,508],[168,508],[160,498],[154,488]],"chan":1.2}
+  {"n":"","poly":[[158,476],[168,478],[176,488],[180,500],[176,508],[168,508],[160,498],[154,488]],"chan":1.2},
+  {"n":"","chan":1.6,"poly":[[190,706],[195,711],[198,716],[196,722],[190,722],[186,715],[185,709]]}
+ ],
+ "depths": {"note": "Three depth classes, used by the drawings, the route checks and the planner. shallow = the shoals above, the flats below and a crossing marked with pass: small ships only. deep = the marked passages: the polygons listed here, plus every channel cut through a shoal. Everything else is ordinary water; within coastal units of land it is drawn lighter.", "coastal": 8,
+  "deep": [{"n":"The Compline Deep","poly":[[350.5,811],[346,811.5],[341,814],[338,819],[332,822],[325,827],[321,836],[329,847],[336,840],[341,832],[345,826],[347.5,821],[352,814]]}]},
+ "approaches": [
+  {"to":"Vigil Bay","w":1.1,"line":[[722,812],[713,819],[707,827],[699,833],[692,840],[690,848],[696,858],[708,863]]},
+  {"to":"Elbow Bay","w":1.2,"line":[[883,741],[889,744.5],[897,745]]}
+ ],
+ "flats": [
+  {"from":[842.3,722],"to":[879.2,740.4],"w":1.7,"chan":1.3,"d":"Mirevale's south shore"},
+  {"from":[879.2,740.4],"to":[915.2,702.1],"w":1.7,"chan":1.3,"d":"Mirevale's south-east shore"},
+  {"from":[878.3,609],"to":[866,640],"w":1.5,"chan":1.3,"d":"The Fen side of the Anastavar Sound"},
+  {"from":[879.9,588.3],"to":[889.1,570.4],"w":1.6,"chan":1.3,"d":"Silt from the Selath"}
+ ],
+ "rocky": [
+  {"from":[338.6,139.4],"to":[411.5,78.7],"d":"Avastria's ice coast"},{"from":[632,69.9],"to":[691,108.5],"d":"The Fell shore"},{"from":[145.1,385],"to":[161,458.5],"d":"Garrow's headlands"},
+  {"from":[747.9,785.8],"to":[702,811],"d":"Cape Zarrine and the dry shore west of it"},{"from":[841.4,329.2],"to":[877.3,392],"d":"Northern Saffrane"}
+ ],
+ "gate": {"line":[[342.3,816.4],[346.2,818.05]],"boats":[[343.1,816.75],[344.3,817.25],[345.5,817.75]],"fort":[341.2,816.6]},
+ "mouths": [
+  {"river":"Selath","kind":"Delta","arms":[[[860.5,575.6],[868,571.5],[876,569.5],[888,565],[898,562]],[[866.5,575],[872,579],[877,583],[883,585.5]]],"d":"The Selath brings down more silt than any other river, and Meharan Bay is too sheltered to carry it off. It splits into three channels, and the deepest one changes."},
+  {"river":"Tarsin","kind":"Tidal creeks","arms":[[[831,680.5],[834,678],[838,678.5],[845,676.5]],[[830.6,679.8],[829.5,685],[831.5,691],[837,694.5],[843.5,696]]],"funnel":[4,1.3],"d":"Little water, less silt and a big tide. The sea runs up the creeks twice a day and leaves mud behind it."},
+  {"river":"Wethern","kind":"Estuary with a bar","funnel":[20,2.6],"d":"A long, sheltered mouth that the tide fills. Where the river meets the Strip Water it drops its sand, so barges unload at Wethermouth."},
+  {"river":"Tamber","kind":"Short estuary","funnel":[9,1.7],"d":"The tide runs hard through the Ember Sound and drops the river's silt on the banks to either side of Swordhaven, so the roads between them stay deep."},
+  {"river":"Belka","kind":"Glacial inlet","funnel":[17,1.7],"d":"A trench cut by old ice from Lake Slepo to the sea. It is deep, straight and frozen for most of the year."},
+  {"river":"Strela","kind":"Gravel fan","arms":[[[790,230.6],[795,227],[800,224.5],[806,223.5]],[[793,230.2],[798,231.5],[803,231.5],[806.5,230.5]]],"d":"Snowmelt from the Kingswall rolls gravel down to the head of the inlet. The channels shift, so the harbour lies to one side."}
+ ],
+ "character": [
+  ["Avastria and the Fell","Ice cut the valleys here, so the inlets are deep and the headlands are bare rock. The outer shore takes the full weight of the ocean and freezes every winter."],
+  ["Garrow","Rocky headlands with small bays between them. The Cold Reach keeps the shore foggy, and south of Withen Bay the surf is too heavy to land in."],
+  ["Carrick and Velmont","Low farming shores behind the shelter of the contested strip. Mud, sandbars and easy beaches, with a wide estuary at the mouth of the Wethern."],
+  ["Brannoch","Sheer cliffs with fallen rock below them. The only break is Sentry Bay, which has no shelter from the west."],
+  ["Aurenne and the Emberland","Round, steep-sided bays where old lava met the sea, with black sand between the headlands."],
+  ["Qareth","A dry shore of yellow rock and sand. Only the Argyrene, a small stream, reaches the sea between the Emberneck and the capital's bay."],
+  ["Mirevale and the fens","No clear edge at all. Creeks, reed and mudflat cover several kilometres between high water and low."],
+  ["Oriel","Floodplain down to the tide, and brown water beyond it, where the Selath builds its delta."],
+  ["Saffrane","Low by the Ilvarend, then rock again to the north, with deep water close in."]
  ],
  "cliffs": [
   {"from":[507.3,711.1],"to":[480.8,767.2],"in":["bra","cal","aur"]}
@@ -30,12 +67,14 @@
  ],
  "anchorages": ["Patience Bay","Long Wait Bay","Merrack Roads","Withen Bay","Vigil Bay","The Bay of Qareth","Porters' Bay","Elbow Bay","Swordhaven Roads"],
  "places": [
+  {"n":"The Emberneck","k":"isthmus","in":["aur","qar"],"p":[673.7,847.5],"d":"The only land between the Emberland and Qareth, about 21 km from sea to sea. Low, windy ground with a customs hut at each end."},
+  {"n":"The Toll Line","k":"gate","in":["salt","aur"],"p":[345.5,816.3],"d":"Guard boats lie here from shore to sands. Safe water is about 10 km wide, so no laden ship passes out of their reach. Those that owe wait in Patience Bay."},
   {"n":"The Compline Deep","k":"passage","in":["salt","aur"],"p":[334,829],"d":"The one deep passage through the Narrows, close under Compline. The Sunken Sea's outflow runs through it, so ships leave quickly and wait for a wind to come back."},
   {"n":"The Withy Marks","k":"passage","in":["mir","qar"],"p":[850,696],"d":"Lines of willow rods marking the deep water. Only the pilots know which rods are still true, and once they moved the lot."},
   {"n":"Swordhaven Roads","k":"bay","in":["bra","aur"],"p":[588,867],"d":"Deep water kept clear by the tide through the Ember Sound. It opens on the southern ocean, so ships from here never pass Saltgate."}
  ],
  "water": [
-  ["How Saltgate taxes a strait 14 km wide","Most of that width is the Tithe Sands. The only deep water, the Compline Deep, runs close under Saltgate's fort. The current carries ships out beneath it, and guard boats hold them in Patience Bay until they have paid. Fishing boats can slip over the sands at high tide, but nothing with a cargo worth taxing can."],
+  ["How Saltgate taxes a strait 14 km wide","Most of that width is the Tithe Sands. The only deep water, the Compline Deep, runs close under Saltgate's fort. The fort cannot cover the far side of it alone, so guard boats lie in a line from the shore to the sands and send ships into Patience Bay until they have paid. The current carries everything else out beneath the walls. Fishing boats can slip over the sands at high tide, but nothing with a cargo worth taxing can."],
   ["Why Qareth needs Mirevale's pilots","Qareth's bay looks open from the south, but the Zarrine Bar lies across it. Small, shallow ships cross at high tide in calm weather. Anything bigger must come through the Salt Channels, where the banks move every winter and only Mirevale's pilots keep up. A big ship from the west has to sail right round Mirevale first, nearly twice as far, and drift ice closes that way in winter. That is why Qareth is building shallower ships, and why Mirevale is worried."],
   ["Why Brannoch pays for a road to somebody else's harbour","Brannoch's own shore is sheer cliff with fallen rock beneath it, and the west wind blows straight on to it. Even a harbour there would open on the Sunken Sea and pay Saltgate's toll. Swordhaven has deep water, faces the southern ocean and pays no toll. It also stands on Aurenne's land, so Aurenne can close the road whenever it likes."],
   ["Why landing at the Western Temple is a gamble","The Gorrin Set pushes ships towards the rocks, and the shore to the north is open surf. Skerrow lies behind the rocks and needs a local pilot. The nearest good shelter is Withen Bay to the north or Merrack Roads to the south, so a fleet that gets into trouble has nowhere close to go."],
