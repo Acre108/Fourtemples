@@ -73,7 +73,11 @@ Rulings by the project owner. These outrank every other source.
 
 ## Proposed, awaiting confirmation
 
-- None at present.
+- **Family trees** for the 29 played houses and the ruling circles of the four unplayed realms (Kelidar of Ashpeak, Tarrant of Ironford, Zimin of the Fell Commune, Averell of Saltgate): every person, age, marriage and note in `data/houses.json`. Ages are at the opening of the main game, spring of Year One.
+- **Marriage conventions** used in the trees: people may marry from 18; senior clergy are shown unmarried; children take the name of the parent whose house they are listed under. No succession law is assumed.
+- **Three possible heirs in Garrow**: the king’s eldest child Owain drowned nine years ago and left a daughter and a son, so the line runs through them, through Meredith or through Cadoc, depending on the law chosen.
+- **Losses at Cinder Ford** that shape the matches: the queen of Brannoch’s husband, the High Marcher of Carrick’s eldest son, and others in Varn, Ashby, Hale, Morrow and Ystrad.
+- **Ten houses have no major seat yet**: Dellacourt, Hale, Harrow, Kestrel, Mallory, Marlowe, Ravel, Sable, Vance and Ystrad.
 
 ## Open
 
