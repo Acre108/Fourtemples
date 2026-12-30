@@ -1,6 +1,6 @@
 # Four Temples geography improvement plan
 
-**Status** — Agreed 30 December 2026. Stage 1 is done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
+**Status** — Agreed 30 December 2026. Stages 1 and 2 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
 
 Start with the local inconsistencies players can see, then the coasts, which shape the politics. Build the full elevation layer next, and use it to refine the climate. The food and trade reviews need only Stage 1, so they can run at any point after it and be confirmed at the end.
 
@@ -67,13 +67,22 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 ## Stage 2 — Detail the coasts
 
+**Done, 30 December 2026.** The data is in `data/coasts.json`, drawn on every country sheet and under “Shoals and ice” on the world map. All of it is proposed.
+
+- **Saltgate:** shoals off Aurenne’s shore leave one deep passage, close under the fort at Compline, which moved about 9 km on to the point.
+- **Qareth and Mirevale:** a sandbar closes Qareth’s bay to big ships. From Swordhaven the direct way over the bar is about 1,750 km. The way round Mirevale and down the channels is about 3,380 km, and ice closes it in winter.
+- **Brannoch:** cliffs, fallen rock and an onshore wind. A harbour there would pay Saltgate’s toll as well, and Swordhaven does not.
+- **Garrow and the isles:** the cold current, a surf shore, anchorages and the winter ice limit.
+- **Unchanged:** land, borders, yields and terrain. No trade route or journey changed by as much as a day.
+- **Checks:** `tools/check-geography.js` now also tests that lanes avoid land, shoals and rocks, that year-round lanes stay out of the winter ice, that every harbour reaches the sea lanes, and that no big ship can slip round the bar.
+
 **Depends on Stage 1 only.** Add coastal detail where it changes navigation or explains political control. Use broad depth classes and hazards unless exact soundings serve a purpose.
 
-- [ ] **Saltgate.** Mark the deep-water passage, shallows and anchorage. Explain how tolls are enforced across a 14 km strait.
-- [ ] **Mirevale and Qareth.** Mark shifting bars and pilot channels. Compare the channel route with the open southern approach to Qareth. Identify which ships and destinations benefit from Mirevaler pilots.
-- [ ] **Brannoch and Aurenne.** Show why the Sunken Sea cliffs lack a usable commercial harbour and why the road to Swordhaven remains valuable.
-- [ ] **Garrow and the outer islands.** Preserve the possible but hazardous Western Temple landing. Show exposed shores, sheltered anchorages, cold currents and seasonal ice.
-- [ ] Recalculate sea lanes and confirm that the trade itineraries still resolve.
+- [x] **Saltgate.** Mark the deep-water passage, shallows and anchorage. Explain how tolls are enforced across a 14 km strait.
+- [x] **Mirevale and Qareth.** Mark shifting bars and pilot channels. Compare the channel route with the open southern approach to Qareth. Identify which ships and destinations benefit from Mirevaler pilots.
+- [x] **Brannoch and Aurenne.** Show why the Sunken Sea cliffs lack a usable commercial harbour and why the road to Swordhaven remains valuable.
+- [x] **Garrow and the outer islands.** Preserve the possible but hazardous Western Temple landing. Show exposed shores, sheltered anchorages, cold currents and seasonal ice.
+- [x] Recalculate sea lanes and confirm that the trade itineraries still resolve.
 
 **Complete when** all intended ports connect to navigable water, routes avoid land and account for marked hazards, and each major maritime toll or dependency has a credible explanation.
 

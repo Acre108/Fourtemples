@@ -46,6 +46,9 @@ Rulings by the project owner. These outrank every other source.
 - Channels cut to free three isles from the Avastrian coast, harbours for Saltgate (Matins Quay) and Ironford (Slagstaithe), and high ground closing the gap beside the Ashpeak Pass.
 - Ashford, the old seat of House Ashby, is placed in eastern Carrick at (299,613), beside the Wethern. The briefings name the Ashford lands but not where they are. No strong view either way, so it stays.
 - Why the Glass Sea is round: a star fell there before the first kingdoms. Glass from the impact still washes up on its shores, which gives the sea its name.
+- Coastal detail in data/coasts.json: shoals, cliffs, currents, winter ice, anchorages and their names. The main proposals: the Tithe Sands force ships under Saltgate’s fort at Compline; the Zarrine Bar closes Qareth’s bay to all but small, shallow ships, so big ones need Mirevale’s pilots; rocks and a west wind rule out a harbour under Brannoch’s cliffs.
+- Compline, Saltgate’s fort, stands on the point beside the deep passage, at (341.2,816.6).
+- A new outer lane runs round the outside of Mirevale and closes in winter.
 
 ## Open
 

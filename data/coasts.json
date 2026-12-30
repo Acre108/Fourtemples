@@ -1,0 +1,44 @@
+{
+ "note": "Coastal detail: shoals, cliffs, currents, winter ice and anchorages. Same coordinates as decisions.md. Everything here is proposed. Shoals may overlap land; the land is drawn on top. A shoal with chan:1 has a marked channel, so the sea lanes are cut out of it by that many units each side. A shoal with pass set can be crossed on a lane, by shallow hulls only.",
+ "shoals": [
+  {"n":"The Tithe Sands","in":["salt","aur"],"p":[357,809],"poly":[[376,792],[366,798],[357,806],[350,812.5],[346.3,817],[345.2,821],[343.4,825],[339.5,830],[335,836],[331,844],[334,852],[352,850],[376,820]],"d":"Shallow banks reaching out from Aurenne's shore. Grain barges of the Famine Tithe were lost here. They push every laden ship under Saltgate's fort."},
+  {"n":"The Zarrine Bar","in":["qar"],"p":[774,803],"pass":"bar","poly":[[742,789],[752,790],[764,793],[778,795],[792,793],[804,789],[815,786],[822,797],[812,801],[797,801],[780,803],[764,801],[750,797],[738,797]],"d":"Sand across the mouth of the bay, with surf on it in any wind. Small, shallow ships cross at high tide. A deep hull has to come round by the Salt Channels."},
+  {"n":"The Walking Banks","in":["mir","qar"],"p":[826,740],"chan":0.8,"poly":[[795,757],[800,748],[812,742],[825,735],[836,720],[848,702],[840,688],[838,676],[846,652],[850,630],[858,630],[853,652],[846,676],[850,690],[858,703],[846,723],[838,737],[826,745],[812,752],[804,760]],"d":"Mudbanks that move every winter. The pilots sound them each spring, set out new marks and sell the chart by the season."},
+  {"n":"The Caltrops","in":["bra"],"p":[494,739],"poly":[[505,717],[507,727],[503,735],[498,742],[492,750],[486,757],[481,763],[480,758],[485,750],[490,742],[495,734],[500,726],[502,717]],"d":"Broken rock and boulders fallen from the cliffs, awash at low water. The west wind sets straight on to them."},
+  {"n":"","chan":2.2,"poly":[[545,882],[562,874],[582,868],[600,868],[618,868],[632,864],[645,856],[652,846],[640,846],[626,848],[612,852],[602,862],[588,870],[600,882],[575,890],[555,892]]},
+  {"n":"","poly":[[688,815],[700,812],[716,815],[716,830],[710,842],[700,850],[690,846],[684,832]]},
+  {"n":"","chan":1.6,"poly":[[892,558],[904,552],[904,566],[902,580],[896,596],[888,600],[880,592],[886,574]]},
+  {"n":"","chan":1.6,"poly":[[908,548],[918,554],[930,554],[930,564],[920,567],[910,566]]},
+  {"n":"","poly":[[872,738],[884,736],[897,738],[894,747],[882,752],[872,750]]},
+  {"n":"","poly":[[126,560],[136,552],[152,555],[160,562],[158,572],[144,574],[128,574]]},
+  {"n":"","poly":[[290,100],[304,106],[322,100],[330,110],[322,120],[324,134],[308,134],[296,128],[300,116],[288,110]]},
+  {"n":"","poly":[[184,808],[194,804],[206,816],[212,830],[202,833],[194,824],[185,820]]},
+  {"n":"","poly":[[158,476],[168,478],[176,488],[180,500],[176,508],[168,508],[160,498],[154,488]],"chan":1.2}
+ ],
+ "cliffs": [
+  {"from":[507.3,711.1],"to":[480.8,767.2],"in":["bra","cal","aur"]}
+ ],
+ "currents": [
+  {"n":"The Gorrin Set","in":["gar","isle"],"p":[144.5,398],"cold":1,"line":[[136,392],[137,410],[139,430],[141,450],[144,470],[150,488],[158,500]],"d":"The cold current off the Ice Wall. It runs south down the Cold Reach, carrying fog, driftwood and ice, and sets ships towards the temple's rocks."},
+  {"n":"","cold":1,"line":[[175,518],[176,532],[174,545],[172,560],[166,574],[157,587],[149,600]]},
+  {"n":"The Ember Drift","in":["aur","mir"],"p":[785,873],"line":[[700,918],[740,898],[785,873],[830,842],[872,808],[902,772]],"d":"Warm water from under Mount Aurel, running north-east to the fens. It keeps Mirevale's southern creeks open all winter and brings the fog."}
+ ],
+ "ice": {"d":"Usual limit of drift ice in winter. Outer lanes close and the rest run slower.",
+  "limit": [[-180,376],[-172,378],[-165,388],[-156,398],[-146,402],[-130,412],[-110,420],[-90,420],[-70,418],[-60,418],[-45,412],[-35,412],[-22,436],[-10,452],[5,466],[25,468],[45,470],[60,474],[90,478],[118,476],[130,464],[142,452],[152,436],[160,404],[168,384],[174,376],[180,376]]},
+ "shores": [
+  {"n":"The Driftwood Shore","in":["gar"],"p":[152,478],"from":[163,468],"to":[172,488],"d":"Open to the Gorrin Set and the west wind, with surf on it most of the year. Wreckage from the isles comes ashore here, and so do ships."}
+ ],
+ "anchorages": ["Patience Bay","Long Wait Bay","Merrack Roads","Withen Bay","Vigil Bay","The Bay of Qareth","Porters' Bay","Elbow Bay","Swordhaven Roads"],
+ "places": [
+  {"n":"The Compline Deep","k":"passage","in":["salt","aur"],"p":[334,829],"d":"The one deep passage through the Narrows, close under Compline. The Sunken Sea's outflow runs through it, so ships leave quickly and wait for a wind to come back."},
+  {"n":"The Withy Marks","k":"passage","in":["mir","qar"],"p":[850,696],"d":"Lines of willow rods marking the deep water. Only the pilots know which rods are still true, and once they moved the lot."},
+  {"n":"Swordhaven Roads","k":"bay","in":["bra","aur"],"p":[588,867],"d":"Deep water kept clear by the tide through the Ember Sound. It opens on the southern ocean, so ships from here never pass Saltgate."}
+ ],
+ "water": [
+  ["How Saltgate taxes a strait 14 km wide","Most of that width is the Tithe Sands. The only deep water, the Compline Deep, runs close under Saltgate's fort. The current carries ships out beneath it, and guard boats hold them in Patience Bay until they have paid. Fishing boats can slip over the sands at high tide, but nothing with a cargo worth taxing can."],
+  ["Why Qareth needs Mirevale's pilots","Qareth's bay looks open from the south, but the Zarrine Bar lies across it. Small, shallow ships cross at high tide in calm weather. Anything bigger must come through the Salt Channels, where the banks move every winter and only Mirevale's pilots keep up. A big ship from the west has to sail right round Mirevale first, nearly twice as far, and drift ice closes that way in winter. That is why Qareth is building shallower ships, and why Mirevale is worried."],
+  ["Why Brannoch pays for a road to somebody else's harbour","Brannoch's own shore is sheer cliff with fallen rock beneath it, and the west wind blows straight on to it. Even a harbour there would open on the Sunken Sea and pay Saltgate's toll. Swordhaven has deep water, faces the southern ocean and pays no toll. It also stands on Aurenne's land, so Aurenne can close the road whenever it likes."],
+  ["Why landing at the Western Temple is a gamble","The Gorrin Set pushes ships towards the rocks, and the shore to the north is open surf. Skerrow lies behind the rocks and needs a local pilot. The nearest good shelter is Withen Bay to the north or Merrack Roads to the south, so a fleet that gets into trouble has nowhere close to go."],
+  ["Why the outer sea is left alone","Drift ice reaches the western isles and the whole northern coast in winter, and the outer lanes close. The south stays clearer because the Underfire warms the water."]
+ ]
+}
