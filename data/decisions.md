@@ -72,6 +72,7 @@ Rulings by the project owner. These outrank every other source.
 | 66 | 2026-12-30 | **Capital descriptions** reworded where a family’s seat is now a castle. |
 | 67 | 2026-12-30 | **Whether priests may marry** is one of the central questions that separate the denominations of the faith. |
 | 68 | 2026-12-30 | **Every played house has a castle as its major seat**, including the ten that had none. |
+| 69 | 2026-12-30 | **How each kingdom builds:** homes, temples, castles and street plans for all twenty kingdoms and nine mixed borderlands, as in `data/architecture.json`. Accepted for drawing the whole world; details may change after a full review. |
 
 ## Proposed, awaiting confirmation
 
@@ -82,7 +83,7 @@ Rulings by the project owner. These outrank every other source.
 - **Ten new major seats:** existing castles Highstaple (Harrow), Longvault (Sable) and Packstone (Ravel); new castles Mastcourt (Dellacourt) and Highmews (Kestrel) in Velmont, Fairhand (Hale) and Smokeglass (Mallory) in Calderon, Openlatch (Marlowe) and Tallygarth (Vance) in Porthaven, and Baldric (Ystrad) in Brannoch.
 - **Each branch’s answer on married priests** (`data/faith.json`): the Great Church no, the Western Rite yes, the Temple of Aurenne expects it, the Quiet Order never, the northern parishes disputed, the Vale undecided. The Great Church treats western priests’ marriages as void and their children as illegitimate.
 - **Slight tides inside the Sunken Sea**, shown on the pixel-art map (`maps/tiny/`). The strong tides stay outside, as at the Zarrine Bar.
-- **How each kingdom builds** (`data/architecture.json`): homes, temple, castle and street plan for all twenty kingdoms, and nine borderlands where two styles mix. The Great Temples will each have a design of their own.
+- **The look of the five Great Temples** on the pixel-art map: the Western a tall lamp tower in a ring of timber pillars, the Southern a white colonnade open to its flame, the Eastern plain steps up to a dark door, the Northern a cold grey dome among bare pillars, and the Fifth the green dome already drawn.
 
 ## Open
 
