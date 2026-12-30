@@ -5,7 +5,7 @@
  "climate": "Cold and windy on the high northern heath, mild in the middle, warm enough for wheat in the south. Hallowmere's mountains take much of the western rain, so the rivers matter more than the sky. The Glass Sea makes morning fog, which is logged.",
  "living": "Three mine provinces dig the ore and the capital's pastures supply the leather. Between them they make boots, tools and engines, sold to anyone who pays. The two southern provinces grow the bread, a long haul from the pits. The Glass Sea gives perch, eels and a cheap way to move heavy things.",
  "capital": {
-  "d": "Seat of House Ostrel. Promotions go up on a public board in the main square, and on posting days the inns open early."
+  "d": "Dareth's seat of government. Promotions go up on a public board in the main square, and on posting days the inns open early."
  },
  "known": {},
  "ports": {},
@@ -17,7 +17,7 @@
     628,
     402
    ],
-   "d": "The examination town on the Kessen. The name comes from an old Veyrish word for weighing."
+   "d": "The examination town on the Kessen. The name comes from an old Veyrish word for weighing. A channel brings its water."
   },
   {
    "n": "Charmand",
@@ -26,7 +26,7 @@
     556,
     369
    ],
-   "d": "Tanners and bootmakers, on the Kessen for the water. The name means leather town."
+   "d": "Tanners and bootmakers, on the Kessen for the water. The name means leather town. Channels feed the tanning pits."
   },
   {
    "n": "Merazgar",
@@ -134,7 +134,216 @@
     592,
     594
    ],
-   "d": "The Darethi end of the toll road, where accounts with Calderon are checked. The name means reckoners."
+   "d": "The Darethi end of the toll road, where accounts with Calderon are checked. The name means reckoners. Deep wells supply it."
+  },
+  {
+   "n": "Baratgah",
+   "k": "castle",
+   "p": [
+    615.5,
+    392
+   ],
+   "fam": "House Ostrel",
+   "seat": 1,
+   "d": "The Ostrels' family castle, above the high road's crossing of the Kessen. The name means house of pay warrants, and the oldest are framed in the hall."
+  },
+  {
+   "n": "Sandukan",
+   "k": "castle",
+   "p": [
+    556,
+    338
+   ],
+   "d": "The district paymaster's castle, over the Kessen crossing on the Kessmark road. A channel off the river fills the moat round its strongroom. The name means chests."
+  },
+  {
+   "n": "Simkar",
+   "k": "castle",
+   "p": [
+    680,
+    324
+   ],
+   "d": "A square keep where Sorbdar's silver is refined, stamped and locked up. The assayer holds it for the state and sleeps above the vault."
+  },
+  {
+   "n": "Tangrah",
+   "k": "castle",
+   "p": [
+    625,
+    511
+   ],
+   "d": "Holds the narrow ground where the Qareth road leaves the high road, by the Selath crossing. A road auditor commands it. The name means narrow road."
+  },
+  {
+   "n": "Kabalar",
+   "k": "castle",
+   "p": [
+    604,
+    561
+   ],
+   "d": "The land registrar's castle on the upper Tarsin. Its vault keeps the deed to every farm granted in place of back pay. The name means title deeds."
+  },
+  {
+   "n": "Kharvaran",
+   "k": "town",
+   "p": [
+    634,
+    586
+   ],
+   "d": "The flour market below the Asiyan mills. Barges load here for the lower Tarsin. A kharvar is a donkey load, and the town keeps a donkey to settle disputes."
+  },
+  {
+   "n": "Abanbarel",
+   "k": "town",
+   "p": [
+    676,
+    564
+   ],
+   "d": "Last market on the road to Qareth. Drivers stop for the great covered cistern, which the town was built around and named after."
+  },
+  {
+   "n": "Daghdan",
+   "k": "village",
+   "p": [
+    588,
+    372
+   ],
+   "d": "Herds come in from the Galegan to be branded and entered in the register. Wells fill the troughs. The name means branding place."
+  },
+  {
+   "n": "Kafshan",
+   "k": "village",
+   "p": [
+    622,
+    352
+   ],
+   "d": "Whole families here cut wooden lasts for the army's boots. There are eleven standard sizes, and the village will not discuss a twelfth."
+  },
+  {
+   "n": "Dorahan",
+   "k": "village",
+   "p": [
+    617,
+    443
+   ],
+   "d": "Where the lake road leaves the high road. Two inns share one deep well and take turns to complain about it. The name means two roads."
+  },
+  {
+   "n": "Marmahan",
+   "k": "village",
+   "p": [
+    654,
+    487
+   ],
+   "d": "Eel fishers on the Glasswater, just below the lake. Baskets go down at dusk, and the smokehouses run until the first frost."
+  },
+  {
+   "n": "Pastukhi",
+   "k": "village",
+   "p": [
+    588,
+    321
+   ],
+   "d": "Shepherds on the Sardesh, above the Drobka. They speak Bohgarian at home and to the dogs. The name simply means shepherds."
+  },
+  {
+   "n": "Nalband",
+   "k": "village",
+   "p": [
+    573,
+    339
+   ],
+   "d": "A row of farriers on the Kessmark road, using iron from Gruzka. A team can be reshod while its driver eats. The name means farrier."
+  },
+  {
+   "n": "Chupanak",
+   "k": "village",
+   "p": [
+    667,
+    325
+   ],
+   "d": "Sheep in summer and peat in winter, cut from the wet heath for Sorbdar's furnaces. The stacks are taller than the houses."
+  },
+  {
+   "n": "Astarveth",
+   "k": "village",
+   "p": [
+    688,
+    346
+   ],
+   "d": "A Veyrish-speaking village on the Merazan that breeds mules for the pass road. Buyers are advised to stand at the front."
+  },
+  {
+   "n": "Hopperley",
+   "k": "village",
+   "p": [
+    602,
+    589
+   ],
+   "d": "Vale-speaking millwrights on a stream above the Asiyan. They dress the stones for all twenty mills and can tell you which miller skimps."
+  },
+  {
+   "n": "Yonjar",
+   "k": "village",
+   "p": [
+    589,
+    557
+   ],
+   "d": "Lucerne and hay on the cold upper Tarsin, sold to the wagon teams of the toll road. The bales are weighed, and a damp one is sent back."
+  },
+  {
+   "n": "Nimdang",
+   "k": "village",
+   "p": [
+    611,
+    605
+   ],
+   "d": "Each soldier's grant here was split between two sons, so the farms are long and thin. They share the wells by the hour. The name means half share."
+  },
+  {
+   "n": "Gavahin",
+   "k": "village",
+   "p": [
+    626,
+    594
+   ],
+   "d": "Ploughmen for hire, with their own ox teams. They work the Sepahan from south to north as it thaws, drinking from every farm's well on the way."
+  },
+  {
+   "n": "Zolaleth",
+   "k": "village",
+   "p": [
+    608,
+    513
+   ],
+   "d": "Trout and watercress in the cold shallows of the upper Selath. The name means clear water, and visitors tend to test it with one hand."
+  },
+  {
+   "n": "Hasirun",
+   "k": "village",
+   "p": [
+    634,
+    494
+   ],
+   "d": "Reed cutters on the edge of the Neyzar. Their mats cover the floors of half the offices in Dareth, and wear out nearest the counter."
+  },
+  {
+   "n": "Gandometh",
+   "k": "village",
+   "p": [
+    667,
+    545
+   ],
+   "d": "Wheat fields between the Selath and the Navishar, watered by field channels. Villagers greet the grain merchants warmly and the assessor at greater length."
+  },
+  {
+   "n": "Cheraghune",
+   "k": "village",
+   "p": [
+    644,
+    558
+   ],
+   "d": "Its people once trimmed the wicks at Thousand Lamps Hall. Now they grow onions round the old palace wells, and store them there."
   }
  ],
  "rivers": [
@@ -680,6 +889,75 @@
   [
    "Paymand",
    "Hesaban"
+  ],
+  [
+   "Dunmere",
+   "Baratgah"
+  ],
+  [
+   "Baratgah",
+   "Sanjvar"
+  ],
+  [
+   "Sandukan",
+   "Nalband"
+  ],
+  [
+   "Mahvar",
+   "Simkar"
+  ],
+  [
+   "Simkar",
+   "Sorbdar"
+  ],
+  [
+   "Paymand",
+   "Kabalar"
+  ],
+  [
+   "Paymand",
+   "Kharvaran"
+  ],
+  [
+   "Selmarane",
+   "Abanbarel"
+  ],
+  [
+   "Tangrah",
+   "Selmarane"
+  ],
+  [
+   "Charmand",
+   "Daghdan"
+  ],
+  [
+   "Dunmere",
+   "Kafshan"
+  ],
+  [
+   "Glasswater Light",
+   "Marmahan"
+  ],
+  [
+   "Merazgar",
+   "Astarveth"
+  ],
+  [
+   "Hesaban",
+   "Hopperley"
+  ],
+  [
+   "Kabalar",
+   "Yonjar"
+  ],
+  [
+   "Hesaban",
+   "Nimdang"
+  ],
+  [
+   "Selmarane",
+   "Gandometh"
   ]
- ]
+ ],
+ "filled": 1
 }

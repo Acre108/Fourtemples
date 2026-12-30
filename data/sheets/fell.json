@@ -66,7 +66,88 @@
     661,
     118
    ],
-   "d": "Reindeer are counted here each autumn, once by the owner and once by somebody who doesn't like them."
+   "d": "Reindeer are counted here each autumn, once by the owner and once by somebody who doesn't like them. The herd drinks from spring-fed ponds."
+  },
+  {
+   "n": "Obshchin Dvor",
+   "k": "castle",
+   "p": [
+    652,
+    158
+   ],
+   "d": "A noble castle seized for common use, above the south road. It holds a granary, a school and a bathhouse, all fed by the old courtyard well."
+  },
+  {
+   "n": "Lososna",
+   "k": "town",
+   "p": [
+    676,
+    125
+   ],
+   "d": "The salmon town of the lower Rosomka. For three weeks everyone guts fish, including the schoolteacher and any guests."
+  },
+  {
+   "n": "Sanochna",
+   "k": "town",
+   "p": [
+    606,
+    139
+   ],
+   "d": "Builds sledges on the upper Ledva from driftwood and antler. Runners are shod with walrus bone, and repairs are free until the thaw."
+  },
+  {
+   "n": "Chaikovo",
+   "k": "village",
+   "p": [
+    606,
+    68
+   ],
+   "d": "Cod boats and gull eggs beside Cape Dovolno. Egg gatherers go down the bank on a rope held by their in-laws."
+  },
+  {
+   "n": "Kapkany",
+   "k": "village",
+   "p": [
+    592,
+    93
+   ],
+   "d": "Arctic fox trappers. The dogs have the south side of every house, and the trappers say that is only fair."
+  },
+  {
+   "n": "Kislitsa",
+   "k": "village",
+   "p": [
+    612,
+    92
+   ],
+   "d": "Cranberries from the bogs beside the Vydrka, packed in barrels of water. They keep the coast free of scurvy all winter."
+  },
+  {
+   "n": "Kuropatka",
+   "k": "village",
+   "p": [
+    674,
+    106
+   ],
+   "d": "A halt on the frozen Ledva, a short day by sledge from Ledogavan. Ptarmigan are netted here, and appear at every meal."
+  },
+  {
+   "n": "Pletenka",
+   "k": "village",
+   "p": [
+    612,
+    153
+   ],
+   "d": "Grows oats and short barley on the southern heath. The straw is plaited into hats, mats and boot linings through the dark months."
+  },
+  {
+   "n": "Valenka",
+   "k": "village",
+   "p": [
+    648,
+    163
+   ],
+   "d": "Makes felt boots beside the south road and draws its water from a spring. Buyers are measured by eye, and told they are wrong."
   }
  ],
  "rivers": [
@@ -412,6 +493,39 @@
   [
    "Ledogavan",
    "Vorvan Light"
+  ],
+  [
+   "Obshchin Dvor",
+   "Valenka"
+  ],
+  [
+   "Obshchin Dvor",
+   "Ovsenka"
+  ],
+  [
+   "Lososna",
+   "Olenets Yard"
+  ],
+  [
+   "Sanochna",
+   "Sobolna"
+  ],
+  [
+   "Sanochna",
+   "Ovsenka"
+  ],
+  [
+   "Kislitsa",
+   "Sobolna"
+  ],
+  [
+   "Kapkany",
+   "Sobolna"
+  ],
+  [
+   "Kuropatka",
+   "Ledogavan"
   ]
- ]
+ ],
+ "filled": 1
 }

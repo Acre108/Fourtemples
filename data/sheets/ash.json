@@ -45,7 +45,7 @@
     741,
     377
    ],
-   "d": "The best iron in the principality. The older workings below it are flooded."
+   "d": "The best iron in the principality. The older workings below it are flooded. Drinking water comes from springs higher up."
   },
   {
    "n": "Khorineth",
@@ -54,7 +54,34 @@
     755,
     378
    ],
-   "d": "Shepherds and muleteers on the dry eastern grass. They know paths over the hills and will describe them for a fee."
+   "d": "Shepherds and muleteers on the dry eastern grass. They know paths over the hills and will describe them for a fee. They drink from hill springs."
+  },
+  {
+   "n": "Kelidaveth",
+   "k": "castle",
+   "p": [
+    718,
+    358
+   ],
+   "d": "The prince's toll castle, just below the pass. The warden sends the day's takings here before dark. The name means key, and there are three to the vault."
+  },
+  {
+   "n": "Sarhadeth",
+   "k": "village",
+   "p": [
+    720,
+    408
+   ],
+   "d": "The last village on the road to Saffrane, above the lake. It hires out spare oxen for the climb. The name means border."
+  },
+  {
+   "n": "Torbareth",
+   "k": "village",
+   "p": [
+    680,
+    404
+   ],
+   "d": "Barley down to the shore, and nets hung along the field walls. Its perch is sold at Tamarveh before breakfast and is dear by noon."
   }
  ],
  "rivers": [
@@ -271,6 +298,11 @@
   [
    "Kohzarad",
    "Khorineth"
+  ],
+  [
+   "Tamarveh",
+   "Torbareth"
   ]
- ]
+ ],
+ "filled": 1
 }

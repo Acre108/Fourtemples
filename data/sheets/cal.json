@@ -88,6 +88,188 @@
     648
    ],
    "d": "A handsome fort inside the Harbour Gate, built to be seen from the road."
+  },
+  {
+   "n": "Ledgerhall",
+   "k": "castle",
+   "p": [
+    537,
+    643
+   ],
+   "fam": "House Ferrant",
+   "seat": 1,
+   "d": "Built over deep wells on the road to Dareth. House Ferrant keeps its vault below, its guests above, and a clerk on the stairs between them."
+  },
+  {
+   "n": "Longvault",
+   "k": "castle",
+   "p": [
+    488,
+    664
+   ],
+   "d": "One of the great families stores pledged cargo here, on the road up from Pilgrim Quay. The walls are thickest around the pepper."
+  },
+  {
+   "n": "Countersign",
+   "k": "castle",
+   "p": [
+    572,
+    602
+   ],
+   "d": "The council's road warden holds this beside the Dareth road and checks every seal that passes. Its cistern is filled by cart in dry years."
+  },
+  {
+   "n": "Smeltersford",
+   "k": "town",
+   "p": [
+    549,
+    658
+   ],
+   "d": "Ore from Redworks is smelted where the Redwater meets the Tamber. Charcoal comes up from the southern woods, and the washing never dries clean."
+  },
+  {
+   "n": "Ninewheel",
+   "k": "town",
+   "p": [
+    459,
+    651
+   ],
+   "d": "Cloth town at the foot of the Pennybrook, where the nine mills full wool from the ridge. The west road runs through its drying yards."
+  },
+  {
+   "n": "Keelmarket",
+   "k": "town",
+   "p": [
+    514,
+    673
+   ],
+   "d": "Shipyard buyers come here to choose oak while it is still standing. The felled logs float down the Caldwater on the spring flood."
+  },
+  {
+   "n": "Gaugepost",
+   "k": "village",
+   "p": [
+    523,
+    643
+   ],
+   "d": "A marked oak post in the Caldwater shows how high the river stands. Bakers send a boy up from the city each morning in spring to read it."
+  },
+  {
+   "n": "Lendacre",
+   "k": "village",
+   "p": [
+    507,
+    655
+   ],
+   "d": "Wheat farms first ploughed on borrowed money. The last loan was paid off two generations ago, and the receipt hangs in the chapel."
+  },
+  {
+   "n": "Presswood",
+   "k": "village",
+   "p": [
+    535,
+    667
+   ],
+   "d": "Has the oldest olive press in the Vale, turned by a blind mule. Growers queue all night in autumn to be first at the stone."
+  },
+  {
+   "n": "Thornwell",
+   "k": "village",
+   "p": [
+    537,
+    623
+   ],
+   "d": "Cuts wild thyme and sage for the city's apothecaries. One well serves the houses and another serves the goats, after an incident."
+  },
+  {
+   "n": "Dryford",
+   "k": "village",
+   "p": [
+    496,
+    641
+   ],
+   "d": "A crossing on the Gravelbrook, where stepping stones do for half the year and a rope does for the rest. Melons grow in the silt."
+  },
+  {
+   "n": "Turnsluice",
+   "k": "village",
+   "p": [
+    483,
+    616
+   ],
+   "d": "Shares out the snowmelt of the Pilgrim Water among the wheat farms below. The order of turns is read aloud every spring, and disputed by noon."
+  },
+  {
+   "n": "Ridgepen",
+   "k": "village",
+   "p": [
+    461,
+    634
+   ],
+   "d": "Shepherds of the western scrub. Their flocks go up towards the ridge in summer and are shorn for the Pennybrook mills on the way back."
+  },
+  {
+   "n": "Chandlersfold",
+   "k": "village",
+   "p": [
+    528,
+    690
+   ],
+   "d": "Makes tallow and beeswax candles on the Tallow Beck. The best go to the counting houses, which work late."
+  },
+  {
+   "n": "Barkstack",
+   "k": "village",
+   "p": [
+    522,
+    704
+   ],
+   "d": "Strips cork from the southern woods, one side of each tree at a time. The year of the last cut is painted on the trunk."
+  },
+  {
+   "n": "Lampstead",
+   "k": "village",
+   "p": [
+    513,
+    714
+   ],
+   "d": "Olive growers on the narrow southern shore. They press the oil for Merchants' Light and are fined if it smokes."
+  },
+  {
+   "n": "Whitsun Oaks",
+   "k": "village",
+   "p": [
+    532,
+    698
+   ],
+   "d": "Serevani farmers with chestnuts, pigs and a little wheat. They hold their church feasts under three oaks, since the chapel seats nine."
+  },
+  {
+   "n": "Kilvar",
+   "k": "village",
+   "p": [
+    547,
+    602
+   ],
+   "d": "Darethi graziers settled the wells beside the upper Tamber. The name is an old grain measure, and theirs is slightly larger than Calderon's."
+  },
+  {
+   "n": "Axlewell",
+   "k": "village",
+   "p": [
+    581,
+    618
+   ],
+   "d": "Wheelwrights live round a covered well on the eastern road. Dry air shrinks a cart wheel, so trade is steady."
+  },
+  {
+   "n": "Vaultfoot",
+   "k": "village",
+   "p": [
+    562,
+    665
+   ],
+   "d": "Goat farmers below the iron hills. Their cheese ripens in the First Vault, where the families' silver used to be."
   }
  ],
  "rivers": [
@@ -397,6 +579,75 @@
   [
    "Gatewall",
    "Fairweight"
+  ],
+  [
+   "Calderon",
+   "Ledgerhall"
+  ],
+  [
+   "Ledgerhall",
+   "Masons' Bridge"
+  ],
+  [
+   "Pilgrim Quay",
+   "Longvault"
+  ],
+  [
+   "Scriveners' Cross",
+   "Countersign"
+  ],
+  [
+   "Calderon",
+   "Smeltersford"
+  ],
+  [
+   "Smeltersford",
+   "Redworks"
+  ],
+  [
+   "Gatewall",
+   "Ninewheel"
+  ],
+  [
+   "Ninewheel",
+   "Fairweight"
+  ],
+  [
+   "Calderon",
+   "Keelmarket"
+  ],
+  [
+   "Calderon",
+   "Gaugepost"
+  ],
+  [
+   "Calderon",
+   "Presswood"
+  ],
+  [
+   "Candlepenny",
+   "Turnsluice"
+  ],
+  [
+   "Chandlersfold",
+   "Tamberford"
+  ],
+  [
+   "Low Candle",
+   "Barkstack"
+  ],
+  [
+   "Smeltersford",
+   "Vaultfoot"
+  ],
+  [
+   "Masons' Bridge",
+   "Axlewell"
+  ],
+  [
+   "Lastwell",
+   "Dryford"
   ]
- ]
+ ],
+ "filled": 1
 }

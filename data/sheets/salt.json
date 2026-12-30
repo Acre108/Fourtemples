@@ -31,7 +31,7 @@
     341.2,
     816.6
    ],
-   "d": "The fort above the Narrows. Ships heave to beneath it, pay, and are wished a good evening at any hour."
+   "d": "The fort above the Narrows. Ships heave to beneath it, pay, and are wished a good evening at any hour. Rain cisterns water the garrison."
   },
   {
    "n": "Cartsend",
@@ -50,6 +50,51 @@
     795
    ],
    "d": "Goat farmers on thin soil. They walk their boundaries every spring, praying for rain and checking the walls."
+  },
+  {
+   "n": "Reckoning",
+   "k": "castle",
+   "p": [
+    322,
+    809
+   ],
+   "d": "The port treasurer's castle, above the Velmont road. The day's takings come up from the quay by mule, and nobody jokes with the mules."
+  },
+  {
+   "n": "Evensong",
+   "k": "town",
+   "p": [
+    297,
+    821
+   ],
+   "d": "Builds barges and barrels from Collect Wood oak. Work stops for singing at dusk, and the harbour can hear which crews were paid."
+  },
+  {
+   "n": "Creelside",
+   "k": "village",
+   "p": [
+    262,
+    785
+   ],
+   "d": "Crab fishers on the north-west shore. They weave their own pots and know nothing whatever about the cave."
+  },
+  {
+   "n": "Pennyquarry",
+   "k": "village",
+   "p": [
+    301,
+    803
+   ],
+   "d": "Cuts grey stone beside the upper Tollwater for the city's quays. Vale masons founded it, and they still charge by the block."
+  },
+  {
+   "n": "Tallowmass",
+   "k": "village",
+   "p": [
+    304,
+    828
+   ],
+   "d": "Renders fat into candles and lamp fuel for Last Office Light. The keeper is their best customer and slowest payer."
   }
  ],
  "rivers": [
@@ -259,6 +304,23 @@
   [
    "Lentenhythe",
    "Rogation"
+  ],
+  [
+   "Reckoning",
+   "Cartsend"
+  ],
+  [
+   "Saltgate",
+   "Evensong"
+  ],
+  [
+   "Evensong",
+   "Tallowmass"
+  ],
+  [
+   "Saltgate",
+   "Pennyquarry"
   ]
- ]
+ ],
+ "filled": 1
 }

@@ -33,7 +33,7 @@
     829,
     560
    ],
-   "d": "Barges change crews here for the pull up the Ishmerath to the capital. Its butter hall is larger than its church."
+   "d": "Barges change crews here for the pull up the Ishmerath to the capital. Its butter hall is larger than its church. Wells by the river supply it."
   },
   {
    "n": "Ormezareth",
@@ -42,7 +42,7 @@
     651,
     513
    ],
-   "d": "The western gatehouse, by the Glasswater. Witchfinders sent home by Dunmere are given soup here and a form to sign."
+   "d": "The western gatehouse, by the Glasswater. Witchfinders sent home by Dunmere are given soup here and a form to sign. Its well is deep."
   },
   {
    "n": "Lirazandeh",
@@ -60,7 +60,7 @@
     694,
     526
    ],
-   "d": "Darethi-speaking woodcutters, who number every tree they fell. The name comes from the word for timber."
+   "d": "Darethi-speaking woodcutters, who number every tree they fell. The name comes from the word for timber. Wells supply the houses."
   },
   {
    "n": "Hazarimeneh",
@@ -87,7 +87,7 @@
     790,
     581
    ],
-   "d": "The market for the southern herds, on the Zaremand. Qareth's traders come to buy hides and leave feeling watched."
+   "d": "The market for the southern herds, on the Zaremand. Qareth's traders come to buy hides and leave feeling watched. Wells fill the stock pens."
   },
   {
    "n": "Yasmarineth",
@@ -96,7 +96,7 @@
     848,
     516
    ],
-   "d": "The Order's largest hospital and orphan house. The care is excellent, and the lessons on magic are short."
+   "d": "The Order's largest hospital and orphan house. The care is excellent, and the lessons on magic are short. It has its own wells."
   },
   {
    "n": "Peroushavar",
@@ -124,6 +124,179 @@
     553
    ],
    "d": "Mirevaler fishing village on the headland. Witchfinders get no answers here."
+  },
+  {
+   "n": "Sarvinazeh",
+   "k": "castle",
+   "p": [
+    813,
+    518
+   ],
+   "fam": "House Solenne",
+   "seat": 1,
+   "d": "Cypress walks on a low mound above the Ishmerath. House Solenne does its arguing here, since the capital has rules about noise."
+  },
+  {
+   "n": "Tajgozaran",
+   "k": "castle",
+   "p": [
+    784,
+    480
+   ],
+   "d": "Built to lodge emperors on pilgrimage. The Order's guestmaster runs it now, beside the high road, and gives envoys from Saffrane the best beds."
+  },
+  {
+   "n": "Dezh Negaran",
+   "k": "castle",
+   "p": [
+    782,
+    592
+   ],
+   "d": "The Witchfinder's keep, where the high road leaves for Qareth. Travellers' papers are read at the gate. The well is inside the walls."
+  },
+  {
+   "n": "Dezh Anbareh",
+   "k": "castle",
+   "p": [
+    704,
+    580
+   ],
+   "d": "The Order's cellarer stores cheese, hides and seed here by the Dunmere road. The walls are thick for coolness first. Its wells never fail."
+  },
+  {
+   "n": "Didebaneh",
+   "k": "castle",
+   "p": [
+    901,
+    534
+   ],
+   "d": "The harbour warden's tower, on the causeway behind Khamoravesh. It has a clear view of every mast in Meharan Bay on days without fog."
+  },
+  {
+   "n": "Rahgozareth",
+   "k": "town",
+   "p": [
+    884,
+    510
+   ],
+   "d": "The road leaves dry pasture for the fen here. Carters change heavy wagons for light ones, and hides are traded for reeds and eels."
+  },
+  {
+   "n": "Kalakvaneh",
+   "k": "village",
+   "p": [
+    741,
+    502
+   ],
+   "d": "Raftsmen on the Perivane. Logs from the northern wood are tied up here in sixes and ridden down to the Selath."
+  },
+  {
+   "n": "Chaharchahan",
+   "k": "village",
+   "p": [
+    777,
+    519
+   ],
+   "d": "Named for its four wells, the only water on this side of the Vashumareh. Herdsmen book their turn a week ahead."
+  },
+  {
+   "n": "Cheshmandeh",
+   "k": "village",
+   "p": [
+    850,
+    498
+   ],
+   "d": "Calves are raised by the springs of the Khamora. The grass is so good that the Order counts the haystacks."
+  },
+  {
+   "n": "Namadineh",
+   "k": "village",
+   "p": [
+    822,
+    536
+   ],
+   "d": "Makes felt for the capital's bridges, wheels and temple slippers. Wool is washed at a line of wells, then trodden by whole families."
+  },
+  {
+   "n": "Shirvandeh",
+   "k": "village",
+   "p": [
+    823,
+    588
+   ],
+   "d": "A dairy village on the Damarneth. Milk goes north before dawn in carts with leather hinges."
+  },
+  {
+   "n": "Karehvand",
+   "k": "village",
+   "p": [
+    806,
+    566
+   ],
+   "d": "Churns butter for the hall at Thessavarand. Deep wells keep it hard through August."
+  },
+  {
+   "n": "Gachkuban",
+   "k": "village",
+   "p": [
+    726,
+    584
+   ],
+   "d": "Lime burners who dig chalk from the Khamideh Hills. Their wells go down eighty feet, and most of the capital is whitened from here."
+  },
+  {
+   "n": "Zangtarasheh",
+   "k": "village",
+   "p": [
+    758,
+    560
+   ],
+   "d": "Carves wooden bells for the Order's cattle, each herd with its own note. Water is drawn from chalk wells by a patient ox."
+  },
+  {
+   "n": "Shishehvar",
+   "k": "village",
+   "p": [
+    728,
+    473
+   ],
+   "d": "Fishing families on the Glass Sea. Children comb the beach for dark glass and sell the best pieces to jewellers."
+  },
+  {
+   "n": "Bidestaneh",
+   "k": "village",
+   "p": [
+    672,
+    531
+   ],
+   "d": "Willow cutters on the upper Selath. They make baskets, eel traps and cradles, and Dunmere buys most of the cradles."
+  },
+  {
+   "n": "Gullwick",
+   "k": "village",
+   "p": [
+    937,
+    518
+   ],
+   "d": "Mirevaler egg gatherers near the end of the headland. They keep rainwater ponds, geese and very few records."
+  },
+  {
+   "n": "Haftjuyeh",
+   "k": "village",
+   "p": [
+    866,
+    543
+   ],
+   "d": "Fen guides live here, on the dry western edge of the Murmurs. The sweet ponds behind the houses water their buffalo."
+  },
+  {
+   "n": "Gelabadeh",
+   "k": "village",
+   "p": [
+    862,
+    588
+   ],
+   "d": "Mud bricks are cut from the banks of the Damarneth and dried on racks. In wet years the village sells eels instead."
   }
  ],
  "rivers": [
@@ -663,6 +836,59 @@
   [
    "Khamoravesh",
    "Eelhythe"
+  ],
+  [
+   "Oriel",
+   "Sarvinazeh"
+  ],
+  [
+   "Tajgozaran",
+   "Hazarimeneh"
+  ],
+  [
+   "Melikhadora",
+   "Dezh Negaran"
+  ],
+  [
+   "Samarveneth",
+   "Dezh Anbareh"
+  ],
+  [
+   "Didebaneh",
+   "Khamoravesh"
+  ],
+  [
+   "Yasmarineth",
+   "Rahgozareth"
+  ],
+  [
+   "Kalakvaneh",
+   "Vehanissar"
+  ],
+  [
+   "Chaharchahan",
+   "Oriel"
+  ],
+  [
+   "Cheshmandeh",
+   "Yasmarineth"
+  ],
+  [
+   "Gachkuban",
+   "Samarveneth"
+  ],
+  [
+   "Karehvand",
+   "Thessavarand"
+  ],
+  [
+   "Bidestaneh",
+   "Chubar"
+  ],
+  [
+   "Shirvandeh",
+   "Melikhadora"
   ]
- ]
+ ],
+ "filled": 1
 }

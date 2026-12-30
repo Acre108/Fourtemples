@@ -50,6 +50,33 @@
     361
    ],
    "d": "Settled by Bohgarian nailmakers generations ago. Asked if they now speak Avastrian, they say they always did."
+  },
+  {
+   "n": "Stithyhold",
+   "k": "castle",
+   "p": [
+    178,
+    378
+   ],
+   "d": "The free city's old border castle, above the upper Iron river. Stithy is an old word for an anvil. An Avastrian garrison now has the keys."
+  },
+  {
+   "n": "Kailrigg",
+   "k": "village",
+   "p": [
+    148,
+    401
+   ],
+   "d": "Grows kale and turnips on ridges of seaweed and ash. It is the nearest thing Ironford has to farmland, and sells out by breakfast."
+  },
+  {
+   "n": "Tewelfoot",
+   "k": "village",
+   "p": [
+    149,
+    365
+   ],
+   "d": "A few boats and drying racks near the mouth of the Tewel. Its herring are smoked over the same charcoal that feeds the forges."
   }
  ],
  "rivers": [
@@ -272,6 +299,15 @@
   [
    "Ironford",
    "Kovnitsa"
+  ],
+  [
+   "Hammerwath",
+   "Stithyhold"
+  ],
+  [
+   "Smoor",
+   "Kailrigg"
   ]
- ]
+ ],
+ "filled": 1
 }

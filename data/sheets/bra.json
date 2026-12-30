@@ -5,7 +5,7 @@
  "climate": "Warm and mostly dry. Rain from the west wets the cork woods, crosses the plain without stopping and falls on the Shieldback, which sends some of it back as streams. Southern brooks run in spring and are dust by midsummer.",
  "living": "Wheat from the ditches, cork from the woods and iron from the Shieldback. Calderon pays for escorts on the trade road. Nearly every family has somebody in the garrisons, and wages come home more reliably than the pensions do. Water is shared before business is discussed.",
  "capital": {
-  "d": "Seat of House Brannagh, built as a camp and never quite unpacked. The streets are straight and the wells have sentries."
+  "d": "Built as a camp and never quite unpacked. The streets are straight, the wells have sentries, and the throne room was once the mess."
  },
  "ports": {},
  "towns": [
@@ -70,7 +70,7 @@
     610,
     826
    ],
-   "d": "Watches the lower Tamber. The garrison has learned to fish, since nothing else comes over the river."
+   "d": "Watches the lower Tamber. The garrison has learned to fish, since nothing else comes over the river. Its drinking water comes from a deep well."
   },
   {
    "n": "Gatehold",
@@ -98,6 +98,188 @@
     777
    ],
    "d": "Orchards between the Tamber and the Cassia. People speak Veyrish at home and Serevani at the gate."
+  },
+  {
+   "n": "Longguard",
+   "k": "castle",
+   "p": [
+    572,
+    776
+   ],
+   "fam": "House Brannagh",
+   "seat": 1,
+   "d": "Guards the Sharewater crossing on the road south. The great hall has no tapestries, only the muster rolls, and the family dines facing them."
+  },
+  {
+   "n": "Vambrace",
+   "k": "castle",
+   "p": [
+    607,
+    803
+   ],
+   "d": "The river warden's castle on the lower Tamber. Its towers all look at Qareth, and its kitchens look at a fine vegetable garden."
+  },
+  {
+   "n": "Gorget",
+   "k": "castle",
+   "p": [
+    554,
+    691
+   ],
+   "d": "The captain of escorts holds this at the throat of the Calderon road. Wagons gather in the yard until there are enough to guard."
+  },
+  {
+   "n": "Evenshare",
+   "k": "town",
+   "p": [
+    545,
+    774
+   ],
+   "d": "Grain market of the Ditchlands. Wheat is sold in the morning and ditch water in the afternoon, both by sealed measure."
+  },
+  {
+   "n": "Fourwells",
+   "k": "town",
+   "p": [
+    584,
+    826
+   ],
+   "d": "The halfway stop to Swordhaven. Three wells are for travellers, and the fourth stays covered against a bad summer."
+  },
+  {
+   "n": "Remount",
+   "k": "town",
+   "p": [
+    574,
+    721
+   ],
+   "d": "Horses fattened in the Rainfoot are broken, shod and sold here beside the Tamber. A bad one is said to have opinions."
+  },
+  {
+   "n": "Halfpay",
+   "k": "village",
+   "p": [
+    571,
+    757
+   ],
+   "d": "Old soldiers farm here on what the crown calls a pension. The hedges are dressed in line every spring."
+  },
+  {
+   "n": "Widowsacre",
+   "k": "village",
+   "p": [
+    581,
+    787
+   ],
+   "d": "Women widowed at Cinder Ford plough these strips together. They bought the oxen themselves and kept the receipt for Aurenne."
+  },
+  {
+   "n": "Drillfield",
+   "k": "village",
+   "p": [
+    546,
+    757
+   ],
+   "d": "Barley and root crops where recruits once learned to march. Nothing had to be levelled, and little has grown crooked since."
+  },
+  {
+   "n": "Sluicehouse",
+   "k": "village",
+   "p": [
+    556,
+    772
+   ],
+   "d": "Home to the keepers of the Sharewater's gates. They work by hourglass and settle quarrels before the sand runs out."
+  },
+  {
+   "n": "Ditchend",
+   "k": "village",
+   "p": [
+    592,
+    810
+   ],
+   "d": "Named for the last ditch off the Shortwater. Beyond it lie thorns, goats and three wells that are usually honest."
+  },
+  {
+   "n": "Thornmuster",
+   "k": "village",
+   "p": [
+    555,
+    810
+   ],
+   "d": "Goatherds bring the flocks in to these wells twice a year. Counting takes a week, because goats do not respect it."
+  },
+  {
+   "n": "Saddlecloth",
+   "k": "village",
+   "p": [
+    535,
+    799
+   ],
+   "d": "Weaves goat hair into blankets for the cavalry. The looms stop when the Shortwater does, since the dye needs rinsing."
+  },
+  {
+   "n": "Palmers Halt",
+   "k": "village",
+   "p": [
+    519,
+    793
+   ],
+   "d": "Pilgrims to the Southern Temple sleep here before the border. Beds are narrow and lights go out by drum."
+  },
+  {
+   "n": "Ninthyear",
+   "k": "village",
+   "p": [
+    522,
+    729
+   ],
+   "d": "Cork strippers in the heart of the Corkwood. Children's ages are reckoned by the last harvest, then rounded up."
+  },
+  {
+   "n": "Galebell",
+   "k": "village",
+   "p": [
+    508,
+    745
+   ],
+   "d": "Pig keepers and charcoal burners behind the Sunken Sea cliffs. When the bell rings by itself, the washing comes in."
+  },
+  {
+   "n": "Tiltyard",
+   "k": "village",
+   "p": [
+    566,
+    704
+   ],
+   "d": "A Vale-speaking village of cartwrights that makes wagon hoods for Calderon's traders. A tilt is a hood, not a joust."
+  },
+  {
+   "n": "Coldboots",
+   "k": "village",
+   "p": [
+    584,
+    702
+   ],
+   "d": "High grazing beside Muster Beck. Recruits arrive wet through, and the villagers sell them dry socks at a fixed price."
+  },
+  {
+   "n": "Anarvash",
+   "k": "village",
+   "p": [
+    617,
+    771
+   ],
+   "d": "Pomegranate growers near the Qareth road. The name is Veyrish for the fruit, and the garrison at Gatehold gets the bruised ones."
+  },
+  {
+   "n": "Mulefold",
+   "k": "village",
+   "p": [
+    612,
+    750
+   ],
+   "d": "Stables the mules that carry Deepwatch iron. A mule may refuse a load here, which is more than a recruit may do."
   }
  ],
  "rivers": [
@@ -486,6 +668,71 @@
   [
    "Gatehold",
    "Threesummers"
+  ],
+  [
+   "Longguard",
+   "Brannoch"
+  ],
+  [
+   "Vambrace",
+   "Haltwell"
+  ],
+  [
+   "Vambrace",
+   "Fordkeep"
+  ],
+  [
+   "Gorget",
+   "Wardcross"
+  ],
+  [
+   "Fourwells",
+   "Fordkeep"
+  ],
+  [
+   "Remount",
+   "Priorsmill"
+  ],
+  [
+   "Remount",
+   "Tiltyard"
+  ],
+  [
+   "Tiltyard",
+   "Wardcross"
+  ],
+  [
+   "Brannoch",
+   "Halfpay"
+  ],
+  [
+   "Haltwell",
+   "Thornmuster"
+  ],
+  [
+   "Vesting",
+   "Saddlecloth"
+  ],
+  [
+   "Evenshare",
+   "Vesting"
+  ],
+  [
+   "Cork Muster",
+   "Ninthyear"
+  ],
+  [
+   "Cork Muster",
+   "Galebell"
+  ],
+  [
+   "Threesummers",
+   "Mulefold"
+  ],
+  [
+   "Remount",
+   "Coldboots"
   ]
- ]
+ ],
+ "filled": 1
 }

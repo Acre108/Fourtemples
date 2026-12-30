@@ -112,6 +112,197 @@
     407
    ],
    "d": "A Mirevaler village near the peninsula's tip. The boats come in after dark."
+  },
+  {
+   "n": "Arghavandezh",
+   "k": "castle",
+   "p": [
+    788,
+    404
+   ],
+   "fam": "House Amaranth",
+   "seat": 1,
+   "d": "The Amaranth citadel, older than the palace, above the Amarisande and the mine road. Its guard parades in gilt armour and is owed for the polish."
+  },
+  {
+   "n": "Sangarvesht",
+   "k": "castle",
+   "p": [
+    808,
+    347
+   ],
+   "d": "The Warden of the North's citadel, where the north road meets the upper Tahmirane. Nine towers stand round it. Three have roofs, and he moves between them."
+  },
+  {
+   "n": "Shekarvand",
+   "k": "castle",
+   "p": [
+    795,
+    447
+   ],
+   "d": "The Master of the Hunt keeps this castle over the Oriel road, near the head of the Ilvarend. The kennels are heated. The garrison has raised the matter."
+  },
+  {
+   "n": "Daryabanur",
+   "k": "castle",
+   "p": [
+    871,
+    383
+   ],
+   "d": "The Admiral of the Gulf's citadel above Serapharan, with rock cisterns and a splendid sea wall. Net menders rent the lower rooms, which pays the watch."
+  },
+  {
+   "n": "Qatranis",
+   "k": "town",
+   "p": [
+    905,
+    338
+   ],
+   "d": "Pitch, tar and rope, from pine brought down out of the Samarovane. Every boat on the gulf is black with it, and so are most of the townsfolk."
+  },
+  {
+   "n": "Varzagavel",
+   "k": "town",
+   "p": [
+    839,
+    461
+   ],
+   "d": "The ox market of the south, by the head of the Pelishtar. Teams are sold here for the Marriage Portion, usually on credit and always with a speech."
+  },
+  {
+   "n": "Rangarazeh",
+   "k": "town",
+   "p": [
+    852,
+    383
+   ],
+   "d": "Dyers on the Tahmirane, one stage below the wool washers. The brown Zerevane is no use to them, so they guard the clear water. The name means dyers."
+  },
+  {
+   "n": "Gavaznar",
+   "k": "village",
+   "p": [
+    772,
+    440
+   ],
+   "d": "Foresters who fence the Royal Chase and feed its deer in hard winters. In other winters, their neighbours note, the smoke smells of venison."
+  },
+  {
+   "n": "Chaharsuveth",
+   "k": "village",
+   "p": [
+    816,
+    390
+   ],
+   "d": "Four roads and four inns, where the harbour road meets the north road. The wells are deep, and each inn claims the sweetest. The name means crossroads."
+  },
+  {
+   "n": "Jahazimar",
+   "k": "village",
+   "p": [
+    762,
+    358
+   ],
+   "d": "Shepherds on the Dowager's Heath, living by a line of small springs. The name means dowry, and the best ewe still goes to the palace each spring."
+  },
+  {
+   "n": "Kahrobeth",
+   "k": "village",
+   "p": [
+    838,
+    333
+   ],
+   "d": "Combs the shingle for amber at the mouth of the Vashireth. After a gale the whole village is on the beach before it is light."
+  },
+  {
+   "n": "Golabarine",
+   "k": "village",
+   "p": [
+    855,
+    409
+   ],
+   "d": "Rose growers on the lower Amarisande. Petals are picked before sunrise and sent up to Shemiravel by boat, under wet sacking."
+  },
+  {
+   "n": "Murghabel",
+   "k": "village",
+   "p": [
+    853,
+    370
+   ],
+   "d": "Goose and duck keepers among the ponds of the lower heath. Down goes to the palace for pillows, and the bill goes with it."
+  },
+  {
+   "n": "Zoraqeth",
+   "k": "village",
+   "p": [
+    874,
+    407
+   ],
+   "d": "Where the court barges are laid up, at the mouth of the Amarisande. The boatmen fish from the smaller ones and keep the gilding out of the wet."
+  },
+  {
+   "n": "Nahangur",
+   "k": "village",
+   "p": [
+    896,
+    317
+   ],
+   "d": "A fishing village at the cold end of the peninsula. Whales wash up here now and then, and their ribs make the roof beams and the garden gates."
+  },
+  {
+   "n": "Badgirane",
+   "k": "village",
+   "p": [
+    922,
+    361
+   ],
+   "d": "Low houses on the outer shore, with turf roofs held down by nets. Rain is caught in cisterns, usually sideways. The name means wind catcher."
+  },
+  {
+   "n": "Spratwick",
+   "k": "village",
+   "p": [
+    915,
+    385
+   ],
+   "d": "Mirevaler boatbuilders in the pines behind the old warships. Their own hulls contain some very good Veyrish oak."
+  },
+  {
+   "n": "Shokhmareh",
+   "k": "village",
+   "p": [
+    832,
+    481
+   ],
+   "d": "Heavy plough land along the Oriel border, drained by straight ditches. The straightest furrow wins a ham each spring. The name means furrow."
+  },
+  {
+   "n": "Abrishamel",
+   "k": "village",
+   "p": [
+    886,
+    482
+   ],
+   "d": "Mulberry groves and silkworm sheds in the mildest corner of the kingdom, watered by wells. For a month in spring everyone whispers so the worms can eat."
+  },
+  {
+   "n": "Kalakavar",
+   "k": "village",
+   "p": [
+    850,
+    446
+   ],
+   "d": "Raftsmen who steer Sumaveth's oak round the bends of the Ilvarend. A lost log belongs to whoever finds it, so they count carefully."
+  },
+  {
+   "n": "Sadafune",
+   "k": "village",
+   "p": [
+    878,
+    426
+   ],
+   "d": "Oysters and mother-of-pearl from a quiet stretch of the coast, with a stream for the washing sheds. Most courtly buttons start here."
   }
  ],
  "rivers": [
@@ -618,6 +809,71 @@
   [
    "Bridge of Eleven Bows",
    "Serapharan"
+  ],
+  [
+   "Saffrane",
+   "Arghavandezh"
+  ],
+  [
+   "Sangarvesht",
+   "Ashkeveran"
+  ],
+  [
+   "Saffrane",
+   "Shekarvand"
+  ],
+  [
+   "Serapharan",
+   "Daryabanur"
+  ],
+  [
+   "Rangarazeh",
+   "Serapharan"
+  ],
+  [
+   "Kelisandar",
+   "Qatranis"
+  ],
+  [
+   "Varzagavel",
+   "Bazharene"
+  ],
+  [
+   "Varzagavel",
+   "Sumaveth"
+  ],
+  [
+   "Mirzelane",
+   "Gavaznar"
+  ],
+  [
+   "Shemiravel",
+   "Golabarine"
+  ],
+  [
+   "Golabarine",
+   "Zoraqeth"
+  ],
+  [
+   "Qatranis",
+   "Nahangur"
+  ],
+  [
+   "Varzagavel",
+   "Shokhmareh"
+  ],
+  [
+   "Bazharene",
+   "Abrishamel"
+  ],
+  [
+   "The Rotting Fleet",
+   "Spratwick"
+  ],
+  [
+   "Rangarazeh",
+   "Murghabel"
   ]
- ]
+ ],
+ "filled": 1
 }

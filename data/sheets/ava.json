@@ -162,7 +162,7 @@
     714,
     280
    ],
-   "d": "Grain town with a Darethi quarter of clerks and scale-makers. It is named for the public scales."
+   "d": "Grain town with a Darethi quarter of clerks and scale-makers. It is named for the public scales, which stand beside the public wells."
   },
   {
    "n": "Kanisar",
@@ -171,7 +171,7 @@
     801,
     278
    ],
-   "d": "A Veyrish silver mine, worked by torchlight in galleries tall enough for processions. Output is up. Processions are down."
+   "d": "A Veyrish silver mine, watered by cisterns and worked by torchlight in galleries tall enough for processions. Output is up. Processions are down."
   },
   {
    "n": "Arvandar",
@@ -180,7 +180,502 @@
     781,
     325
    ],
-   "d": "A hill fort that opened its gates last autumn for five months' back pay. The table it was counted out on is kept in the yard."
+   "d": "A hill fort that opened its gates last autumn for five months' back pay. The table it was counted out on is kept in the yard, by the cistern."
+  },
+  {
+   "n": "Storozhna",
+   "k": "castle",
+   "p": [
+    697,
+    224
+   ],
+   "d": "Guards the road south out of the capital. The city garrison sleeps in what were guest bedrooms, eleven to a room, and draws its water from the old kitchen well."
+  },
+  {
+   "n": "Ambarna",
+   "k": "castle",
+   "p": [
+    699,
+    262
+   ],
+   "d": "Watches the meeting of the Rozhana and the Strela. The great hall is a granary now, and the name was changed to suit. Ambar means barn."
+  },
+  {
+   "n": "Zaslon",
+   "k": "castle",
+   "p": [
+    507,
+    237
+   ],
+   "d": "Shuts the road below the Northern Pass when it needs shutting. The snow gangs are quartered here and dry their boots in the chapel."
+  },
+  {
+   "n": "Bukvarna",
+   "k": "castle",
+   "p": [
+    451,
+    231
+   ],
+   "d": "Stands over the high road's crossing of the Belka. Now a boarding school for miners' children, who have carved their names in the thrones."
+  },
+  {
+   "n": "Vetragrad",
+   "k": "castle",
+   "p": [
+    336,
+    280
+   ],
+   "d": "A burnt shell above the upper Vetra, on the way to the Holt Pass. Carters stable their horses in the one tower that still has a roof."
+  },
+  {
+   "n": "Rathwen Keep",
+   "k": "castle",
+   "p": [
+    227,
+    345
+   ],
+   "d": "An Ordanic castle on the road to Cinder Ford. The West March uses it as a hospital, so the drawbridge stays down."
+  },
+  {
+   "n": "Opisna",
+   "k": "castle",
+   "p": [
+    255,
+    223
+   ],
+   "d": "Holds the paper of the old regime in a castle on the Smolka. Nine clerks are listing the names of everyone taken for the Draw."
+  },
+  {
+   "n": "Dezh Vahrameh",
+   "k": "castle",
+   "p": [
+    781,
+    241
+   ],
+   "d": "A Veyrish citadel above the lower Strela, half ruined long before the East March came. The sound half has a cistern and stables remounts."
+  },
+  {
+   "n": "Sanets",
+   "k": "town",
+   "p": [
+    388,
+    166
+   ],
+   "d": "Sledge-makers' town where the forest gives out. Everyone going north changes wheels for runners here, and pays to store the wheels."
+  },
+  {
+   "n": "Kozhevets",
+   "k": "town",
+   "p": [
+    440,
+    122
+   ],
+   "d": "Tanners at the meeting of the Olenya and the Belka. The autumn hide fair fills the town for a week and the air for a month."
+  },
+  {
+   "n": "Rosstan",
+   "k": "town",
+   "p": [
+    499,
+    205
+   ],
+   "d": "Grew up at the crossroads where the temple road, the high road and the pass road meet. It has nine inns and very few pilgrims."
+  },
+  {
+   "n": "Paromna",
+   "k": "town",
+   "p": [
+    760,
+    195
+   ],
+   "d": "Keeps the ferry on the Seldra. In June the crossing takes half a morning, and by August the ferrymen are cutting hay."
+  },
+  {
+   "n": "Gandomar",
+   "k": "town",
+   "p": [
+    745,
+    304
+   ],
+   "d": "A Darethi wheat market, built round four deep wells. Every bargain is written down twice, and each side keeps the other's copy."
+  },
+  {
+   "n": "Volovar",
+   "k": "town",
+   "p": [
+    602,
+    220
+   ],
+   "d": "Ox market on the high road. Teams are bought here to haul grain west, and the older beasts know the way."
+  },
+  {
+   "n": "Kapustna",
+   "k": "village",
+   "p": [
+    713,
+    227
+   ],
+   "d": "Grows the capital's cabbages on river silt by the Stolna. The pickling sheds run from first frost until the barrels run out."
+  },
+  {
+   "n": "Kazarka",
+   "k": "village",
+   "p": [
+    675,
+    249
+   ],
+   "d": "Goose keepers beside the Rozlivy. The houses stand on earth banks, and in flood weeks the children go to lessons by punt."
+  },
+  {
+   "n": "Uglinka",
+   "k": "village",
+   "p": [
+    654,
+    188
+   ],
+   "d": "Charcoal for the Zhelezar furnaces. The nearest trees went long ago, so the wood now comes in by sledge."
+  },
+  {
+   "n": "Nerpino",
+   "k": "village",
+   "p": [
+    157,
+    215
+   ],
+   "d": "A sealing village on the outer shore of the Kosa. The boats are hide over whalebone, since no tree grows within two days' walk."
+  },
+  {
+   "n": "Loghurst",
+   "k": "village",
+   "p": [
+    185,
+    262
+   ],
+   "d": "Ordanic families cut spruce here and drag it to the gulf with horses. They came for one winter, some eighty years ago."
+  },
+  {
+   "n": "Klykovo",
+   "k": "village",
+   "p": [
+    355,
+    75
+   ],
+   "d": "Walrus hunters on the north-western cape. The meeting house has a doorway of tusks and a draught to match."
+  },
+  {
+   "n": "Stadnitsa",
+   "k": "village",
+   "p": [
+    405,
+    148
+   ],
+   "d": "Winter quarters for reindeer herders. In summer only the very old, the very young and one bored constable stay behind."
+  },
+  {
+   "n": "Paltusna",
+   "k": "village",
+   "p": [
+    344,
+    112
+   ],
+   "d": "Fishes for halibut from open boats in summer and through holes in the sea ice after that. Hauls go to Lednik Quay by dog team."
+  },
+  {
+   "n": "Krepets",
+   "k": "village",
+   "p": [
+    298,
+    287
+   ],
+   "d": "Cuts pit props for the tin diggings and floats the spare down the Vetra. Its own houses are noticeably well propped."
+  },
+  {
+   "n": "Bochary",
+   "k": "village",
+   "p": [
+    326,
+    288
+   ],
+   "d": "Coopers on the upper Vetra. Their barrels go over the Holt Pass empty and are said to come back heavier."
+  },
+  {
+   "n": "Grechina",
+   "k": "village",
+   "p": [
+    482,
+    208
+   ],
+   "d": "Buckwheat country, on soil too thin for rye. The village feeds the candle-makers of Svechna and is paid partly in stubs."
+  },
+  {
+   "n": "Solomna",
+   "k": "village",
+   "p": [
+    541,
+    226
+   ],
+   "d": "Rye on the Rzhana. The straw is worth almost as much as the grain, and is plaited all winter into hats, mats and beehives."
+  },
+  {
+   "n": "Lnovka",
+   "k": "village",
+   "p": [
+    528,
+    203
+   ],
+   "d": "Flax fields north of the high road. In September the whole village smells of rotting stalks, which is how linen begins."
+  },
+  {
+   "n": "Pasechna",
+   "k": "village",
+   "p": [
+    548,
+    238
+   ],
+   "d": "Bee village under Golova, watered by springs at the mountain's foot. Hives are carried indoors for winter and given the best room."
+  },
+  {
+   "n": "Vedernik",
+   "k": "village",
+   "p": [
+    474,
+    233
+   ],
+   "d": "Named for its buckets. The well water is forty feet down, and the barley is worth the hauling."
+  },
+  {
+   "n": "Gumnishche",
+   "k": "village",
+   "p": [
+    585,
+    239
+   ],
+   "d": "The threshing floor of the upper Rzhana. Six villages bring their sheaves, and all six think they were fifth in the queue."
+  },
+  {
+   "n": "Yachmenka",
+   "k": "village",
+   "p": [
+    625,
+    251
+   ],
+   "d": "Barley and beer on the Rozhana. The brewers keep back a tenth for tasting, a figure nobody has audited twice."
+  },
+  {
+   "n": "Syrovets",
+   "k": "village",
+   "p": [
+    650,
+    235
+   ],
+   "d": "Cheesemakers. Their cattle follow the flood off the Rozlivy each spring, and the wheels ripen in old grain pits."
+  },
+  {
+   "n": "Karavay",
+   "k": "village",
+   "p": [
+    714,
+    264
+   ],
+   "d": "Bakes hard loaves for the carters going up to Strela Bridge. The oven is communal, the well is shared and the recipe is disputed."
+  },
+  {
+   "n": "Lukovna",
+   "k": "village",
+   "p": [
+    713,
+    304
+   ],
+   "d": "Onions, garlic and wheat along the Mezha. The strings hang from every eave by autumn, and hide some of the windows."
+  },
+  {
+   "n": "Polynets",
+   "k": "village",
+   "p": [
+    689,
+    281
+   ],
+   "d": "Sheep and thin wheat on the dry side of the Strela, around two brackish wells. The mutton comes ready salted, they say."
+  },
+  {
+   "n": "Chahkand",
+   "k": "village",
+   "p": [
+    736,
+    318
+   ],
+   "d": "Darethi well-diggers settled here and found water at the ninth attempt. The other eight holes are now cellars."
+  },
+  {
+   "n": "Lakhtino",
+   "k": "village",
+   "p": [
+    533,
+    77
+   ],
+   "d": "Seal hunters at the mouth of the Morozna. The houses are turf and driftwood, and are found in winter by their chimneys."
+  },
+  {
+   "n": "Zimovets",
+   "k": "village",
+   "p": [
+    549,
+    143
+   ],
+   "d": "A halt on the frozen Morozna. Sledge drivers get soup, dry socks and a dog doctor. In summer it goes back to fishing."
+  },
+  {
+   "n": "Gagachna",
+   "k": "village",
+   "p": [
+    586,
+    88
+   ],
+   "d": "Gathers eider down from the nests on the north shore. The ducks are guarded like bank clerks, and are better fed."
+  },
+  {
+   "n": "Degotna",
+   "k": "village",
+   "p": [
+    318,
+    217
+   ],
+   "d": "Boils pitch from pine stumps near the head of the Smolka. Boats all down the coast are black with its work."
+  },
+  {
+   "n": "Kunitsky",
+   "k": "village",
+   "p": [
+    301,
+    185
+   ],
+   "d": "Marten trappers on the forest coast. Each family has its own trap line, passed down by marriage and argued over at funerals."
+  },
+  {
+   "n": "Kelpstead",
+   "k": "village",
+   "p": [
+    172,
+    299
+   ],
+   "d": "An Ordanic shore village that burns seaweed for glass and soap. Weed is raked in after gales, by moonlight if need be."
+  },
+  {
+   "n": "Cruckholt",
+   "k": "village",
+   "p": [
+    216,
+    351
+   ],
+   "d": "Shapes oak house frames in Rathwen Wood. Every beam is numbered in Ordanic, which confuses the new inspectors."
+  },
+  {
+   "n": "Setnya",
+   "k": "village",
+   "p": [
+    736,
+    140
+   ],
+   "d": "Nets char and cod from an open beach. The nets are knotted all winter and mended all summer."
+  },
+  {
+   "n": "Yagelna",
+   "k": "village",
+   "p": [
+    792,
+    167
+   ],
+   "d": "Herders bring reindeer here for the grey moss and the sea wind, which keeps off flies. Drinking water is melted snow or a tarn."
+  },
+  {
+   "n": "Senokosets",
+   "k": "village",
+   "p": [
+    738,
+    194
+   ],
+   "d": "Cuts hay from the Seldra flats in six weeks of hard work. It feeds the capital's horses for the other forty-six."
+  },
+  {
+   "n": "Golandeh",
+   "k": "village",
+   "p": [
+    774,
+    254
+   ],
+   "d": "Rose terraces in the Sarvand Hills, watered from rock cisterns. The rose water goes to temples, or did."
+  },
+  {
+   "n": "Kahrubaneh",
+   "k": "village",
+   "p": [
+    829,
+    284
+   ],
+   "d": "Fishes the mouth of the Ardeshan and polishes amber from the strand. Visitors are shown the small pieces."
+  },
+  {
+   "n": "Berestets",
+   "k": "village",
+   "p": [
+    263,
+    254
+   ],
+   "d": "Peels birch bark at the edge of the Medvezha for boxes, shoes and roofs. Doors here open inwards, because of snow and bears."
+  },
+  {
+   "n": "Plotovo",
+   "k": "village",
+   "p": [
+    248,
+    291
+   ],
+   "d": "Binds logs into rafts on the middle Vetra. A good crew reaches Splavna in four days and walks back in seven."
+  },
+  {
+   "n": "Pestsovo",
+   "k": "village",
+   "p": [
+    505,
+    102
+   ],
+   "d": "Fox trappers in the Sledgelands. Their stores are raised on tall posts, out of reach of the snow and the dogs."
+  },
+  {
+   "n": "Kopytna",
+   "k": "village",
+   "p": [
+    473,
+    142
+   ],
+   "d": "Watches the spring reindeer crossing of the Olenya. The hunters may not start until the first hundred are over."
+  },
+  {
+   "n": "Yukolna",
+   "k": "village",
+   "p": [
+    478,
+    78
+   ],
+   "d": "Dries fish on racks along the ice coast. Most of it feeds sledge dogs, and the rest feeds their owners."
+  },
+  {
+   "n": "Klyukva Bor",
+   "k": "village",
+   "p": [
+    384,
+    214
+   ],
+   "d": "Cranberry pickers on a pine ridge in the Komarna. It is the only dry ground for miles, and the graveyard has the best of it."
+  },
+  {
+   "n": "Goncharna",
+   "k": "village",
+   "p": [
+    446,
+    246
+   ],
+   "d": "Potters working river clay on the upper Belka. Medenka buys the crucibles, and the cracked ones edge the gardens."
   }
  ],
  "rivers": [
@@ -1051,6 +1546,159 @@
   [
    "Ustrela",
    "Kanisar"
+  ],
+  [
+   "Storozhna",
+   "Kapustna"
+  ],
+  [
+   "Avastria",
+   "Kapustna"
+  ],
+  [
+   "Ambarna",
+   "Vesovo"
+  ],
+  [
+   "Ambarna",
+   "Kazarka"
+  ],
+  [
+   "Kazarka",
+   "Narodin"
+  ],
+  [
+   "Zaslon",
+   "The Northern Pass"
+  ],
+  [
+   "Zaslon",
+   "Rosstan"
+  ],
+  [
+   "Zaslon",
+   "Pasechna"
+  ],
+  [
+   "Bukvarna",
+   "Goncharna"
+  ],
+  [
+   "Bukvarna",
+   "Sigovo"
+  ],
+  [
+   "Vetragrad",
+   "Bochary"
+  ],
+  [
+   "Rathwen Keep",
+   "Cruckholt"
+  ],
+  [
+   "Opisna",
+   "Pilnya"
+  ],
+  [
+   "Opisna",
+   "Degotna"
+  ],
+  [
+   "Dezh Vahrameh",
+   "Ustrela"
+  ],
+  [
+   "Dezh Vahrameh",
+   "Golandeh"
+  ],
+  [
+   "Sanets",
+   "Lednik Quay"
+  ],
+  [
+   "Sanets",
+   "Letny Palace"
+  ],
+  [
+   "Sanets",
+   "Stadnitsa"
+  ],
+  [
+   "Kozhevets",
+   "Parna Falls"
+  ],
+  [
+   "Kozhevets",
+   "Kopytna"
+  ],
+  [
+   "Paromna",
+   "Seldyanka"
+  ],
+  [
+   "Paromna",
+   "Senokosets"
+  ],
+  [
+   "Gandomar",
+   "East March camp"
+  ],
+  [
+   "Gandomar",
+   "Vesovo"
+  ],
+  [
+   "Gandomar",
+   "Chahkand"
+  ],
+  [
+   "Volovar",
+   "Mlynarka"
+  ],
+  [
+   "Mlynarka",
+   "Gumnishche"
+  ],
+  [
+   "Narodin",
+   "Yachmenka"
+  ],
+  [
+   "Brodenka",
+   "Solomna"
+  ],
+  [
+   "Brodenka",
+   "Lnovka"
+  ],
+  [
+   "Vesovo",
+   "Lukovna"
+  ],
+  [
+   "Vesovo",
+   "Karavay"
+  ],
+  [
+   "Splavna",
+   "Kelpstead"
+  ],
+  [
+   "Trivoda",
+   "Plotovo"
+  ],
+  [
+   "Medenka",
+   "Klyukva Bor"
+  ],
+  [
+   "Kanisar",
+   "Kahrubaneh"
+  ],
+  [
+   "Zhelezar",
+   "Uglinka"
   ]
- ]
+ ],
+ "filled": 1
 }

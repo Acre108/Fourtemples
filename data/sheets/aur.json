@@ -5,7 +5,7 @@
  "climate": "Warm and damp, though the Ice Wall is close. Heat rising from the Underfire keeps frost off the fields and fills the winter with fog. Rain comes from the west and thins out towards Brannoch.",
  "living": "Timber, fish and one real stretch of wheat beside the temple. That wheat needs the Sowing Stone, which has been fading since the Northern Temple fell silent. Black soil under the Emberland grows vines and beans. The rest of the bread comes over the Narrows from Velmont, which Aurenne would rather not discuss.",
  "capital": {
-  "d": "Seat of House Aurel. The Sovereign's processions start here and end at the temple."
+  "d": "The Sovereign rules, judges and leads prayers here. The processions start at the palace steps and end at the temple."
  },
  "known": {
   "Southern Temple": "Lit, and never out of House Aurel's hands. The Sovereign carries the first sheaf in here at harvest."
@@ -108,7 +108,7 @@
     668,
     902
    ],
-   "d": "Farms on the ash slopes below Mount Aurel. The soil is worth the risk."
+   "d": "Farms on the ash slopes below Mount Aurel. The soil is worth the risk. Rain drains straight through it, so every yard has a cistern."
   },
   {
    "n": "Far Vigil",
@@ -145,6 +145,251 @@
     862
    ],
    "d": "Fishing village beside the warm crater lake. Its nets never freeze."
+  },
+  {
+   "n": "Candlemas",
+   "k": "castle",
+   "p": [
+    433,
+    832
+   ],
+   "fam": "House Aurel",
+   "seat": 1,
+   "d": "The dynasty's own house, on the road south of the capital. Its chapel lamp is lit from the temple flame each winter and carried here on foot."
+  },
+  {
+   "n": "Nocturn",
+   "k": "castle",
+   "p": [
+    351,
+    834
+   ],
+   "d": "Aurenne's watch on the Narrows. The night office comes after Compline, and this castle looks across the water at it."
+  },
+  {
+   "n": "Offertory",
+   "k": "castle",
+   "p": [
+    583,
+    853
+   ],
+   "d": "A crown bailiff watches the road up from Swordhaven. Brannoch's supply wagons pass under the windows and are always counted."
+  },
+  {
+   "n": "Embertide",
+   "k": "castle",
+   "p": [
+    668,
+    860
+   ],
+   "d": "The Warden of the Neck lives here, south of the Emberneck. Riders go up to the customs hut each week, and no further."
+  },
+  {
+   "n": "Litany",
+   "k": "castle",
+   "p": [
+    228,
+    800
+   ],
+   "d": "Commands the only road down the strip. The crown keeps its proofs of ownership here in eleven chests, one of them locked by mistake."
+  },
+  {
+   "n": "Gleaning",
+   "k": "town",
+   "p": [
+    552,
+    857
+   ],
+   "d": "Thornland goats and temple wheat change hands at this ring of wells. The poor may still gather what the reapers drop."
+  },
+  {
+   "n": "Antiphon",
+   "k": "town",
+   "p": [
+    257,
+    816
+   ],
+   "d": "Two parishes on either side of the strip road, with a market between them. Their bells take turns, by long agreement."
+  },
+  {
+   "n": "Homily",
+   "k": "town",
+   "p": [
+    748,
+    865
+   ],
+   "d": "The far east's only market, near the mouth of Vigil Beck. Priests visit so rarely that they preach a whole season at once."
+  },
+  {
+   "n": "Allhallows",
+   "k": "town",
+   "p": [
+    498,
+    920
+   ],
+   "d": "Fishers and foresters trade here at the wet western end of the Emberland. The autumn feast empties every larder before the storms."
+  },
+  {
+   "n": "Terce",
+   "k": "village",
+   "p": [
+    367,
+    839
+   ],
+   "d": "Eel trappers and woodcutters in the western woods. They supply Nocturn with supper and with most of its news."
+  },
+  {
+   "n": "Thurible",
+   "k": "village",
+   "p": [
+    384,
+    801
+   ],
+   "d": "Gathers laurel gum in the Sungrove for temple incense. The whole village smells of a feast day, including the dogs."
+  },
+  {
+   "n": "Amen",
+   "k": "village",
+   "p": [
+    382,
+    872
+   ],
+   "d": "Logs are caught on a chain here before the ocean can have them. It takes its name from where it stands, at the end of the Versicle."
+  },
+  {
+   "n": "Blossomtide",
+   "k": "village",
+   "p": [
+    479,
+    776
+   ],
+   "d": "Pears and quinces ripen on this sheltered shore of the Sunken Sea. The schools at Plainsong buy the fruit and steal the rest."
+  },
+  {
+   "n": "Ploughtide",
+   "k": "village",
+   "p": [
+    470,
+    822
+   ],
+   "d": "The Sovereign's spring walk begins in these fields. Since the harvests thinned, people have watched the feet as well as the prayers."
+  },
+  {
+   "n": "Seedtime",
+   "k": "village",
+   "p": [
+    497,
+    795
+   ],
+   "d": "Keeps the seed corn for the temple farms in stone jars. Each jar has a year on it, and the last two are under guard."
+  },
+  {
+   "n": "Abstinence",
+   "k": "village",
+   "p": [
+    478,
+    863
+   ],
+   "d": "A beach village that salts fish for fast days, when the wheatlands may not eat meat. Devout years are good years."
+  },
+  {
+   "n": "Earlysown",
+   "k": "village",
+   "p": [
+    505,
+    854
+   ],
+   "d": "Beans and onions come up a month ahead beside the Warm Ground. The wells are warm too, so drinking water is left out overnight."
+  },
+  {
+   "n": "Priestholt",
+   "k": "village",
+   "p": [
+    168,
+    783
+   ],
+   "d": "Foresters' cottages in the western strip. The name is Ordanic and the chapel is Serevani, which the villagers find less odd than visitors do."
+  },
+  {
+   "n": "Advent",
+   "k": "village",
+   "p": [
+    191,
+    755
+   ],
+   "d": "The first Aurenne village on the road from Farhold, named for its arrivals. Every second house is an inn."
+  },
+  {
+   "n": "Lavabo",
+   "k": "village",
+   "p": [
+    243,
+    861
+   ],
+   "d": "Washes linen in pools heated by the Kettle. Altar cloths come from as far as the capital, and fishermen's shirts go in last."
+  },
+  {
+   "n": "Highnave",
+   "k": "village",
+   "p": [
+    282,
+    846
+   ],
+   "d": "Founded uphill by the parish that lost the Drowned Chapel. The new church is small, plain and a long way from the lake."
+  },
+  {
+   "n": "Maundy",
+   "k": "village",
+   "p": [
+    674,
+    870
+   ],
+   "d": "A bathing village at the mouth of the Warmwater. Soldiers from Embertide come down to wash their feet, which suits the name."
+  },
+  {
+   "n": "Fogbell",
+   "k": "village",
+   "p": [
+    702,
+    851
+   ],
+   "d": "Fishing families on the shore of Vigil Bay. Someone rings the bell through every fog, so the children learn to count by it."
+  },
+  {
+   "n": "Wildhallow",
+   "k": "village",
+   "p": [
+    773,
+    836
+   ],
+   "d": "Boils pine tar at the edge of the Farwood. The oldest resident takes the services, having once met a bishop."
+  },
+  {
+   "n": "Chalice",
+   "k": "village",
+   "p": [
+    588,
+    929
+   ],
+   "d": "Vines on black soil above the lower Cinder Rill. The best barrel goes to the temple, and three villages dispute which one is best."
+  },
+  {
+   "n": "Contrition",
+   "k": "village",
+   "p": [
+    535,
+    917
+   ],
+   "d": "Charcoal burners on the forest road west of Penitence. They hold that the two places were named in the wrong order."
+  },
+  {
+   "n": "Beanfeast",
+   "k": "village",
+   "p": [
+    640,
+    914
+   ],
+   "d": "Black beans grow as high as the eaves on these old flows. The harvest supper has one dish, served eleven ways."
   }
  ],
  "rivers": [
@@ -639,6 +884,91 @@
   [
    "Procession Bridge",
    "Southern Temple"
+  ],
+  [
+   "Aurenne",
+   "Candlemas"
+  ],
+  [
+   "Canticle",
+   "Thurible"
+  ],
+  [
+   "Thurible",
+   "Nocturn"
+  ],
+  [
+   "Nocturn",
+   "Terce"
+  ],
+  [
+   "Offertory",
+   "Swordhaven"
+  ],
+  [
+   "Gleaning",
+   "Offertory"
+  ],
+  [
+   "Firstsheaf",
+   "Gleaning"
+  ],
+  [
+   "Blackmantle",
+   "Embertide"
+  ],
+  [
+   "Embertide",
+   "Maundy"
+  ],
+  [
+   "Fogbell",
+   "Far Vigil"
+  ],
+  [
+   "Eastclaim",
+   "Litany"
+  ],
+  [
+   "Litany",
+   "Antiphon"
+  ],
+  [
+   "Antiphon",
+   "Highnave"
+  ],
+  [
+   "Kettleside",
+   "Lavabo"
+  ],
+  [
+   "Far Vigil",
+   "Homily"
+  ],
+  [
+   "Penitence",
+   "Contrition"
+  ],
+  [
+   "Contrition",
+   "Allhallows"
+  ],
+  [
+   "Canticle",
+   "Amen"
+  ],
+  [
+   "Vesper",
+   "Earlysown"
+  ],
+  [
+   "Oldcustom",
+   "Priestholt"
+  ],
+  [
+   "Penitence",
+   "Chalice"
   ]
- ]
+ ],
+ "filled": 1
 }

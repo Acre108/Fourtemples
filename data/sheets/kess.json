@@ -62,7 +62,7 @@
     475,
     301
    ],
-   "d": "Means Outspoken, a name chosen after the rising. It has held four meetings about changing it back."
+   "d": "Means Outspoken, a name chosen after the rising. It has held four meetings about changing it back. The meetings are held round the well."
   },
   {
    "n": "Pashmar",
@@ -80,7 +80,7 @@
     529,
     319
    ],
-   "d": "Estate village of the Brisk family, who joined the rising early. The villagers say they joined it the day before."
+   "d": "Estate village of the Brisk family, who joined the rising early. The villagers say they joined it the day before. They share two good wells."
   },
   {
    "n": "Poklon",
@@ -89,7 +89,157 @@
     490,
     377
    ],
-   "d": "A hill shrine on the way south. The names on the Draw Board are read before every service, however long it takes."
+   "d": "A hill shrine on the way south. The names on the Draw Board are read before every service, however long it takes. A small spring rises behind the altar."
+  },
+  {
+   "n": "Vysokar",
+   "k": "castle",
+   "p": [
+    503,
+    274
+   ],
+   "fam": "the Revel family",
+   "seat": 1,
+   "d": "The Revel family's seat, on a rise above the high road from the Northern Pass. The deer on the gateposts date from before the Commons."
+  },
+  {
+   "n": "Dvurechna",
+   "k": "castle",
+   "p": [
+    531,
+    352
+   ],
+   "fam": "the Quillon family",
+   "seat": 1,
+   "d": "Home of the Quillon family, between the Zelna and the Kessen. The name means two rivers. It drinks from a well, as both have been in the cellars."
+  },
+  {
+   "n": "Tverdina",
+   "k": "castle",
+   "p": [
+    535,
+    317
+   ],
+   "fam": "the Brisk family",
+   "seat": 1,
+   "d": "The Brisk family keeps this square stone house above the Mokrina. The gate has stood open since the rising, by the family's own order."
+  },
+  {
+   "n": "Sukonna",
+   "k": "town",
+   "p": [
+    560,
+    302
+   ],
+   "d": "Weavers and fullers near the mouth of the Vresna. They make a thick grey cloth that is proof against rain, and nearly against needles."
+  },
+  {
+   "n": "Tihobreg",
+   "k": "village",
+   "p": [
+    446,
+    284
+   ],
+   "d": "Cattle and hay on the quiet upper bank of the Zelna. Holt is a stone's throw over the water, and children on both sides have tested this."
+  },
+  {
+   "n": "Gusinka",
+   "k": "village",
+   "p": [
+    452,
+    312
+   ],
+   "d": "Raises geese on the river meadows. In autumn they walk to Zelbrod market with their feet dipped in tar."
+  },
+  {
+   "n": "Mokhova",
+   "k": "village",
+   "p": [
+    464,
+    281
+   ],
+   "d": "Turf-roofed houses at the edge of the Torfyana. A spring under the meeting house gives clean water and a damp floor."
+  },
+  {
+   "n": "Strigovo",
+   "k": "village",
+   "p": [
+    498,
+    277
+   ],
+   "d": "The heath flocks are washed in the Runitsa here and shorn the same week. The fastest shearer presides at the summer meeting."
+  },
+  {
+   "n": "Rangvar",
+   "k": "village",
+   "p": [
+    549,
+    297
+   ],
+   "d": "Darethi-speaking dyers on the Vresna. Heather gives them yellow, lichen gives them purple, and the river takes the rest."
+  },
+  {
+   "n": "Svobodna",
+   "k": "village",
+   "p": [
+    555,
+    322
+   ],
+   "d": "Laid out on the crown's old deer park after the rising. Every house has the same size of plot, and they all share one well."
+  },
+  {
+   "n": "Gramotna",
+   "k": "village",
+   "p": [
+    504,
+    330
+   ],
+   "d": "Village teachers are trained in a converted barn beside the well. Pupils bring their own slate, stool and firewood."
+  },
+  {
+   "n": "Syrnitsa",
+   "k": "village",
+   "p": [
+    483,
+    322
+   ],
+   "d": "Ewes' milk cheese, pressed in cloth and aged in turf cellars. A whole one will stop a door for a year and still be eaten."
+  },
+  {
+   "n": "Brazhna",
+   "k": "village",
+   "p": [
+    511,
+    342
+   ],
+   "d": "Barley fields along the lower Runitsa. The village brews what the mills cannot take, and has been accused of slowing the mills."
+  },
+  {
+   "n": "Somovka",
+   "k": "village",
+   "p": [
+    527,
+    356
+   ],
+   "d": "Catches catfish in the slow channels of the Zelna. The largest on record is painted on the wall of the meeting house, life size."
+  },
+  {
+   "n": "Ivnitsa",
+   "k": "village",
+   "p": [
+    472,
+    360
+   ],
+   "d": "Cuts willow along the channels of the Zelna. Its hurdles pen most of the sheep in the south."
+  },
+  {
+   "n": "Chabanets",
+   "k": "village",
+   "p": [
+    460,
+    383
+   ],
+   "d": "Lambs are born here, in the shelter of the Yuzhna Hills, beside a spring that never quite freezes. Strangers in April are given one to hold."
   }
  ],
  "rivers": [
@@ -438,6 +588,55 @@
   [
    "Tridni",
    "Pashmar"
+  ],
+  [
+   "Vysokar",
+   "Tridni"
+  ],
+  [
+   "Dvurechna",
+   "Smetka"
+  ],
+  [
+   "Dvurechna",
+   "Somovka"
+  ],
+  [
+   "Tverdina",
+   "Briskov"
+  ],
+  [
+   "Sukonna",
+   "Smetka"
+  ],
+  [
+   "Sukonna",
+   "Rangvar"
+  ],
+  [
+   "Rangvar",
+   "Pashmar"
+  ],
+  [
+   "Mokhova",
+   "Rudnova"
+  ],
+  [
+   "Vysokar",
+   "Strigovo"
+  ],
+  [
+   "Gusinka",
+   "Zelbrod"
+  ],
+  [
+   "Zernova",
+   "Brazhna"
+  ],
+  [
+   "Ivnitsa",
+   "Zelna Bridge"
   ]
- ]
+ ],
+ "filled": 1
 }

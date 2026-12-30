@@ -5,7 +5,7 @@
  "climate": "Cold at every height and season. Western slopes take the rain and the deepest snow, and the snow that never melts reaches lower there. Eastern slopes are dry, bright and windy, and live on meltwater. The pilgrim road needs clearing from autumn to spring, and every household owes some weeks of it.",
  "living": "Mines ring the mountain, and goats graze whatever is too steep to dig. Terraces grow barley, turnips and patience. It is never enough, so winter food comes up the pilgrim road from Porthaven. Tithes arrive the same way and go back down to Calderon's banks. Mule tracks link the outer valleys, but no wheel has survived one.",
  "capital": {
-  "d": "Seat of House Pell and the Custodians, with the Conclave next door. The archive has six centuries of treaties and a list of who broke each one."
+  "d": "Seat of the Prince-Priest and the Custodians, with the Conclave next door. The archive has six centuries of treaties and a list of who broke each one."
  },
  "known": {
   "Fifth Temple": "Dormant, at the summit of the world. The Custodians sweep the steps daily and write down that nothing happened."
@@ -25,8 +25,8 @@
    "n": "Breadhallow",
    "k": "town",
    "p": [
-    467,
-    555
+    462,
+    561
    ],
    "d": "The winter stores are counted and kept here, about halfway up the cart road. The town drinks melted snow."
   },
@@ -37,7 +37,7 @@
     481,
     541
    ],
-   "d": "A hostel on the last stretch of the climb, with soup, a bench and a bell for lost pilgrims."
+   "d": "A hostel on the last stretch of the climb, with soup, a bench and a bell for lost pilgrims. The soup starts out as snow."
   },
   {
    "n": "Mirrorside",
@@ -91,7 +91,7 @@
     549,
     411
    ],
-   "d": "A copper mine opened by House Pell, whose founders had prayed for silver."
+   "d": "A copper mine opened by House Pell, whose founders had prayed for silver. The camp drinks from a hillside spring."
   },
   {
    "n": "Wardensgate",
@@ -100,7 +100,7 @@
     586,
     430
    ],
-   "d": "The eastern watch: two wardens, a gate and a notice."
+   "d": "The eastern watch: two wardens, a gate, a snow cistern and a notice."
   },
   {
    "n": "Sorbhan",
@@ -109,7 +109,7 @@
     588,
     470
    ],
-   "d": "Lead and a little silver, worked by Darethi-speaking crews. They named it for the lead."
+   "d": "Lead and a little silver, worked by Darethi-speaking crews. They named it for the lead, and drink from springs above the workings."
   },
   {
    "n": "Barefoot",
@@ -127,7 +127,7 @@
     512,
     589
    ],
-   "d": "Tin and slate from the southern spurs. Most crews are Vale speakers."
+   "d": "Tin and slate from the southern spurs. Most crews are Vale speakers. A spring above the slate supplies the camp."
   },
   {
    "n": "Underhallow",
@@ -145,7 +145,135 @@
     532,
     466
    ],
-   "d": "Silver for the temple lamps, dug above the last grass."
+   "d": "Silver for the temple lamps, dug above the last grass. The miners melt snow to drink."
+  },
+  {
+   "n": "Stillwatch",
+   "k": "castle",
+   "p": [
+    489,
+    532
+   ],
+   "fam": "House Pell",
+   "seat": 1,
+   "d": "Commands the last climb of the pilgrim road. The family's children learn their letters here by copying ledgers, and the wells are melted snow."
+  },
+  {
+   "n": "Keptword Abbey",
+   "k": "castle",
+   "p": [
+    393,
+    497
+   ],
+   "d": "A walled abbey over the way down to Garrow. Its monks copy the Accord by hand and still give beds to western clergy, in separate rooms."
+  },
+  {
+   "n": "Driftward",
+   "k": "castle",
+   "p": [
+    447,
+    572
+   ],
+   "d": "Tower of the road-wardens, just above the Pilgrim Pass. Each household's weeks of snow clearing are written up here, and so are its excuses."
+  },
+  {
+   "n": "Graceford",
+   "k": "village",
+   "p": [
+    489,
+    604
+   ],
+   "d": "Barley terraces and a mule ford on the lower Grace Water. Pilgrims who want the famous water for nothing fill their bottles here."
+  },
+  {
+   "n": "Meekstead",
+   "k": "village",
+   "p": [
+    563,
+    569
+   ],
+   "d": "Haymakers in the one proper meadow on the mountain. Every stack is numbered, and most are promised to somebody's mules by midsummer."
+  },
+  {
+   "n": "Cloverpenance",
+   "k": "village",
+   "p": [
+    404,
+    458
+   ],
+   "d": "Stone barns and steep fields beside the Long Water. The clover was planted to rest the soil, and the villagers wish they had thought of it."
+  },
+  {
+   "n": "Windbeam",
+   "k": "village",
+   "p": [
+    373,
+    470
+   ],
+   "d": "Foresters on the western rim, above Crookback Wood. The pines are too bent for planks, so they are sold as roof braces and sledge runners."
+  },
+  {
+   "n": "Morrowbell",
+   "k": "village",
+   "p": [
+    545,
+    379
+   ],
+   "d": "Millers and barley growers below Seven Amens. The bell is rung when the first fall freezes, so that downstream can grease its wheels."
+  },
+  {
+   "n": "Candleshelf",
+   "k": "village",
+   "p": [
+    517,
+    372
+   ],
+   "d": "Beekeepers on a sunny ledge near the foot of the Thawwater. The wax goes up to the temple and the honey is sold in Thawmarket."
+  },
+  {
+   "n": "Kozarnya",
+   "k": "village",
+   "p": [
+    484,
+    413
+   ],
+   "d": "A Bohgarian-speaking village of goat sheds on the Kozna. Its hard cheese is used as winter rations and, now and then, as a doorstop."
+  },
+  {
+   "n": "Surbandeh",
+   "k": "village",
+   "p": [
+    582,
+    481
+   ],
+   "d": "Darethi-speaking families who smelt Sorbhan's ore beside the Leadwater. They keep their gardens upwind and their accounts in two languages."
+  },
+  {
+   "n": "Lastsnow",
+   "k": "village",
+   "p": [
+    606,
+    533
+   ],
+   "d": "Shepherds on the dry eastern slope, who pack snow into covered pits each winter. By August the village is living out of them."
+  },
+  {
+   "n": "Ninesteps",
+   "k": "village",
+   "p": [
+    480,
+    590
+   ],
+   "d": "Turnips and barley on nine great terraces, watered by snowmelt channels. The oldest families have the lowest steps and the best knees."
+  },
+  {
+   "n": "Mossrest",
+   "k": "village",
+   "p": [
+    396,
+    535
+   ],
+   "d": "Goat farms on the rainy south-western slope. Moss is dried here to line boots, cradles and the walls of the hostel at Lowbell."
   }
  ],
  "rivers": [
@@ -728,6 +856,55 @@
   [
    "Tinslade",
    "Underhallow"
+  ],
+  [
+   "Hallowmere",
+   "Stillwatch"
+  ],
+  [
+   "Stillwatch",
+   "Lowbell"
+  ],
+  [
+   "Pennorrin",
+   "Keptword Abbey"
+  ],
+  [
+   "The Pilgrim Pass",
+   "Driftward"
+  ],
+  [
+   "Driftward",
+   "Firstrest"
+  ],
+  [
+   "Tinslade",
+   "Graceford"
+  ],
+  [
+   "Underhallow",
+   "Meekstead"
+  ],
+  [
+   "Ironcell",
+   "Windbeam"
+  ],
+  [
+   "Thawmarket",
+   "Candleshelf"
+  ],
+  [
+   "Sorbhan",
+   "Surbandeh"
+  ],
+  [
+   "Barefoot",
+   "Lastsnow"
+  ],
+  [
+   "Pennorrin",
+   "Mossrest"
   ]
- ]
+ ],
+ "filled": 1
 }

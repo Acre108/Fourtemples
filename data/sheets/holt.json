@@ -19,7 +19,7 @@
     299,
     340
    ],
-   "d": "The main iron mine, high above the Rudna. Its iron goes everywhere in Holt except the court's dinner table."
+   "d": "The main iron mine, high above the Rudna. Its iron goes everywhere in Holt except the court's dinner table. The miners drink from a spring in the top level."
   },
   {
    "n": "Mednik",
@@ -70,10 +70,10 @@
    "n": "Brodna",
    "k": "town",
    "p": [
-    457,
-    335
+    459,
+    334
    ],
-   "d": "A crossing town on the Zelna, facing Zelbrod. Families have cousins on both banks and post on neither."
+   "d": "A crossing town on the Zelna, facing Zelbrod. Families have cousins on both banks and post on neither. Its drinking water comes from wells."
   },
   {
    "n": "Mukovets",
@@ -109,7 +109,162 @@
     394,
     410
    ],
-   "d": "The last village before Hallowmere's mountains. It keeps goats, bees and a guest bed for lost pilgrims."
+   "d": "The last village before Hallowmere's mountains. It keeps goats, bees and a guest bed for lost pilgrims. A spring feeds the trough."
+  },
+  {
+   "n": "Varnigrad",
+   "k": "castle",
+   "p": [
+    362,
+    340
+   ],
+   "fam": "House Varn",
+   "seat": 1,
+   "d": "The old stone keep of House Varn, on the Stavna where the mine road comes down. The heirs sleep here, because the lodge has run out of bedrooms."
+  },
+  {
+   "n": "Zastavna",
+   "k": "castle",
+   "p": [
+    362,
+    401
+   ],
+   "d": "The gate castle on the Garrow Gap road. The royal quartermaster lives here and weighs every cart of food and arms that Garrow sends."
+  },
+  {
+   "n": "Beregovar",
+   "k": "castle",
+   "p": [
+    460,
+    342
+   ],
+   "d": "Guards the Zelna crossing at Brodna. Command passes monthly between lords whose own castles are in Avastrian hands, in order of precedence."
+  },
+  {
+   "n": "Klyuchna",
+   "k": "castle",
+   "p": [
+    306,
+    350
+   ],
+   "d": "Seat of the crown mine-warden, above the Rudna. Iron and copper are stored in its cellars, and the name comes from the word for a key."
+  },
+  {
+   "n": "Ustledna",
+   "k": "town",
+   "p": [
+    434,
+    314
+   ],
+   "d": "A rafting town where the Ledna nears the Zelna. Hides, honey and peat from the heath are sold here, and broken rafts are put back together."
+  },
+  {
+   "n": "Krechetna",
+   "k": "village",
+   "p": [
+    390,
+    300
+   ],
+   "d": "Trained gyrfalcons for the Mage Kings. The birds still fly every morning, and the court is three seasons behind with the bill."
+  },
+  {
+   "n": "Kochkovo",
+   "k": "village",
+   "p": [
+    431,
+    284
+   ],
+   "d": "Peat cutters on the drier side of the Blatina. Drinking water comes from a spring in the rubble banks, since the bog water tans the teeth."
+  },
+  {
+   "n": "Zhuravka",
+   "k": "village",
+   "p": [
+    398,
+    331
+   ],
+   "d": "Named for the crane, and for the tall well sweep that looks like one. It is the only sure water on the grass north of the Stavna."
+  },
+  {
+   "n": "Perekat",
+   "k": "village",
+   "p": [
+    453,
+    317
+   ],
+   "d": "Fishes for grayling where the Zelna runs fast over stones. Guides here will take a raft through, for payment in advance."
+  },
+  {
+   "n": "Repishcha",
+   "k": "village",
+   "p": [
+    395,
+    379
+   ],
+   "d": "Turnips on both banks of the Repna. The largest goes to the royal kitchen each autumn with an escort of children."
+  },
+  {
+   "n": "Snopova",
+   "k": "village",
+   "p": [
+    424,
+    389
+   ],
+   "d": "A rye village on the Zhitna. Its straw thatches half the south-east, and its bread is black, sour and good for a fortnight."
+  },
+  {
+   "n": "Gorkava",
+   "k": "village",
+   "p": [
+    453,
+    392
+   ],
+   "d": "Wormwood and thin barley above the grain country. Two deep wells keep it alive, and both are locked at night."
+  },
+  {
+   "n": "Tochilna",
+   "k": "village",
+   "p": [
+    426,
+    402
+   ],
+   "d": "Quarries fine sandstone at the head of the Zhitna. Most scythes in Holt, and all the bronze table knives, are sharpened on it."
+  },
+  {
+   "n": "Ovchara",
+   "k": "village",
+   "p": [
+    350,
+    366
+   ],
+   "d": "The shepherds of the Ovchina winter here around three clay-lined ponds. Each family knows its own ewes by voice."
+  },
+  {
+   "n": "Istochna",
+   "k": "village",
+   "p": [
+    332,
+    335
+   ],
+   "d": "Stands at the source of the Stavna. Flocks from Cairnmoor are watered and sorted here, and the shepherds argue about the strays until dark."
+  },
+  {
+   "n": "Lyzhna",
+   "k": "village",
+   "p": [
+    340,
+    314
+   ],
+   "d": "A mountain village that makes skis and snowshoes. Snow lies late enough here to water the hay meadows until midsummer."
+  },
+  {
+   "n": "Orrachfold",
+   "k": "village",
+   "p": [
+    274,
+    352
+   ],
+   "d": "Ordanic miners settled this shelf below Carn Orrach and brought their sheep. Bohgarian is spoken at work and Ordanic at home."
   }
  ],
  "rivers": [
@@ -580,6 +735,59 @@
   [
    "Stavna Bridge",
    "Brodna"
+  ],
+  [
+   "Holt of Varn",
+   "Varnigrad"
+  ],
+  [
+   "Vorotna",
+   "Zastavna"
+  ],
+  [
+   "Brodna",
+   "Beregovar"
+  ],
+  [
+   "Klyuchna",
+   "Rudovar"
+  ],
+  [
+   "Klyuchna",
+   "Mednik"
+  ],
+  [
+   "Ustledna",
+   "Vereska"
+  ],
+  [
+   "Ustledna",
+   "Perekat"
+  ],
+  [
+   "Perekat",
+   "Brodna"
+  ],
+  [
+   "Vereska",
+   "Krechetna"
+  ],
+  [
+   "Kolosna",
+   "Snopova"
+  ],
+  [
+   "Snopova",
+   "Tochilna"
+  ],
+  [
+   "Seven Candles",
+   "Repishcha"
+  ],
+  [
+   "Ozerka",
+   "Orrachfold"
   ]
- ]
+ ],
+ "filled": 1
 }

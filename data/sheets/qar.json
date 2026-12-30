@@ -25,7 +25,7 @@
     735,
     627
    ],
-   "d": "Garden town on the Tarsin, selling apricots and melons to the Dunmere wagons. Water rights here are left in wills."
+   "d": "Garden town on the Tarsin, selling apricots and melons to the Dunmere wagons. Water rights here are left in wills. Channels from the river feed the gardens."
   },
   {
    "n": "Mozdar",
@@ -34,7 +34,7 @@
     671,
     603
    ],
-   "d": "Built by Darethi paymasters at the upper Tarsin crossing, and named for the wages. Half the town speaks Darethi."
+   "d": "Built by Darethi paymasters at the upper Tarsin crossing, and named for the wages. Half the town speaks Darethi. It drinks from wells."
   },
   {
    "n": "Sherivane",
@@ -61,7 +61,7 @@
     833,
     703
    ],
-   "d": "Fen village on stilts. The name means among the reeds."
+   "d": "Fen village on stilts. The name means among the reeds. Its water comes from inland ponds."
   },
   {
    "n": "Gomrukan",
@@ -88,7 +88,7 @@
     716,
     705
    ],
-   "d": "Cuts salt from the edge of the White Floor in blocks the size of a loaf. Water comes in by camel and is dearer than the salt."
+   "d": "Cuts salt from the edge of the White Floor in blocks the size of a loaf. Water comes in by camel and is dearer than the salt. The nearest sweet well is at Abeshuran."
   },
   {
    "n": "Abeshuran",
@@ -106,7 +106,7 @@
     634,
     690
    ],
-   "d": "Iron mine on the Calderon road. The miners' chapel sings in Serevani, and the wages are argued in Veyrish."
+   "d": "Iron mine on the Calderon road. The miners' chapel sings in Serevani, and the wages are argued in Veyrish. Water is piped from a hill spring."
   },
   {
    "n": "Mahrezane",
@@ -115,7 +115,7 @@
     669,
     757
    ],
-   "d": "First Qarethi town on the road from Brannoch, above Shield Lake. Rich families summer here and complain of the cold."
+   "d": "First Qarethi town on the road from Brannoch, above Shield Lake. Rich families summer here and complain of the cold. Springs fill the garden pools."
   },
   {
    "n": "Zervanah",
@@ -124,7 +124,7 @@
     667,
     790
    ],
-   "d": "Silver mine in the southern heights. Miners are searched on the way out, politely, by somebody new each week."
+   "d": "Silver mine in the southern heights. Miners are searched on the way out, politely, by somebody new each week. A hill spring supplies them."
   },
   {
    "n": "Harvesthome",
@@ -151,7 +151,7 @@
     747,
     785
    ],
-   "d": "Fishing harbour that feeds the capital. The first boat home sets the price, so nobody rows slowly."
+   "d": "Fishing harbour that feeds the capital. The first boat home sets the price, so nobody rows slowly. Most houses have cisterns."
   },
   {
    "n": "Tanaveh",
@@ -161,6 +161,278 @@
     767
    ],
    "d": "Boatbuilders and rope makers on the far side of the bay. The name comes from the word for rope."
+  },
+  {
+   "n": "Kushkezar",
+   "k": "castle",
+   "p": [
+    766,
+    746
+   ],
+   "fam": "House Tarsis",
+   "seat": 1,
+   "d": "House Tarsis has held this citadel above the head of the bay since before the charter. Its cisterns are vast and its garrison is not."
+  },
+  {
+   "n": "Polbaneh",
+   "k": "castle",
+   "p": [
+    777,
+    656
+   ],
+   "d": "Guards the Crownless Bridge for the council. The captain's post is sold every third year, and the buyer also mends the roof."
+  },
+  {
+   "n": "Sangdarvazeh",
+   "k": "castle",
+   "p": [
+    597,
+    647
+   ],
+   "d": "Closes the valley where the western road meets the Tamurane. Two courtyards are lived in. The other four are let to shepherds in winter."
+  },
+  {
+   "n": "Dezh Paydar",
+   "k": "castle",
+   "p": [
+    667,
+    617
+   ],
+   "d": "Veyr built this to watch the upper Tarsin. The council pays its keeper by the quarter, and Dunmere's wagon masters rent the stables."
+  },
+  {
+   "n": "Morvaridan",
+   "k": "castle",
+   "p": [
+    830,
+    680
+   ],
+   "d": "Pearl-white from the channel and patched with mud brick behind. The river warden lives here and keeps the Tarsin's mouth marked."
+  },
+  {
+   "n": "Dezh Tamburan",
+   "k": "castle",
+   "p": [
+    621,
+    811
+   ],
+   "d": "The one Veyrish-speaking household for miles, looking across the Tamber at Brannoch. The castellan buys his bread in Harvesthome."
+  },
+  {
+   "n": "Khurshidar",
+   "k": "castle",
+   "p": [
+    646,
+    771
+   ],
+   "d": "A border citadel on the Brannoch road below Shield Lake. Its commander has asked for forty more soldiers and been sent a fountain."
+  },
+  {
+   "n": "Khormavand",
+   "k": "town",
+   "p": [
+    800,
+    709
+   ],
+   "d": "Dates, onions and water jars, sold along the green banks of the Nemazarine. The fen people come here for dry firewood."
+  },
+  {
+   "n": "Bazdarvand",
+   "k": "town",
+   "p": [
+    828,
+    618
+   ],
+   "d": "Falcons are trained and sold here on the Ormizene. Buyers come from three realms, and the birds eat better than the clerks."
+  },
+  {
+   "n": "Quillhythe",
+   "k": "town",
+   "p": [
+    886,
+    620
+   ],
+   "d": "The feather market of the far shore, near the mouth of the Arameh. Pens go to the capital's clerks and down to its beds."
+  },
+  {
+   "n": "Dakalesht",
+   "k": "village",
+   "p": [
+    836,
+    786
+   ],
+   "d": "Foresters at the wet end of the headland. The tallest trunks are marked for masts when they are still saplings."
+  },
+  {
+   "n": "Morghzaran",
+   "k": "village",
+   "p": [
+    803,
+    727
+   ],
+   "d": "Duck keepers on the last firm ground before the fen. They dig their wells on the scrub side, because the other side is salt."
+  },
+  {
+   "n": "Sardabeh",
+   "k": "village",
+   "p": [
+    763,
+    720
+   ],
+   "d": "A stop on the high road, built round a cool underground cistern. Mule drivers sleep on its steps in summer."
+  },
+  {
+   "n": "Mehshabeh",
+   "k": "village",
+   "p": [
+    714,
+    757
+   ],
+   "d": "Dairy village in the fog belt. Nets hung on poles catch the night mist, and by morning the cattle troughs are full."
+  },
+  {
+   "n": "Meyguvand",
+   "k": "village",
+   "p": [
+    706,
+    818
+   ],
+   "d": "Prawn fishers at the mouth of the Argyrene. The catch is dried on the roofs, so the village can be found without a map."
+  },
+  {
+   "n": "Adventwell",
+   "k": "village",
+   "p": [
+    640,
+    807
+   ],
+   "d": "Serevani hill farmers near the head of the Advent Brook. They pray for rain in one language and rent land in another."
+  },
+  {
+   "n": "Candlemere",
+   "k": "village",
+   "p": [
+    639,
+    777
+   ],
+   "d": "Beekeepers and trout fishers below Shield Lake. The wax goes to Serevani chapels on both sides of the Tamber."
+  },
+  {
+   "n": "Chupanesh",
+   "k": "village",
+   "p": [
+    613,
+    641
+   ],
+   "d": "A shearing village on the Tamurane. It has eleven houses for most of the year and three hundred tents in May."
+  },
+  {
+   "n": "Yakhchaleh",
+   "k": "village",
+   "p": [
+    622,
+    728
+   ],
+   "d": "Packs mountain snow in straw and sends it down to the capital by night. Half of each load arrives, and is priced accordingly."
+  },
+  {
+   "n": "Nakhlestaneh",
+   "k": "village",
+   "p": [
+    767,
+    693
+   ],
+   "d": "Tends the palm grove beside the Empress's Eye. The spring's keepers are chosen here, and a dirty bucket is a serious offence."
+  },
+  {
+   "n": "Avazeh",
+   "k": "village",
+   "p": [
+    777,
+    607
+   ],
+   "d": "First halt south of the Oriel border, with good wells. The name means a song, and carters coming from the north often oblige."
+  },
+  {
+   "n": "Charkhabeh",
+   "k": "village",
+   "p": [
+    749,
+    637
+   ],
+   "d": "Tall wheels lift the Tarsin into apricot orchards here. They groan all night, and people from the village sleep badly elsewhere."
+  },
+  {
+   "n": "Pashmvar",
+   "k": "village",
+   "p": [
+    645,
+    627
+   ],
+   "d": "Washes wool from the Tent Country in the Tamurane and spins it into rope, felt and very scratchy blankets."
+  },
+  {
+   "n": "Namzareh",
+   "k": "village",
+   "p": [
+    649,
+    598
+   ],
+   "d": "Grows melons in the damp hollows of the Namdasht as its winter ponds dry out. Shallow wells see it through to autumn."
+  },
+  {
+   "n": "Khargushan",
+   "k": "village",
+   "p": [
+    820,
+    596
+   ],
+   "d": "Hare hunters on the open grass. Water comes from two wells, and the pelts line half the winter coats in the capital."
+  },
+  {
+   "n": "Ahudasht",
+   "k": "village",
+   "p": [
+    838,
+    649
+   ],
+   "d": "Gazelle hunters near the channel. They share their wells with the herds in dry summers and do not hunt within sight of them."
+  },
+  {
+   "n": "Golabeh",
+   "k": "village",
+   "p": [
+    819,
+    683
+   ],
+   "d": "Rose growers above the lower Tarsin, who water the bushes from wells. The petals are boiled for scent, and May is very pleasant."
+  },
+  {
+   "n": "Ternholm",
+   "k": "village",
+   "p": [
+    893,
+    600
+   ],
+   "d": "Mirevaler egg and crab gatherers on the Anastavar Sound. The Qarethi rent collector comes by boat, weather permitting."
+  },
+  {
+   "n": "Otterwick",
+   "k": "village",
+   "p": [
+    905,
+    628
+   ],
+   "d": "Trappers in the middle of the Duckwater Levels. Otters are trained here to drive fish into nets."
+  },
+  {
+   "n": "Boundholm",
+   "k": "village",
+   "p": [
+    862,
+    684
+   ],
+   "d": "Sits against the Mirevale border. Its ponds are in Qareth, its eel traps are not, and its cousins are on both sides."
   }
  ],
  "rivers": [
@@ -813,6 +1085,83 @@
   [
    "Ahanvar",
    "The Listening Shafts"
+  ],
+  [
+   "Qareth",
+   "Kushkezar"
+  ],
+  [
+   "The Crownless Bridge",
+   "Polbaneh"
+  ],
+  [
+   "Polbaneh",
+   "Sherivane"
+  ],
+  [
+   "Sangdarvazeh",
+   "Chupanesh"
+  ],
+  [
+   "Mozdar",
+   "Dezh Paydar"
+  ],
+  [
+   "Morvaridan",
+   "Anastavar"
+  ],
+  [
+   "Dezh Tamburan",
+   "Harvesthome"
+  ],
+  [
+   "Khurshidar",
+   "Mahrezane"
+  ],
+  [
+   "The Empress's Eye",
+   "Khormavand"
+  ],
+  [
+   "Sherivane",
+   "Bazdarvand"
+  ],
+  [
+   "Gomrukan",
+   "Quillhythe"
+  ],
+  [
+   "Tanaveh",
+   "Dakalesht"
+  ],
+  [
+   "Khormavand",
+   "Morghzaran"
+  ],
+  [
+   "Candlemere",
+   "Khurshidar"
+  ],
+  [
+   "Pashmvar",
+   "Dezh Paydar"
+  ],
+  [
+   "Bazdarvand",
+   "Khargushan"
+  ],
+  [
+   "Golabeh",
+   "Morvaridan"
+  ],
+  [
+   "Zervanah",
+   "Adventwell"
+  ],
+  [
+   "Quillhythe",
+   "Ternholm"
   ]
- ]
+ ],
+ "filled": 1
 }

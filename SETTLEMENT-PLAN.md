@@ -1,6 +1,6 @@
 # Four Temples settlement plan
 
-**Status:** agreed 30 December 2026. Steps 1 and 2 are done, and Carrick is waiting for review. This adds the next layer down: more towns, villages and castles in every kingdom.
+**Status:** agreed 30 December 2026. All four steps are done. The new places are listed as proposed in `data/decisions.md`. This adds the next layer down: more towns, villages and castles in every kingdom.
 
 ## The rule
 
@@ -111,26 +111,32 @@ The southern playtest put castles in eight provinces: Aurenne, Aurenne East, Bra
 
 - [x] Fill Carrick to its target. It has farmland, forest, a contested province and named noble houses, so it tests most of the rules.
 - [x] Check how it reads at three zoom levels and on a phone.
-- [ ] **Stop for your review** of density, castle style and tone before the rest is written.
+- [x] **Stop for your review** of density, castle style and tone before the rest is written.
 
 ### Step 3. Fill the other kingdoms
 
 Each batch is checked, looked at sheet by sheet, and put online before the next one starts.
 
-- [ ] South: Aurenne, Brannoch, Calderon, Velmont, Saltgate
-- [ ] West and centre: Garrow, Ironford, Porthaven, Hallowmere
-- [ ] North: Holt of Varn, Kessmark, Avastria, the Fell Commune
-- [ ] East: Dunmere, Ashpeak, Saffrane, Oriel, Qareth, Mirevale
+- [x] South: Aurenne, Brannoch, Calderon, Velmont, Saltgate
+- [x] West and centre: Garrow, Ironford, Porthaven, Hallowmere
+- [x] North: Holt of Varn, Kessmark, Avastria, the Fell Commune
+- [x] East: Dunmere, Ashpeak, Saffrane, Oriel, Qareth, Mirevale
 
 ### Step 4. Review across borders
 
-- [ ] Look at each border from both sides: facing castles, shared rivers, and names that drift between languages.
-- [ ] Measure the gaps again. Any large empty area left should be empty for a stated reason, such as ice, desert or high mountain.
-- [ ] Confirm that borders, yields, trade routes and journey times are unchanged.
-- [ ] List the new places as proposed, ready for you to confirm.
+- [x] Look at each border from both sides: facing castles, shared rivers, and names that drift between languages.
+- [x] Measure the gaps again. Any large empty area left should be empty for a stated reason, such as ice, desert or high mountain.
+- [x] Confirm that borders, yields, trade routes and journey times are unchanged.
+- [x] List the new places as proposed, ready for you to confirm.
+
+**Done, 30 December 2026.** 375 places were added to the 19 remaining kingdoms: 69 castles, 44 towns and 262 villages.
+
+- **Borders:** no place stands within 7.5 km of one across a border. Seven pairs of castles or forts face each other within 50 km.
+- **Gaps:** in Avastria the average distance to a settlement fell from 96 km to 49 km, and the emptiest point from 348 km to 150 km. That point is deep forest. The next emptiest, in Hallowmere, is among the peaks.
+- **Unchanged:** borders, yields, all 18 trade routes and journey times.
 
 ## Decisions
 
 - **Harbours:** major ones stay on the world map (ruling 57).
 - **Families:** each existing family has a major seat, and other castles need no family (ruling 58).
-- **Density:** the targets above are in use until Carrick is reviewed.
+- **Density:** approved with Carrick (ruling 60).

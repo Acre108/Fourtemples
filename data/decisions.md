@@ -67,7 +67,12 @@ Rulings by the project owner. These outrank every other source.
 
 ## Proposed, awaiting confirmation
 
-- Nothing at present.
+- **375 new places in 19 kingdoms** (data/sheets): 69 castles, 44 towns and 262 villages.
+- **Major seats:** Aurel at Candlemas; Brannagh at Longguard; Ferrant at Ledgerhall; Morrow at Churnhold; Lisle at Keyhall; Garrow at Cadingholt; Thorne at Sloegarth; Pell at Stillwatch; Varn at Varnigrad; Revel at Vysokar; Quillon at Dvurechna; Brisk at Tverdina; Ostrel at Baratgah; Amaranth at Arghavandezh; Solenne at Sarvinazeh; Tarsis at Kushkezar; Corvane at Ravensholm.
+- **Offices that hold other castles**, such as Saffrane’s Warden of the North and Admiral of the Gulf. None has a named holder.
+- **Water sources** added to the descriptions of 44 older places: Blackmantle, Fordkeep, Three Corners, Standfast, Stairfoot, Corngarth, Hurstead, Compline, Lowbell, Pellcopper, Wardensgate, Sorbhan, Tinslade, Lampsilver, Rudovar, Brodna, Posledna, Glasna, Briskov, Poklon, Vesovo, Kanisar, Arvandar, Olenets Yard, Sanjvar, Charmand, Hesaban, Kohzarad, Khorineth, Thessavarand, Ormezareth, Chubar, Melikhadora, Yasmarineth, Ardashun, Mozdar, Neyeshan, Namakhar, Ahanvar, Mahrezane, Zervanah, Chrysovane, Darkhythe, Strandwick.
+- **Three older places moved** to match their descriptions or stand on lower ground: Three Corners 10 km to the Wethern, Brodna 6 km to the Zelna, and Breadhallow 20 km off the peaks and onto the pilgrim road.
+- **Capital descriptions** reworded where a family’s seat is now a castle.
 
 ## Open
 

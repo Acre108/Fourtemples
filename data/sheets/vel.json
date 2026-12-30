@@ -54,10 +54,10 @@
    "n": "Three Corners",
    "k": "village",
    "p": [
-    342,
-    590
+    338.5,
+    588.5
    ],
-   "d": "A ford on the Wethern close to Carrick and Porthaven. The inn takes three kinds of coin and trusts none of them."
+   "d": "A ford on the Wethern close to Carrick and Porthaven. The inn has its own well, takes three kinds of coin and trusts none of them."
   },
   {
    "n": "Longwell",
@@ -138,7 +138,216 @@
     336,
     796
    ],
-   "d": "Looks over the Narrows at Aurenne. It is named for Velmont's stand in the rebellion."
+   "d": "Looks over the Narrows at Aurenne, with rain cisterns cut into the rock. It is named for Velmont's stand in the rebellion."
+  },
+  {
+   "n": "Churnhold",
+   "k": "castle",
+   "p": [
+    319,
+    704
+   ],
+   "fam": "House Morrow",
+   "seat": 1,
+   "d": "House Morrow's seat and public storehouse, on the Churn below the capital. The grain floor takes up more room than the family."
+  },
+  {
+   "n": "Caer Tarrow",
+   "k": "castle",
+   "p": [
+    219,
+    662
+   ],
+   "d": "A council captain holds the lower fords of the Wethern from here, facing Wethergard. Stray cattle go back across the river with a bill."
+  },
+  {
+   "n": "Tenebrae",
+   "k": "castle",
+   "p": [
+    320,
+    772
+   ],
+   "d": "The Saltgate road and the Penance crossing are watched from this hill. Built under Aurenne, it is now held by a road warden from Velmont."
+  },
+  {
+   "n": "Highstaple",
+   "k": "castle",
+   "p": [
+    399,
+    711
+   ],
+   "d": "A great family's storehouse above Butter Quay, half of it dug underground to keep the cheese cool. Deep wells supply it."
+  },
+  {
+   "n": "Strongfold",
+   "k": "castle",
+   "p": [
+    329,
+    613
+   ],
+   "d": "Guards the north-eastern fords for the council. Its outer wall encloses eleven acres, so the herds can be driven inside if raiders come."
+  },
+  {
+   "n": "Tarrowstow",
+   "k": "town",
+   "p": [
+    272,
+    648
+   ],
+   "d": "Grain market on the upper Tarrow. Sacks are sold by weight in Vale speech and by volume in Ordanic, so buyers bring both words."
+  },
+  {
+   "n": "Cistern Cross",
+   "k": "town",
+   "p": [
+    403,
+    671
+   ],
+   "d": "A row of stone cisterns waters the Porthaven road here. Drovers pay for the hay, never for the water, and the hay is priced accordingly."
+  },
+  {
+   "n": "Wakelaw",
+   "k": "village",
+   "p": [
+    272,
+    622
+   ],
+   "d": "Ordanic hill farmers below Moonlight Gap. One household in turn sits up each night with a horn, a dog and a pot of soup."
+  },
+  {
+   "n": "Maltcote",
+   "k": "village",
+   "p": [
+    233,
+    655
+   ],
+   "d": "Barley from the wet western slopes is malted here for the drovers' inns. The cattle get the spent grain and are noticeably calm."
+  },
+  {
+   "n": "Gleanfield",
+   "k": "village",
+   "p": [
+    287,
+    641
+   ],
+   "d": "At harvest, widows and orphans may clear the last of the wheat here before any plough goes in. They thresh it beside the common well."
+  },
+  {
+   "n": "Eelwath",
+   "k": "village",
+   "p": [
+    290,
+    621
+   ],
+   "d": "Sets wicker traps in the Wethern for eels, and smokes them over alder. Ashford is the best customer, raids or no raids."
+  },
+  {
+   "n": "Heiferlea",
+   "k": "village",
+   "p": [
+    343,
+    607
+   ],
+   "d": "Herders who come for the calving and stay for the cheese. Clay-lined ponds hold the winter rain through to midsummer."
+  },
+  {
+   "n": "Rennetfield",
+   "k": "village",
+   "p": [
+    352,
+    633
+   ],
+   "d": "Grows the yellow thistle that curdles milk for the Wheyford dairies. It needs little water, and the wells here give little."
+  },
+  {
+   "n": "Shearwold",
+   "k": "village",
+   "p": [
+    335,
+    678
+   ],
+   "d": "The downs' flocks are washed and clipped here in early summer. Shearers are paid by the fleece and fed by the hour."
+  },
+  {
+   "n": "Newhearth",
+   "k": "village",
+   "p": [
+    302,
+    722
+   ],
+   "d": "Left empty by the Famine Tithe and settled again by cousins of the dead. Bread is still shared out by the old list of names."
+  },
+  {
+   "n": "Stavewood",
+   "k": "village",
+   "p": [
+    224,
+    683
+   ],
+   "d": "Splits Mastwood oak into barrels for salt pork. A cooper is not thought trained until he has made one that holds water for a year."
+  },
+  {
+   "n": "Wintercote",
+   "k": "village",
+   "p": [
+    264,
+    719
+   ],
+   "d": "Busy from autumn to lambing, when the herds are down on the Winter Grass. In summer there are nine old men and a great many swallows."
+  },
+  {
+   "n": "Ladlefoot",
+   "k": "village",
+   "p": [
+    234,
+    748
+   ],
+   "d": "Fishing families on a shelf at the mouth of Ladle Beck. They row fresh water out to passing ships and row the gossip back."
+  },
+  {
+   "n": "Haymow",
+   "k": "village",
+   "p": [
+    376,
+    711
+   ],
+   "d": "Cuts the lower Churn meadows twice a year. The ricks stand on staddles, and from a distance pass for a much larger town."
+  },
+  {
+   "n": "Netloft",
+   "k": "village",
+   "p": [
+    403,
+    742
+   ],
+   "d": "Drift-net crews haul their boats up the shingle here. The nets dry in the church roof, and a spring behind the altar fills the kettles."
+  },
+  {
+   "n": "Skepfield",
+   "k": "village",
+   "p": [
+    374,
+    736
+   ],
+   "d": "Keeps bees on the wild thyme of the Fasting Ground. The straw hives are moved by night, slowly, by people with strong nerves."
+  },
+  {
+   "n": "Martinmas",
+   "k": "village",
+   "p": [
+    290,
+    791
+   ],
+   "d": "A Serevani goat village in a high valley of the Iron Brow. It salts its meat on the feast it is named for, before snow shuts the path."
+  },
+  {
+   "n": "Shrovemill",
+   "k": "village",
+   "p": [
+    345,
+    756
+   ],
+   "d": "The last mill on the Lenten. It grinds hard from autumn to the end of winter, because there is seldom enough river afterwards."
   }
  ],
  "rivers": [
@@ -710,6 +919,95 @@
   [
    "Standfast",
    "Halfpsalm"
+  ],
+  [
+   "Velmont",
+   "Churnhold"
+  ],
+  [
+   "Churnhold",
+   "Openbarn"
+  ],
+  [
+   "Cadwen",
+   "Caer Tarrow"
+  ],
+  [
+   "Gracemarket",
+   "Tenebrae"
+  ],
+  [
+   "Tenebrae",
+   "Standfast"
+  ],
+  [
+   "Butter Quay",
+   "Highstaple"
+  ],
+  [
+   "Strongfold",
+   "Wheyford"
+  ],
+  [
+   "Strongfold",
+   "Three Corners"
+  ],
+  [
+   "Tarrowstow",
+   "Cadwen"
+  ],
+  [
+   "Tarrowstow",
+   "Drovers' Rest"
+  ],
+  [
+   "Cistern Cross",
+   "Butter Quay"
+  ],
+  [
+   "Cistern Cross",
+   "Longwell"
+  ],
+  [
+   "Tarrowstow",
+   "Wakelaw"
+  ],
+  [
+   "Cadwen",
+   "Maltcote"
+  ],
+  [
+   "Wheyford",
+   "Eelwath"
+  ],
+  [
+   "Three Corners",
+   "Heiferlea"
+  ],
+  [
+   "Pannage",
+   "Stavewood"
+  ],
+  [
+   "Velmont",
+   "Newhearth"
+  ],
+  [
+   "Newhearth",
+   "Wintercote"
+  ],
+  [
+   "Openbarn",
+   "Haymow"
+  ],
+  [
+   "Herringate",
+   "Netloft"
+  ],
+  [
+   "Gracemarket",
+   "Shrovemill"
   ]
- ]
+ ],
+ "filled": 1
 }

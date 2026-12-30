@@ -67,7 +67,7 @@
     852,
     775
    ],
-   "d": "A southern landing that shows no lamps. Its boats steer home by Aurenne's Vigil Light."
+   "d": "A southern landing that shows no lamps. Its boats steer home by Aurenne's Vigil Light. It drinks from rain ponds."
   },
   {
    "n": "Strandwick",
@@ -76,7 +76,7 @@
     944,
     616
    ],
-   "d": "Fishing port on the eastern strand. By custom, boats are lent freely and always returned."
+   "d": "Fishing port on the eastern strand. By custom, boats are lent freely and always returned. Its water is kept in rain ponds."
   },
   {
    "n": "Outerhythe",
@@ -86,6 +86,215 @@
     557
    ],
    "d": "Pilots bound for the outer sea leave from here."
+  },
+  {
+   "n": "Ravensholm",
+   "k": "castle",
+   "p": [
+    906,
+    692
+   ],
+   "fam": "House Corvane",
+   "seat": 1,
+   "d": "A moated house on a hump of firm clay near the Greystone. House Corvane keeps its records here, since the city has no dry cellars. Ponds fill the moat."
+  },
+  {
+   "n": "Dryholm",
+   "k": "castle",
+   "p": [
+    822,
+    767
+   ],
+   "d": "A moated house on firm ground beside Qareth's headland, the one border you can cross on foot. The republic's bailiff lives here and looks at boots."
+  },
+  {
+   "n": "Barrelhythe",
+   "k": "town",
+   "p": [
+    887,
+    640
+   ],
+   "d": "The water market. Boats fill up at the fresh ponds of the Quakefen and sell by the barrel as far as the eastern strand."
+  },
+  {
+   "n": "Slackhythe",
+   "k": "town",
+   "p": [
+    948,
+    585
+   ],
+   "d": "Crews wait here for slack water in the Race. It has more beds than residents, and rain butts on every roof."
+  },
+  {
+   "n": "Tarholm",
+   "k": "town",
+   "p": [
+    874,
+    744
+   ],
+   "d": "Hulls are run up on the soft mud of Elbow Bay to be scraped and tarred. The smell carries as far as Fowlholm."
+  },
+  {
+   "n": "Thatchwick",
+   "k": "town",
+   "p": [
+    937,
+    645
+   ],
+   "d": "Bundles the crop of the Long Reed and ships it out by the stack. Drinking water comes by boat from the fen ponds."
+  },
+  {
+   "n": "Plankhythe",
+   "k": "town",
+   "p": [
+    833,
+    770
+   ],
+   "d": "Saws headland timber into walkways, piles and boat ribs. Every plank walk in the republic has a few of its boards."
+  },
+  {
+   "n": "Puntwick",
+   "k": "village",
+   "p": [
+    873,
+    672
+   ],
+   "d": "Builds punts, and rents them to anyone who asks politely. Each family digs its own rainwater pond before it builds a house."
+  },
+  {
+   "n": "Elverholm",
+   "k": "village",
+   "p": [
+    886,
+    705
+   ],
+   "d": "A reed island at the head of the Elver. It weaves the fine nets that stop young eels, and mends them all winter."
+  },
+  {
+   "n": "Samphirewick",
+   "k": "village",
+   "p": [
+    908,
+    711
+   ],
+   "d": "Picks samphire on the salt marsh and burns the rest for soap ash. Fresh water is fetched from ponds a morning's punting inland."
+  },
+  {
+   "n": "Bankholm",
+   "k": "village",
+   "p": [
+    924,
+    677
+   ],
+   "d": "Dredgers who rebuild the barley banks after storms. Their drinking ponds are lined with clay and guarded from geese."
+  },
+  {
+   "n": "Goatholm",
+   "k": "village",
+   "p": [
+    929,
+    502
+   ],
+   "d": "A few turf huts on the Pilots' Holms. Families stay the winter with the goats and are glad of any visitor by March."
+  },
+  {
+   "n": "Lasthythe",
+   "k": "village",
+   "p": [
+    958,
+    503
+   ],
+   "d": "Sealers on the farthest scrap of the republic. They drink from rain ponds, and paint their doors red so that boats can find them."
+  },
+  {
+   "n": "Coblewick",
+   "k": "village",
+   "p": [
+    946,
+    567
+   ],
+   "d": "A row of fishing huts on the western beach of the northern isle, out of the ocean wind. Boats are carried up at night."
+  },
+  {
+   "n": "Withywick",
+   "k": "village",
+   "p": [
+    851,
+    730
+   ],
+   "d": "Cuts the willow poles that mark the salt channels. The poles are supposed to stay where they are put."
+  },
+  {
+   "n": "Plumeholm",
+   "k": "village",
+   "p": [
+    866,
+    719
+   ],
+   "d": "Stuffs quilts and pillows with goose down. Everyone here sneezes, and nobody has ever been cold."
+  },
+  {
+   "n": "Decoy Lode",
+   "k": "village",
+   "p": [
+    890,
+    725
+   ],
+   "d": "Lures ducks up a netted creek with tame ones. The tame ducks have names and are never eaten."
+  },
+  {
+   "n": "Panholm",
+   "k": "village",
+   "p": [
+    943,
+    602
+   ],
+   "d": "Boils sea water for salt over peat fires on the eastern strand. The village's own water is rain, kept in covered ponds."
+  },
+  {
+   "n": "Eyotwick",
+   "k": "village",
+   "p": [
+    938,
+    628
+   ],
+   "d": "Three small islands and one shared kitchen among the reeds. Barges from the inland ponds bring water on market days."
+  },
+  {
+   "n": "Musselwick",
+   "k": "village",
+   "p": [
+    931,
+    652
+   ],
+   "d": "Grows mussels on ropes where the Barley Lode meets the tide. Fresh water has to be brought down from the fen ponds."
+  },
+  {
+   "n": "Nilufareh",
+   "k": "village",
+   "p": [
+    825,
+    757
+   ],
+   "d": "Veyrish-speaking eel fishers in the Ishtaveh Reeds, named for the water lilies. The absent landlord is toasted once a year."
+  },
+  {
+   "n": "Kegholm",
+   "k": "village",
+   "p": [
+    847,
+    765
+   ],
+   "d": "Coopers who make eel barrels for Smokehythe. The staves come in by boat, and so does everything else except the eels."
+  },
+  {
+   "n": "Hushwick",
+   "k": "village",
+   "p": [
+    841,
+    777
+   ],
+   "d": "A line of stilt houses near Darkhythe, with no lamps on the seaward side. The people say they fish, and some of them do."
   }
  ],
  "rivers": [
@@ -418,6 +627,55 @@
   [
    "Elver Bridge",
    "Mirevale"
+  ],
+  [
+   "Mirevale",
+   "Ravensholm"
+  ],
+  [
+   "Dryholm",
+   "Plankhythe"
+  ],
+  [
+   "Plankhythe",
+   "Smokehythe"
+  ],
+  [
+   "Elevenbridge",
+   "Barrelhythe"
+  ],
+  [
+   "Slackhythe",
+   "Sweetwell"
+  ],
+  [
+   "Sweetwell",
+   "Outerhythe"
+  ],
+  [
+   "Fowlholm",
+   "Tarholm"
+  ],
+  [
+   "Strandwick",
+   "Thatchwick"
+  ],
+  [
+   "Puntwick",
+   "Elevenbridge"
+  ],
+  [
+   "Withywick",
+   "Pilotsgate"
+  ],
+  [
+   "Eyotwick",
+   "Strandwick"
+  ],
+  [
+   "Kegholm",
+   "Smokehythe"
   ]
- ]
+ ],
+ "filled": 1
 }

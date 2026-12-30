@@ -5,7 +5,7 @@
  "climate": "Rain arrives from the Cold Reach and stays. The western woods are wet all year and foggy in autumn. The downs are drier, with a wind that sheep tolerate better than people. Snow closes the high mines first and leaves them last.",
  "living": "Venison, hides, furs and timber from the west, wool from the downs and iron from the north-east. Grain grows in cleared land in the north and on better soil in the south-east. It is never quite enough, so beef and cheese come up from Velmont at a price everyone in Garrow can quote.",
  "capital": {
-  "d": "Seat of House Garrow, at the edge of the forest and the grass. The hall has one long table, and seats at it are counted."
+  "d": "Capital of Ordan, at the edge of the forest and the grass. The royal hall has one long table, and seats at it are counted."
  },
  "known": {
   "Western Temple": "Lit, and visible from the hills by night. Village healers face it when they light their lamps at dusk.",
@@ -125,7 +125,7 @@
     325,
     499
    ],
-   "d": "Chief grain market of the south-east, on the Marl. Its barns are built better than its houses."
+   "d": "Chief grain market of the south-east, with deep wells beside the Marl. Its barns are built better than its houses."
   },
   {
    "n": "Hurstead",
@@ -134,7 +134,7 @@
     252,
     512
    ],
-   "d": "Foresters and charcoal burners, a day from anyone. They count that as the chief attraction."
+   "d": "Foresters and charcoal burners, a day from anyone. They count that as the chief attraction. Water comes from a spring under the oaks."
   },
   {
    "n": "Lissenford",
@@ -144,6 +144,253 @@
     548.33
    ],
    "d": "Timber town where the Lissen meets the Orrin. Log rafts are broken up here and sold to Carrick."
+  },
+  {
+   "n": "Cadingholt",
+   "k": "castle",
+   "p": [
+    281,
+    465
+   ],
+   "fam": "House Garrow",
+   "seat": 1,
+   "d": "The king's own castle, where the downs road meets the Cading. He was born here, and the kitchens still send his broth to the capital each morning."
+  },
+  {
+   "n": "Sloegarth",
+   "k": "castle",
+   "p": [
+    346,
+    489
+   ],
+   "fam": "House Thorne",
+   "seat": 1,
+   "d": "Named for its blackthorn hedges, above the Hollin. A dented crown hangs in the chapel, and the family dusts it without comment."
+  },
+  {
+   "n": "Stannerhold",
+   "k": "castle",
+   "p": [
+    252,
+    370
+   ],
+   "d": "A royal constable watches the road down to Cinder Ford from this gravel ridge. Since last summer the gate has been shut before dusk."
+  },
+  {
+   "n": "Cragwern",
+   "k": "castle",
+   "p": [
+    158,
+    414
+   ],
+   "d": "Guards the coast road from Ironford, among wet alders. It was built to welcome the free city's merchants and has far too many guest rooms."
+  },
+  {
+   "n": "Hallenward",
+   "k": "castle",
+   "p": [
+    198,
+    481
+   ],
+   "d": "Seat of the temple's lay steward, on the north bank of the Hallen. Pilgrims, lamp oil and firewood for the temple are all counted past its gate."
+  },
+  {
+   "n": "Threewents",
+   "k": "town",
+   "p": [
+    247,
+    477
+   ],
+   "d": "A went is an old word for a way, and three meet near here: from the temple, the capital and Carrick. Wheelwrights do well."
+  },
+  {
+   "n": "Peatwath",
+   "k": "town",
+   "p": [
+    215,
+    405
+   ],
+   "d": "The ford where the Ironford road crosses the upper Corrow. Furs are graded here, and trade has been thin since the city was occupied."
+  },
+  {
+   "n": "Aberhollin",
+   "k": "town",
+   "p": [
+    336,
+    515
+   ],
+   "d": "Where the Hollin joins the Orrin, near the Porthaven road. Goods from the south are unpacked here, and so are complaints about what they cost."
+  },
+  {
+   "n": "Long Ridding",
+   "k": "town",
+   "p": [
+    228,
+    380
+   ],
+   "d": "The newest grain town of the north, in one long strip of cleared forest. Its wells are good and its street is still half tree stumps."
+  },
+  {
+   "n": "Raftholm",
+   "k": "village",
+   "p": [
+    229,
+    440
+   ],
+   "d": "Raftsmen's families on a dry hump beside the Hallen. Most of the houses began as something that floated."
+  },
+  {
+   "n": "Mareslack",
+   "k": "village",
+   "p": [
+    287,
+    447
+   ],
+   "d": "Foals the king's mares in a grassy hollow of the Horse Leas. Every child here can ride before they can be trusted to."
+  },
+  {
+   "n": "Trothley",
+   "k": "village",
+   "p": [
+    252,
+    489
+   ],
+   "d": "Oak woods and pig pasture around a deep well. Couples and traders stop here for witnesses on the way to swear at the Hand Stone."
+  },
+  {
+   "n": "Rushgill",
+   "k": "village",
+   "p": [
+    302,
+    409
+   ],
+   "d": "Cuts rushes and grazes cattle on the upper Hallen, just before the hills begin. Rush lights from here burn in half the kingdom's kitchens."
+  },
+  {
+   "n": "Ovchinka",
+   "k": "village",
+   "p": [
+    381,
+    422
+   ],
+   "d": "Bohgarian-speaking shepherds in a high pocket of grass, living on melted snow and mutton. The name comes from their word for a sheep."
+  },
+  {
+   "n": "Tarnock",
+   "k": "village",
+   "p": [
+    330,
+    437
+   ],
+   "d": "Carters who haul ore down from Blackadit. In winter, when the mine road is shut, they mend wheels and argue about axles."
+  },
+  {
+   "n": "Wolfhanger",
+   "k": "village",
+   "p": [
+    183,
+    379
+   ],
+   "d": "Trappers on a wooded slope near the Iron river. The last wolf was seen eleven years ago, and the bounty is still claimed most winters."
+  },
+  {
+   "n": "Sedgeley Moss",
+   "k": "village",
+   "p": [
+    204,
+    465
+   ],
+   "d": "Wildfowlers on the edge of Sallow Moss. They get about on short stilts and sell duck, eels and thatching reed."
+  },
+  {
+   "n": "Withenfoot",
+   "k": "village",
+   "p": [
+    161,
+    458
+   ],
+   "d": "Fishes for flounder off the mouth of the Withen. Driftwood from the bay builds the boats, the houses and most of the furniture."
+  },
+  {
+   "n": "Hollinshaw",
+   "k": "village",
+   "p": [
+    347,
+    477
+   ],
+   "d": "Holly and oak are cut here for tool handles. Holly also feeds the sheep in hard winters, and the sheep are not grateful."
+  },
+  {
+   "n": "Alderwath",
+   "k": "village",
+   "p": [
+    292,
+    530
+   ],
+   "d": "A cattle ford on the Orrin with Carrick on the far bank. Both sides use the same smith and the same midwife."
+  },
+  {
+   "n": "Clogstead",
+   "k": "village",
+   "p": [
+    262,
+    550
+   ],
+   "d": "Alder grows thick beside the Orrin here, and the village carves it into clogs. A good pair outlasts two winters of Garrow mud."
+  },
+  {
+   "n": "Orrinhope",
+   "k": "village",
+   "p": [
+    378,
+    521
+   ],
+   "d": "The highest farms on Garrow's side of the Orrin. Oats ripen late, and snow on the great mountain tells people when to sow them."
+  },
+  {
+   "n": "Coldshearing",
+   "k": "village",
+   "p": [
+    290,
+    500
+   ],
+   "d": "Sheep are brought off the downs to the edge of the Oathwood for shelter. Shearing starts here a fortnight late, hence the name."
+  },
+  {
+   "n": "Pennowen",
+   "k": "village",
+   "p": [
+    187,
+    538
+   ],
+   "d": "Salt boilers and shore fishers south of the temple. Healers buy the fine white salt, and everybody else gets the grey."
+  },
+  {
+   "n": "Lissenhead",
+   "k": "village",
+   "p": [
+    215,
+    523
+   ],
+   "d": "Loggers near the upper Lissen, close to the high road. They stack timber all winter and wait for the river to rise."
+  },
+  {
+   "n": "Emberrigg",
+   "k": "village",
+   "p": [
+    262,
+    374
+   ],
+   "d": "Oats and hill cattle on a stony ridge west of Cinder Mere. It buried soldiers from four armies last summer and keeps all the graves alike."
+  },
+  {
+   "n": "Aldstubb",
+   "k": "village",
+   "p": [
+    266,
+    399
+   ],
+   "d": "Ploughland in the Clearings, named for one enormous stump. The village holds its meetings on top, and there is room for everyone."
   }
  ],
  "rivers": [
@@ -715,6 +962,91 @@
   [
    "Western Temple",
    "Skerrow"
+  ],
+  [
+   "Garrow",
+   "Cadingholt"
+  ],
+  [
+   "Cadingholt",
+   "Mareslack"
+  ],
+  [
+   "Corngarth",
+   "Sloegarth"
+  ],
+  [
+   "Sloegarth",
+   "Hollinshaw"
+  ],
+  [
+   "Merestow",
+   "Stannerhold"
+  ],
+  [
+   "Stannerhold",
+   "Emberrigg"
+  ],
+  [
+   "Corrowmouth",
+   "Cragwern"
+  ],
+  [
+   "Western Temple",
+   "Hallenward"
+  ],
+  [
+   "Garrow",
+   "Threewents"
+  ],
+  [
+   "Hallenward",
+   "Sedgeley Moss"
+  ],
+  [
+   "Peatwath",
+   "Hartsgarth"
+  ],
+  [
+   "Peatwath",
+   "Wennetmill"
+  ],
+  [
+   "Corngarth",
+   "Aberhollin"
+  ],
+  [
+   "Long Ridding",
+   "Oxgarth"
+  ],
+  [
+   "Tarnock",
+   "Blackadit"
+  ],
+  [
+   "Threewents",
+   "Trothley"
+  ],
+  [
+   "Hurstead",
+   "Coldshearing"
+  ],
+  [
+   "Lissenford",
+   "Clogstead"
+  ],
+  [
+   "Lissenhead",
+   "Lissenford"
+  ],
+  [
+   "Aberhollin",
+   "Orrinhope"
+  ],
+  [
+   "Western Temple",
+   "Pennowen"
   ]
- ]
+ ],
+ "filled": 1
 }

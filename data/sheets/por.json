@@ -5,7 +5,7 @@
  "climate": "The north and west get the rain, and snowmelt keeps the Wethern cold all year. The middle is limestone, which drinks what rain it gets, so it has hot, dry summers and streams that give up by August. Snow can close the road below the pass, and the inns do well out of it.",
  "living": "Tolls, beds, mules and guides come first. The plain grows barley where the wells allow, the Wethern turns the mills, and the eastern hills give up iron. Winter stores for Hallowmere go up the pass road and pilgrims come down it, and both stop for supper. Everything is itemised.",
  "capital": {
-  "d": "Seat of the doge of House Lisle. The city is mostly stairs, half of it is inns, and the Warden of the Pass decides who waits."
+  "d": "The doge of House Lisle governs from here. The city is mostly stairs, half of it is inns, and the Warden of the Pass decides who waits."
  },
  "known": {
   "The Pilgrim Pass": "The only cart road up to Hallowmere. The Warden's people count everyone through, in both directions."
@@ -19,7 +19,7 @@
     422,
     662
    ],
-   "d": "The fishing quay below the capital, where the porters start their climb."
+   "d": "The fishing quay below the capital, where the porters fill their flasks at the well and start their climb."
   },
   {
    "n": "Guidesmeet",
@@ -92,6 +92,188 @@
     545
    ],
    "d": "Ordanic farmers with oats, sheep and a standing stone. They bargain in Vale speech and swear in their own."
+  },
+  {
+   "n": "Keyhall",
+   "k": "castle",
+   "p": [
+    416,
+    648
+   ],
+   "fam": "House Lisle",
+   "seat": 1,
+   "d": "House Lisle's seat above the Stairwater. The key that nobody could find for Aurenne's army hangs over the fireplace, labelled."
+  },
+  {
+   "n": "Winterlock",
+   "k": "castle",
+   "p": [
+    437,
+    584
+   ],
+   "d": "The Warden's castle below the Pilgrim Pass. When snow closes the road a lamp goes up on its tower, and the inns downhill start cooking."
+  },
+  {
+   "n": "Packstone",
+   "k": "castle",
+   "p": [
+    360,
+    531
+   ],
+   "d": "A great family of carriers built this walled warehouse on the road to Garrow. It holds blankets, boots and mule feed, all of it numbered."
+  },
+  {
+   "n": "Russetford",
+   "k": "town",
+   "p": [
+    424,
+    632
+   ],
+   "d": "Dyers use the iron in the Rustwater to turn wool brown, black and a dependable orange. The cloth dries along both banks."
+  },
+  {
+   "n": "Carterswade",
+   "k": "town",
+   "p": [
+    364,
+    580
+   ],
+   "d": "The carts for Carrick ford the Wethern here. Wheels, harness and second opinions on the load are sold on the near bank."
+  },
+  {
+   "n": "Haltermarket",
+   "k": "town",
+   "p": [
+    350,
+    541
+   ],
+   "d": "Holds the mule fair of the northern grass. A buyer may look in the mouth, lift each foot and ask one question."
+  },
+  {
+   "n": "Dipwell",
+   "k": "village",
+   "p": [
+    404,
+    646
+   ],
+   "d": "When the Drybourne sinks into its bed, the village digs down after it. The pits are fenced, because the river comes back without warning."
+  },
+  {
+   "n": "Stepquarry",
+   "k": "village",
+   "p": [
+    412,
+    612
+   ],
+   "d": "Cuts limestone treads for the capital's stairs, which wear out faster than anyone budgets for. Worn ones come back as doorsteps."
+  },
+  {
+   "n": "Ostlerwell",
+   "k": "village",
+   "p": [
+    431,
+    616
+   ],
+   "d": "Fresh horses for the pass road stand ready day and night around a deep well. Tired ones are led off to rest behind the barns."
+  },
+  {
+   "n": "Roofwater",
+   "k": "village",
+   "p": [
+    388,
+    636
+   ],
+   "d": "Every roof drains to one great cistern under the square. Travellers are lent a bed in the Quiet Miles, there being no inn to sell them one."
+  },
+  {
+   "n": "Nine Cisterns",
+   "k": "village",
+   "p": [
+    358,
+    605
+   ],
+   "d": "Barley and hard cheese in the far west of the plain. The cisterns were cut from solid limestone, then plastered, since the rock leaks."
+  },
+  {
+   "n": "Lockwell",
+   "k": "village",
+   "p": [
+    373,
+    622
+   ],
+   "d": "Three families share the well, and each holds the key to one of its three locks. Nobody oversleeps here twice."
+  },
+  {
+   "n": "Lateford",
+   "k": "village",
+   "p": [
+    389.7,
+    587.8
+   ],
+   "d": "Barley and lentils on the banks of the Lateborne. Sowing starts when the stream arrives, and there is a prize for guessing the day."
+  },
+  {
+   "n": "Beanacre",
+   "k": "village",
+   "p": [
+    404,
+    582
+   ],
+   "d": "Grows beans, onions and leeks for the inns of the Garrow road. Most of the soup in Porthaven begins here."
+  },
+  {
+   "n": "Joinersholt",
+   "k": "village",
+   "p": [
+    347,
+    554
+   ],
+   "d": "Turns Hethwood oak and pine into beds, benches and tables. The largest bed sleeps fourteen pilgrims and was built indoors by mistake."
+  },
+  {
+   "n": "Nantbrith",
+   "k": "village",
+   "p": [
+    383,
+    533
+   ],
+   "d": "Trout from the head of the Dellan are smoked over juniper here. The name is Ordanic for a speckled brook."
+  },
+  {
+   "n": "Havercroft",
+   "k": "village",
+   "p": [
+    349,
+    532
+   ],
+   "d": "Haver is the old western word for oats, and the mules eat most of the crop. The farmers eat what is left, as porridge."
+  },
+  {
+   "n": "Coldcellar",
+   "k": "village",
+   "p": [
+    409,
+    563
+   ],
+   "d": "Saws ice from the Mirror in winter and packs it in straw. By August the capital's better inns will pay almost anything for it."
+  },
+  {
+   "n": "Fairwage",
+   "k": "village",
+   "p": [
+    459,
+    621
+   ],
+   "d": "Founded by miners who walked out of the Idle Seam. They keep goats and burn charcoal now, and they set their own hours."
+  },
+  {
+   "n": "Slowstep",
+   "k": "village",
+   "p": [
+    441,
+    610
+   ],
+   "d": "Summit people settled here to nurse pilgrims who had climbed too fast. The cure is barley broth, silence and three days in bed."
   }
  ],
  "rivers": [
@@ -466,6 +648,75 @@
   [
    "Maenwick",
    "Garrowend"
+  ],
+  [
+   "Porthaven",
+   "Keyhall"
+  ],
+  [
+   "Keyhall",
+   "Russetford"
+  ],
+  [
+   "Winterlock",
+   "Layburden"
+  ],
+  [
+   "Winterlock",
+   "Guidesmeet"
+  ],
+  [
+   "Garrowend",
+   "Packstone"
+  ],
+  [
+   "Russetford",
+   "Ostlerwell"
+  ],
+  [
+   "Five Mills",
+   "Carterswade"
+  ],
+  [
+   "Haltermarket",
+   "Garrowend"
+  ],
+  [
+   "Keyhall",
+   "Dipwell"
+  ],
+  [
+   "Deepwell",
+   "Roofwater"
+  ],
+  [
+   "Deepwell",
+   "Lockwell"
+  ],
+  [
+   "Haltermarket",
+   "Joinersholt"
+  ],
+  [
+   "Wethern Cross",
+   "Coldcellar"
+  ],
+  [
+   "Guidesmeet",
+   "Slowstep"
+  ],
+  [
+   "Five Mills",
+   "Lateford"
+  ],
+  [
+   "Carterswade",
+   "Nine Cisterns"
+  ],
+  [
+   "Haltermarket",
+   "Havercroft"
   ]
- ]
+ ],
+ "filled": 1
 }
