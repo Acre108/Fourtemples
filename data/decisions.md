@@ -62,12 +62,12 @@ Rulings by the project owner. These outrank every other source.
 | 56 | 2026-12-30 | **Two map layers:** the world map shows cities, capitals, temples, major harbours and larger features. Every other settlement below a city, and every castle, appears only on the kingdom maps. |
 | 57 | 2026-12-30 | **Major harbours stay on the world map.** |
 | 58 | 2026-12-30 | **Castles and families:** each existing family has at least one castle, its major seat. Other castles need not belong to a family. |
+| 59 | 2026-12-30 | **Major and minor harbours.** Major: Pilgrim Quay, Butter Quay, Narrowhythe, Swordhaven, Pilotsgate, Khamoravesh, Serapharan, Ustrela, Merrack and Matins Quay. Minor: Midsummer Quay, Ledogavan, Skerrow, Slagstaithe, Farhold and Eastclaim. The list is in data/routes.json. |
+| 60 | 2026-12-30 | **Carrick’s settlements:** its 25 new places, with Caddowgarth as House Carrick’s major seat and Ashlaw as House Ashby’s, and Meremarket 5 km further north. |
 
 ## Proposed, awaiting confirmation
 
-- Which harbours are major (data/routes.json): Pilgrim Quay, Butter Quay, Narrowhythe, Swordhaven, Pilotsgate, Khamoravesh, Serapharan, Ustrela, Merrack and Matins Quay. Minor: Midsummer Quay, Ledogavan, Skerrow, Slagstaithe, Farhold and Eastclaim. Porthaven’s and Qareth’s harbours are at their capitals.
-- Carrick’s 25 new places: 4 castles, 4 towns and 17 villages (data/sheets/car.json). Caddowgarth is House Carrick’s major seat, and Ashlaw is House Ashby’s.
-- Meremarket moved 5 km north, to stand nearer the Long Mere.
+- Nothing at present.
 
 ## Open
 

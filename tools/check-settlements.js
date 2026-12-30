@@ -1,6 +1,6 @@
 // Checks the towns, villages and castles of every sheet marked "filled", and that only cities and major harbours reach the world map. See SETTLEMENT-PLAN.md.
 const fs=require('fs'),L=require('./sheetlib.js'),M=require('./elevation.js')(),C=require('./climate.js')(M),J=f=>JSON.parse(fs.readFileSync(L.root+'/data/'+f,'utf8'));
-const F=J('families.json'),RD=J('routes.json'),TARGET={"aur":[4,17,5],"bra":[3,14,3],"cal":[3,14,3],"vel":[2,15,5],"por":[3,14,3],"car":[4,17,4],"gar":[4,18,5],"iro":[0,2,1],"salt":[1,3,1],"hal":[0,10,3],"holt":[1,12,4],"kess":[1,12,3],"ava":[6,39,8],"fell":[2,6,1],"dun":[2,16,5],"ash":[0,2,1],"saf":[3,14,4],"ori":[1,13,5],"qar":[3,20,7],"mir":[5,16,2]};
+const F=J('families.json'),RD=J('routes.json'),TARGET=F.targets,only=process.argv[2];
 const out=[],h=fs.readFileSync(L.root+'/maps/four-temples-map-v2.html','utf8'),city=JSON.parse(h.match(/Object\.assign\(CITY,(\{.*?\})\);\n/)[1]);// distance to the nearest lake (body 0 is the salt Sunken Sea, -1 is land or ocean)
 const lake=p=>{let b=99;for(let y=-6;y<=6;y++)for(let x=-6;x<=6;x++)if(M.body[M.cell([p[0]+x,p[1]+y])]>0)b=Math.min(b,Math.hypot(x,y));return b};
 let done=0,places=0;const seats={};
@@ -19,4 +19,5 @@ for(const id of L.IDS){const s=J('sheets/'+id+'.json'),say=t=>out.push(id+': '+t
  for(const f of F.families.filter(f=>f.realm==id))if((seats[f.n]||[]).length!=1)say(f.n+' needs exactly one major seat, has '+(seats[f.n]||[]).length);
  const inside=(p,d)=>L.rings(d).reduce((o,r)=>{for(let i=0,j=r.length-1;i<r.length;j=i++){const a=r[i],b=r[j];if((a[1]>p[1])!=(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])o=!o}return o},false);
  for(const p of L.PRV.filter(p=>p[0]==id&&F.castleProvinces.includes(p[1])))if(!s.towns.some(t=>t.k=='castle'&&inside(t.p,p[2])))say('province '+p[1]+' had a castle in the playtest and has none here')}
+if(only)for(let i=out.length;i--;)if(!out[i].startsWith(only+':'))out.splice(i,1);
 out.forEach(o=>console.log(o));console.log(out.length?out.length+' settlement problem(s)':'Settlements OK: '+places+' places, '+done+' of 20 kingdoms filled, '+Object.keys(seats).length+' of '+F.families.length+' families seated');process.exitCode=out.length?1:0;
