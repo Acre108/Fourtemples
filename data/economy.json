@@ -1,6 +1,6 @@
 {
  "note": "Why each country has the food it has, and who depends on whom. Yields are the game's own and are not changed here. Farmland is measured by tools/food.js. Travel times are worked out when the map is built. Everything is proposed except what decisions.md or a briefing says.",
- "blessing": {"n":"The Sowing Stone","d":"An obelisk in the temple wheat. Each spring Aurenne's Sovereign walks the fields to bless them, and the stone carries the blessing into the ground. It drew its strength from three lit temples. When the Northern Temple fell silent two years ago the stone began to fade, and the harvest has been thinner ever since. Only the fields around it depend on it. Brannoch's wheat next door grows from ditches and has not failed."},
+ "blessing": {"n":"The Sowing Stone","d":"An obelisk in the temple wheat. Each spring Aurenne's Sovereign walks the fields to bless them, and the stone carries the blessing into the ground. It drew its strength from three lit temples. When the Northern Temple fell silent two years ago the stone began to fade, and the harvest has been thinner ever since. Scholars were quick to link the two. Only the fields around it depend on it. Brannoch's wheat next door grows from ditches and has not failed."},
  "realms": {
   "ava": ["level", "Three grain provinces carry the forests, mines and coasts. Nothing comes in during spring, so grain is counted and seized in winter."],
   "holt": ["buys", "Lambs and milk in spring, a little grain in autumn, then nothing for half the year. The exiled court is one household too many."],

@@ -33,7 +33,7 @@ Rulings by the project owner. These outrank every other source.
 | 27 | 2026-12-30 | **Avastria's grain belt** lies on deep, wind-blown soil. |
 | 28 | 2026-12-30 | **Porthaven's plain is dry** because its limestone soaks up the rain. |
 | 29 | 2026-12-30 | **Mirevale's drinking water** is rain off the roofs, or comes by boat from ponds in the fresh middle of the fen. |
-| 30 | 2026-12-30 | **Aurenne's failing harvests:** a magical obelisk lost power when the third temple (the Northern) was silenced. Aurenne East keeps its full yield of 24 food. |
+| 30 | 2026-12-30 | **Aurenne's failing harvests:** a magical obelisk lost power when the third temple (the Northern) was silenced. Scholars quickly link the two, so the cause is common knowledge. Aurenne East keeps its full yield of 24 food. |
 
 ## Proposed in map version 2, awaiting confirmation
 

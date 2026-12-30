@@ -174,7 +174,7 @@ sub("City</li><li><i style=\"background:repeating-linear-gradient(-45deg",["cap"
 sub("$('#o').innerHTML=out}","{const km=[500,250,100,50,25].find(n=>n/2.5*k<=190)||25,w=km/2.5*k,Y=Hh-16;out+=`<g pointer-events=\"none\"><path d=\"M14,${Y-5}V${Y}H${14+w}V${Y-5}\" fill=\"none\" stroke=\"#06191b\" stroke-width=\"5\"/><path d=\"M14,${Y-5}V${Y}H${14+w}V${Y-5}\" fill=\"none\" stroke=\"#f3f5e9\" stroke-width=\"2\"/><text class=\"t\" x=\"14\" y=\"${Y-10}\" font-size=\"13\">${km} km</text></g>`}\n $('#o').innerHTML=out}");
 cut('<ul class="notes">','</section>',`<ul class="notes">
 <li>One map unit is 2.5 km. The land is about 2,200 km from north to south.</li>
-<li>Hallowmere’s round heart is no accident: the Fifth Temple shaped it. Its outer edge follows spurs and river valleys.</li>
+<li>Hallowmere’s round heart is deliberate. One proposal is that the Fifth Temple shaped it. Its outer edge follows spurs and river valleys.</li>
 <li>The outer sea is cold, stormy and thick with ice. Every realm can keep ships, but most fight on land and few sail far out. That is why the western isles belong to nobody.</li>
 <li>The strip west of Saltgate is contested. Carrick holds the north, and Aurenne the middle and south.</li>
 <li>Oriel’s capital stands around the Eastern Temple. The other capitals are marked at provisional sites, with Qareth’s on its harbour.</li>
