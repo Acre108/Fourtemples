@@ -1,5 +1,5 @@
 {
- "note": "Inputs for the elevation model (tools/elevation.js). Heights are relative: 0 is the sea and 100 is the summit at the Fifth Temple. They are not metres. base = height of each terrain type before smoothing. Everything here is proposed.",
+ "note": "Inputs for the elevation model (tools/elevation.js). Heights are relative: 0 is the sea and 100 is the summit at the Fifth Temple. They are not metres. base = height of each terrain type before smoothing. All of it is canon (ruling 51).",
  "base": [6,9,15,10,8,8,11,32,42,1,11,14,40,7,19,1],
  "dome": [[0,100],[14,92],[26,80],[45,68],[70,54],[95,41],[118,31],[140,23],[165,12]],
  "uplift": [

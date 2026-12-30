@@ -1,5 +1,5 @@
 {
- "note": "Why each climate boundary is where it is. The rain and season figures come from tools/climate.js. Everything here is proposed except the Underfire (ruling 19), the cold outer sea (ruling 10) and the northern high plain (ruling 26).",
+ "note": "Why each climate boundary is where it is. The rain and season figures come from tools/climate.js. All of it is canon (rulings 10, 19, 26 to 29 and 53).",
  "profile": {"y": 690, "from": 488, "to": 930, "alt": "Cross-section from the Sunken Sea through Brannoch, over the Shieldback and across Qareth to Mirevale", "caption": "West to east, about 1,100 km. Heights are exaggerated.",
   "labels": [[533,"Cork woods"],[594,"The Shieldback"],[633,"Scrub",22],[672,"The Dry Sea",30],[702,"The White Floor",64],[740,"The Dry Sea",30],[790,"Scrub",22],[828,"Fens",34],[884,"Mirevale",34]]},
  "boundaries": [

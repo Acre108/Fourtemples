@@ -23,7 +23,7 @@ Rulings by the project owner. These outrank every other source.
 | 17 | 2026-12-30 | **Army speeds:** 20 km a day on high roads, 17 on roads, 12 on tracks, 60 by sea plus 10 days gathering and loading ships. |
 | 18 | 2026-12-30 | **Focus:** this project is a geographically interesting and sound map. Detailed army movement is out of scope. |
 | 19 | 2026-12-30 | **Why the south is warm:** fire under the ground. |
-| 20 | 2026-12-30 | **The Glass Sea stays almost perfectly round.** It needs a cause; see the proposal below. |
+| 20 | 2026-12-30 | **The Glass Sea stays almost perfectly round.** Its cause is in ruling 49. |
 | 21 | 2026-12-30 | **Veyrish hill forts:** Arvandar, which was bought, and Dezh Sorashk, which held out, are confirmed. |
 | 22 | 2026-12-30 | **Names** are grounded fantasy with nods to local history or geography, in the style of the language each place speaks. No joke names. |
 | 23 | 2026-12-30 | **Oriel's capital stands at the Eastern Temple**, with the city around it, at (810,500). Its capital bonus is in the same province. |
@@ -39,33 +39,31 @@ Rulings by the project owner. These outrank every other source.
 | 33 | 2026-12-30 | **Saltgate's toll line:** guard boats lie from Compline to the Tithe Sands, across about 10 km of safe water. |
 | 34 | 2026-12-30 | **Coasts and river mouths:** the depth classes, mudflats, rocky shores and six river mouths in data/coasts.json. |
 | 35 | 2026-12-30 | **Four wetlands:** the Blatina (Holt), the Torfyana (Kessmark), the Rozlivy (Avastria) and the Namdasht (Qareth). |
+| 36 | 2026-12-30 | **Languages:** the names, histories and tensions, and the language of each province, in data/languages.json. |
+| 37 | 2026-12-30 | **The Fifth Temple shaped Hallowmere’s round heart.**  |
+| 38 | 2026-12-30 | **Capital sites:** all capitals stand where the map shows them. Qareth’s is on its harbour at (757,762), and its bonus of 3 iron and 3 wood is there too. |
+| 39 | 2026-12-30 | **Pass and sea names:** the Northern Pass, the Holt Pass, the Pilgrim Pass, the Harbour Gate, the Ashpeak Pass, the Garrow Gap and the Outer Cold. |
+| 40 | 2026-12-30 | **Rivers, hills, the Saltgate headland and the Mirevale channel:** as built by tools/build-map-v2.js. |
+| 41 | 2026-12-30 | **Roads, sea lanes, harbours and toll points:** as in data/routes.json, with the wagon and courier speeds. |
+| 42 | 2026-12-30 | **Winter closures:** the outer sea lanes close in winter, including the lane round the outside of Mirevale. |
+| 43 | 2026-12-30 | **Trade routes:** all 18 itineraries in data/routes.json, and the line each one takes. Its `status` field still records whether the trade itself comes from a briefing. |
+| 44 | 2026-12-30 | **Landforms:** the big landforms and shared names in data/landforms.json. The Glass Sea is fresh water, because a river drains it. |
+| 45 | 2026-12-30 | **Country sheets:** every town, small river, landmark and harbour name in data/sheets. |
+| 46 | 2026-12-30 | **Brannoch’s harbour:** Brannoch meets the Sunken Sea only at cliffs, so its one harbour, Swordhaven, stands on Aurenne’s southern coast. |
+| 47 | 2026-12-30 | **Isles, Matins Quay, Slagstaithe and Ashpeak:** channels free three isles from the Avastrian coast, Saltgate and Ironford have these harbours, and high ground closes the gap beside the Ashpeak Pass. |
+| 48 | 2026-12-30 | **Ashford:** the old seat of House Ashby is in eastern Carrick at (299,613), beside the Wethern. |
+| 49 | 2026-12-30 | **Why the Glass Sea is round:** a star fell there before the first kingdoms. Glass from the impact still washes up on its shores, which gives the sea its name. |
+| 50 | 2026-12-30 | **Coastal detail:** shoals, cliffs, currents, winter ice, anchorages and their names in data/coasts.json. The Tithe Sands force ships under Saltgate’s fort at Compline, at (341.2,816.6). Rocks and a west wind rule out a harbour under Brannoch’s cliffs. |
+| 51 | 2026-12-30 | **Elevation:** the model in data/elevation.json. Heights are relative, 0 at the sea and 100 at the Fifth Temple. The White Floor is a closed basin, and low gaps carry the main roads through hills that have no named pass. |
+| 52 | 2026-12-30 | **Hallowmere’s capital** stands on a sheltered shelf south of the summit, the Lee, watered by the Almswater. |
+| 53 | 2026-12-30 | **Climate:** the rainfall and frost-free months in data/climate.json, and the reason for each climate boundary. |
+| 54 | 2026-12-30 | **The Sowing Stone** is Aurenne’s obelisk (ruling 30). It stands in the temple wheat at (484,806) and carries the Sovereign’s spring blessing into the ground. Only the fields around it depend on it. |
+| 55 | 2026-12-30 | **Food and trade:** why each realm buys or sells food, and the other ways each dependency could be met, in data/economy.json. Cargo, season and waiting are in data/routes.json. |
+| 56 | 2026-12-30 | **Two map layers:** the world map shows cities, capitals, temples and larger features. Every settlement below a city, and every castle, appears only on the kingdom maps. |
 
-## Proposed in map version 2, awaiting confirmation
+## Proposed, awaiting confirmation
 
-The maps use everything in this list, but none of it is canon yet.
-
-- Language names, histories, tensions and the language of each province (data/languages.json).
-- The Fifth Temple shaped Hallowmere's round heart.
-- Qareth's capital moves to the harbour (757,762). The capital bonus (3 iron, 3 wood) moves with it. Other capital sites are placeholders.
-- Working names: the Northern Pass, the Holt Pass, the Pilgrim Pass, the Harbour Gate, the Ashpeak Pass, the Garrow Gap, the Outer Cold.
-- All new rivers, hills, the Saltgate headland and the Mirevale channel (see tools/build-map-v2.js for coordinates).
-- Every road, sea lane, harbour and toll point, and the wagon and courier speeds (data/routes.json).
-- Outer sea lanes close in winter.
-- Trade routes marked "proposed" or "route proposed" in data/routes.json. Those marked "briefing" come from the briefings, but their exact line on the map is still a proposal.
-- The big landforms and shared names in data/landforms.json: glaciers, Qareth's desert, western hills, the southern volcanic belt, and names for rivers, lakes and ranges. The Glass Sea is fresh water, because a river drains it.
-- Country sheets in data/sheets: every town, small river, landmark and harbour name.
-- Brannoch meets the Sunken Sea only at cliffs, so its one harbour (Swordhaven) stands on Aurenne's southern coast.
-- Channels cut to free three isles from the Avastrian coast, harbours for Saltgate (Matins Quay) and Ironford (Slagstaithe), and high ground closing the gap beside the Ashpeak Pass.
-- Ashford, the old seat of House Ashby, is placed in eastern Carrick at (299,613), beside the Wethern. The briefings name the Ashford lands but not where they are. No strong view either way, so it stays.
-- Why the Glass Sea is round: a star fell there before the first kingdoms. Glass from the impact still washes up on its shores, which gives the sea its name.
-- Coastal detail in data/coasts.json: shoals, cliffs, currents, winter ice, anchorages and their names. The main proposals: the Tithe Sands force ships under Saltgate’s fort at Compline; rocks and a west wind rule out a harbour under Brannoch’s cliffs.
-- Compline, Saltgate’s fort, stands on the point beside the deep passage, at (341.2,816.6).
-- The elevation model (data/elevation.json, tools/elevation.js): relative heights only, 0 at the sea and 100 at the Fifth Temple. The main proposals: the White Floor is a closed basin; low gaps carry the main roads through hills that have no named pass.
-- Hallowmere's capital stands on a sheltered shelf south of the summit, the Lee, watered by a new stream, the Almswater.
-- Climate (data/climate.json, tools/climate.js): rainfall, frost-free months and the reasons for each climate boundary. The figures are proposals; the reasons in rulings 27 to 29 are canon.
-- The Sowing Stone: the name, place and working of Aurenne's obelisk (ruling 30). It stands in the temple wheat at (484,806) and carries the Sovereign's spring blessing into the ground. Only the fields around it depend on it.
-- Food and trade (data/economy.json, and cargo, season and waiting in data/routes.json): why each realm buys or sells food, and the other ways each dependency could be met.
-- A new outer lane runs round the outside of Mirevale and closes in winter.
+- Nothing at present.
 
 ## Open
 
