@@ -1,206 +1,295 @@
-# Computed geography facts
+# Geography facts
 
-Coordinates: x grows east, y grows SOUTH, centre 500,500. 1 unit = 2.5 km. Compass top = north.
+Current figures, measured from the map and its models by `node tools/facts.js`. Do not edit by hand. `node tools/check-all.js` fails if this file is out of date. The figures for the original map are in [geography-facts-original-map.md](geography-facts-original-map.md).
+
+x grows east, y grows south, the centre is 500,500, and one unit is 2.5 km. Heights are relative: the sea is 0 and the Fifth Temple 100. Rain is on a scale where 38 is enough for wheat without a river. Rulings are in [decisions.md](decisions.md); a figure here can still rest on a proposal.
 
 ## Realms
 
-| Realm | Area km2 | Detached pieces (km2 @ centre) | Climate mix |
-|---|---|---|---|
-| Avastria | 695,822 | 695,822 @ 458,220 | Cold heath 41%, Ice and tundra 30%, Boreal forest 22% |
-| Holt of Varn | 128,114 | 128,114 @ 380,355 | Grassland 53%, Highlands 24%, Cold heath 22% |
-| Kessmark | 80,096 | 80,096 @ 495,315 | Cold heath 49%, Grassland 38%, Highlands 13% |
-| Dunmere | 175,383 | 175,383 @ 619,421 | Grassland 64%, Cold heath 25%, Highlands 11% |
-| Saffrane | 145,421 | 145,421 @ 854,391 | Cold heath 28%, Grassland 27%, Temperate forest 27%, Boreal forest 10%, Highlands 8% |
-| Oriel | 187,363 | 187,363 @ 805,532 | Grassland 82%, Fens 11% |
-| Qareth | 334,651 | 334,651 @ 770,704 | Dry scrub 62%, Grassland 20%, Fens 9% |
-| Brannoch | 98,145 | 98,145 @ 579,760 | Grassland 33%, Warm woodland 33%, Dry scrub 24%, Highlands 9% |
-| Aurenne | 275,377 | 62,663 @ 197,778; 118,606 @ 464,839; 94,107 @ 626,885 | Warm woodland 63%, Grassland 23% |
-| Calderon | 58,933 | 58,933 @ 524,655 | Dry scrub 35%, Warm woodland 33%, Grassland 24%, Highlands 8% |
-| Velmont | 196,279 | 196,279 @ 301,689 | Grassland 58%, Dry scrub 29% |
-| Porthaven | 61,419 | 61,419 @ 407,598 | Dry scrub 53%, Grassland 23%, Temperate forest 15%, Highlands 8% |
-| Carrick | 109,479 | 109,479 @ 243,596 | Temperate forest 42%, Warm woodland 34%, Grassland 24% |
-| Garrow | 208,969 | 208,969 @ 270,448 | Temperate forest 63%, Grassland 31% |
-| Fell Commune | 51,092 | 51,092 @ 641,118 | Ice and tundra 100% |
-| Ashpeak | 26,724 | 26,724 @ 717,383 | Grassland 54%, Cold heath 28%, Highlands 17% |
-| Saltgate | 8,872 | 8,872 @ 292,806 | Highlands 58%, Warm woodland 42% |
-| Hallowmere | 271,981 | 271,981 @ 485,508 | Highlands 71%, Peaks 29% |
-| Mirevale | 58,079 | 594 @ 929,505; 165 @ 958,504; 3,313 @ 949,566; 54,007 @ 891,683 | Fens 100% |
-| Ironford | 8,951 | 8,951 @ 160,379 | Temperate forest 91%, Boreal forest 9% |
+| Realm | Area km² | Average height | Average rain | Frost-free months | Food a year | Main terrain |
+|---|---|---|---|---|---|---|
+| Aurenne | 254,681 | 11 | 188 | 10.2 | 84 | Warm woodland 57%, Grassland 26%, Volcanic ground 10% |
+| Brannoch | 98,075 | 15 | 163 | 8.8 | 78 | Grassland 34%, Warm woodland 32%, Dry scrub 24%, Highlands 9% |
+| Calderon | 58,525 | 20 | 134 | 7.2 | 78 | Dry scrub 32%, Warm woodland 32%, Grassland 27%, Highlands 9% |
+| Velmont | 196,131 | 14 | 100 | 8.2 | 88 | Grassland 51%, Dry scrub 29%, Hills and downs 8% |
+| Porthaven | 61,406 | 23 | 112 | 6.4 | 78 | Dry scrub 51%, Grassland 24%, Temperate forest 15%, Highlands 10% |
+| Carrick | 125,669 | 12 | 193 | 7.6 | 90 | Temperate forest 47%, Warm woodland 31%, Grassland 17% |
+| Garrow | 207,369 | 16 | 144 | 5.6 | 84 | Temperate forest 63%, Grassland 25% |
+| Ironford | 9,031 | 12 | 338 | 5.1 | 6 | Temperate forest 94% |
+| Saltgate | 10,163 | 24 | 513 | 8.5 | 16 | Highlands 61%, Warm woodland 28%, Grassland 11% |
+| Hallowmere | 276,019 | 55 | 39 | 2.4 | 66 | Highlands 63%, Peaks 24%, Glacier 11% |
+| Holt of Varn | 126,688 | 32 | 43 | 3.7 | 84 | Grassland 53%, Highlands 25%, Cold heath 22% |
+| Kessmark | 78,144 | 29 | 34 | 3.6 | 84 | Cold heath 50%, Grassland 36%, Highlands 14% |
+| Avastria | 690,681 | 15 | 99 | 3.7 | 188 | Ice and tundra 29%, Cold heath 28%, Boreal forest 22%, Grassland 13% |
+| The Fell Commune | 51,081 | 10 | 68 | 2.8 | 28 | Ice and tundra 80%, Cold heath 19% |
+| Dunmere | 174,513 | 26 | 34 | 4.6 | 84 | Grassland 63%, Cold heath 23%, Highlands 14% |
+| Ashpeak | 26,550 | 36 | 84 | 3.3 | 6 | Highlands 58%, Grassland 30%, Cold heath 11% |
+| Saffrane | 145,363 | 16 | 80 | 5.1 | 80 | Grassland 29%, Temperate forest 26%, Cold heath 25%, Highlands 11%, Boreal forest 9% |
+| Oriel | 187,338 | 11 | 38 | 6.7 | 94 | Grassland 81%, Fens 10% |
+| Qareth | 332,000 | 14 | 46 | 8.2 | 100 | Dry scrub 44%, Grassland 24%, Desert 14% |
+| Mirevale | 56,800 | 3 | 58 | 9.1 | 84 | Fens 73%, Salt marsh 24% |
 
-Largest land outlines (km2, some are lakes/holes): 3,200,682 @ 589,527; 74,153 @ 86,512; 62,691 @ 197,778; 33,224 [hole = inland water] @ 697,447; 14,463 @ 93,379; 11,752 @ 145,535; 8,290 @ 408,918; 4,755 @ 118,660
+## Temples and capitals
 
-## Inland waters
+| Place | Position | Realm | Height | To the sea or a lake | To a river |
+|---|---|---|---|---|---|
+| Northern Temple | 500,190 | Avastria | 13 | 114 km | 48 km |
+| Eastern Temple | 810,500 | Oriel | 11 | 209 km | 10 km |
+| Southern Temple | 500,810 | Aurenne | 11 | 114 km | 52 km |
+| Western Temple | 190,500 | Garrow | 16 | 30 km | 30 km |
+| Fifth Temple | 500,500 | Hallowmere | 100 | 203 km | 53 km |
+| Holt of Varn (capital) | 375,347 | Holt of Varn | 26 | 208 km | 6 km |
+| Kessmark (capital) | 511,313 | Kessmark | 33 | 336 km | 13 km |
+| Dunmere (capital) | 621,371 | Dunmere | 24 | 161 km | 6 km |
+| Saffrane (capital) | 793,415 | Saffrane | 11 | 146 km | 11 km |
+| Oriel (capital) | 810,500 | Oriel | 11 | 209 km | 10 km |
+| Qareth (capital) | 757,762 | Qareth | 8 | 11 km | 12 km |
+| Mirevale (capital) | 895,679 | Mirevale | 4 | 71 km | 3 km |
+| Brannoch (capital) | 563,763 | Brannoch | 11 | 165 km | 15 km |
+| Aurenne (capital) | 421,817 | Aurenne | 11 | 101 km | 36 km |
+| Calderon (capital) | 527,653.1 | Calderon | 16 | 108 km | 8 km |
+| Velmont (capital) | 305,699 | Velmont | 12 | 201 km | 1 km |
+| Porthaven (capital) | 427,652 | Porthaven | 6 | 15 km | 11 km |
+| Carrick (capital) | 195,595 | Carrick | 11 | 68 km | 9 km |
+| Garrow (capital) | 261,455 | Garrow | 13 | 177 km | 9 km |
+| Hallowmere (capital) | 500,524 | Hallowmere | 76 | 208 km | 5 km |
+| Avastria (capital) | 691,211 | Avastria | 18 | 182 km | 0 km |
 
-- 33,224 km2 @ 697,447
-- 3,845 km2 @ 442,183
-- 2,764 km2 @ 321,566
-- 2,477 km2 @ 284,377
-- 1,787 km2 @ 650,760
-- 1,294 km2 @ 255,853
-- 344 km2 @ 429,100
-- 224 km2 @ 392,77
-- 82 km2 @ 818,741
+## Main rivers
 
-## Rivers
+| River | Length km | Rises at | Height at source | Ends | Mouth |
+|---|---|---|---|---|---|
+| Zelna | 475 | 450.1,265.2 Kessmark | 35 | Kessen |  |
+| Kessen | 694 | 550.9,260.4 Avastria | 48 | Glass Sea |  |
+| Selath | 872 | 588,505 First Step Lake | 40 | the sea at 886.9,574.8 | Delta |
+| Glasswater | 135 | 666,475.6 Glass Sea | 17 | Selath |  |
+| Tamber | 758 | 553,602 Calderon | 32 | the sea at 626.4,853.9 | Short estuary |
+| Wethern | 785 | 415.9,552.9 The Mirror | 37 | the sea at 195,708 | Estuary with a bar |
+| Orrin | 639 | 405,507 Hallowmere | 42 | the sea at 181.9,545.5 | Plain |
+| Tarsin | 806 | 581,552 Dunmere | 40 | the sea at 843,691 | Tidal creeks |
+| Iron river | 377 | 274,374 Cinder Mere | 23 | the sea at 142.8,384.6 | Plain |
+| Hallen | 492 | 320,393 Garrow | 35 | the sea at 173.3,490.7 | Plain |
+| Mere Burn | 32 | 326.4,574.2 Long Mere | 13 | Wethern |  |
+| Belka | 150 | 447,252 Avastria | 34 | Lake Belo |  |
+| Belka | 168 | 440,167 Lake Belo | 10 | a small lake |  |
+| Belka | 51 | 429,95 a small lake | 6 | the sea at 428.8,75 | Glacial inlet |
+| Strela | 450 | 640,281 Avastria | 29 | the sea at 807,227 | Gravel fan |
+| Vetra | 475 | 345,281 Avastria | 26 | the sea at 162,285 | Plain |
+| Cassia | 115 | 641.7,765.9 Shield Lake | 27 | Tamber |  |
+| Pilgrim Water | 152 | 485,611 Hallowmere | 36 | the sea at 482,670 | Plain |
+| Ash Beck | 61 | 742,399 Ashpeak | 48 | Glass Sea |  |
 
-Given in stored point order; direction of flow is not stored. Distances in km.
+## Lakes
 
-### R1 (296 km)
-- Start: 466.1,364.2 Kessmark, Grassland, coast 427 km, nearest mountain symbol 88 km
-- End: 450.1,265.2 Kessmark, Highlands, coast 176 km, nearest mountain symbol 31 km
-- Passes: Grassland/Kessmark > Cold heath/Kessmark > Cold heath/Holt of Varn > Cold heath/Kessmark > Highlands/Kessmark
+| Lake | Centre | Area km² | Level | Drains by |
+|---|---|---|---|---|
+| Glass Sea | 696.1,444 | 33,200 | 17 | Glasswater |
+| Lake Belo | 441.7,179.9 | 3,850 | 10 | Belka |
+| Long Mere | 320.2,564.3 | 2,763 | 13 | Mere Burn |
+| Cinder Mere | 283.6,375.5 | 2,450 | 23 | Iron river |
+| Shield Lake | 648.8,759.3 | 1,781 | 27 | Cassia |
+| Unnamed | 254.9,850.6 | 1,300 | 8 | no outlet |
+| First Step Lake | 585.4,504.5 | 363 | 40 | Selath |
+| Unnamed | 428,98.7 | 344 | 6 | Belka |
+| The Mirror | 410.6,551.5 | 281 | 37 | Wethern |
+| Unnamed | 391.6,76.3 | 213 | 5 | no outlet |
 
-### R2 (341 km)
-- Start: 532.7,369 unclaimed land, Grassland, coast 350 km, nearest mountain symbol 20 km
-- End: 550.9,260.4 Avastria, Highlands, coast 301 km, nearest mountain symbol 5 km
-- Passes: Grassland/unclaimed land > Grassland/Kessmark > Grassland/Dunmere > Grassland/Kessmark > Grassland/Dunmere > Grassland/Kessmark > Cold heath/Kessmark > Cold heath/Dunmere > Cold heath/Kessmark > Highlands/Kessmark > Highlands/Avastria
+## Passes, gaps and crossings
 
-### R3 (778 km)
-- Start: 624.3,513.1 Dunmere, Grassland, coast 139 km, nearest mountain symbol 65 km
-- End: 886.9,574.8 WATER, -, coast 3 km, nearest mountain symbol 547 km
-- Passes: Grassland/Dunmere > Grassland/Oriel > Fens/Oriel > -/WATER
+| Place | Position | Height |
+|---|---|---|
+| The Northern Pass | 508,250 | 38 |
+| The Holt Pass | 348,294 | 37 |
+| The Pilgrim Pass | 441,578 | 29 |
+| The Harbour Gate | 434,647 | 6 |
+| The Ashpeak Pass | 716,352 | 35 |
+| The Garrow Gap | 355,407 | 32 |
+| The Marzan Pass | 650,293 | 41 |
+| The Goat Door | 434,411 | 37 |
+| The spur above the upper Selath, on the toll road | 614,554 | 22 |
+| The Amber Hills, on the East March road | 801,324 | 25 |
+| The hills below Gatehold, on the Brannoch to Qareth road | 637,770 | 28 |
+| The ridge east of Ashpeak, on the Saffrane road | 729,417 | 28 |
+| The Lampfells, on the Carrick to Garrow road | 239,504 | 19 |
+| The ridge behind Saltgate | 329,810 | 16 |
+| Hallowmere's eastern foot, on the toll road | 621,502 | 21 |
+| Hallowmere's eastern foot, on the Oriel road | 617,436 | 17 |
+| The mountain's foot north of First Step, on the toll road | 621,469 | 20 |
+| The upper Tarsin, on the toll road | 591,583 | 23 |
+| The hills by Oath Peak, on the Calderon to Qareth road | 555,619 | 20 |
+| The Wethern valley, on the Garrow to Porthaven road | 397,564 | 25 |
 
-### R4 (720 km)
-- Start: 546.8,615.9 Calderon, Grassland, coast 208 km, nearest mountain symbol 35 km
-- End: 626.4,853.9 WATER, -, coast 6 km, nearest mountain symbol 145 km
-- Passes: Grassland/Calderon > Dry scrub/Calderon > Grassland/Calderon > Warm woodland/Calderon > Warm woodland/Brannoch > Grassland/Brannoch > Dry scrub/Brannoch > Grassland/Qareth > -/WATER
+- The Emberneck is 21.3 km from sea to sea. The no man's land on it covers 389 km².
+- The toll line at Saltgate crosses 10.6 km of water.
 
-### R5 (743 km)
-- Start: 391.7,562.5 Porthaven, Temperate forest, coast 149 km, nearest mountain symbol 77 km
-- End: 182.1,697 Carrick, Warm woodland, coast 1 km, nearest mountain symbol 201 km
-- Passes: Temperate forest/Porthaven > Grassland/Porthaven > Grassland/Velmont > Grassland/Carrick > Grassland/Velmont > Grassland/Carrick > Grassland/Velmont > Grassland/Carrick > Grassland/Velmont > Warm woodland/Carrick > Warm woodland/Velmont > Warm woodland/Carrick
+## Harbours
 
-### R6 (576 km)
-- Start: 380.7,512.5 Hallowmere, Highlands, coast 169 km, nearest mountain symbol 59 km
-- End: 181.9,545.5 WATER, -, coast 9 km, nearest mountain symbol 479 km
-- Passes: Highlands/Hallowmere > Grassland/Garrow > Temperate forest/Garrow > Temperate forest/Carrick > Temperate forest/Garrow > Temperate forest/Carrick > Temperate forest/Garrow > Temperate forest/Carrick > -/WATER
+| Harbour | Position | Realm | Large ships | Open in winter |
+|---|---|---|---|---|
+| Qareth | 757,762 | Qareth | yes | yes |
+| Porthaven | 427,652 | Porthaven | yes | yes |
+| Pilgrim Quay | 483,669 | Calderon | yes | yes |
+| Butter Quay | 405,705 | Velmont | yes | yes |
+| Narrowhythe | 423,759 | Aurenne | yes | yes |
+| Midsummer Quay | 431,861 | Aurenne | yes | yes |
+| Swordhaven | 591,861 | Aurenne | yes | yes |
+| Pilotsgate | 843,723 | Mirevale | no | yes |
+| Khamoravesh | 907,543 | Oriel | yes | yes |
+| Serapharan | 877,391 | Saffrane | yes | yes |
+| Ustrela | 805,233 | Avastria | yes | no |
+| Ledogavan | 691,105 | The Fell Commune | yes | no |
+| Merrack | 147,647 | Carrick | yes | yes |
+| Skerrow | 177,493 | Garrow | no | yes |
+| Matins Quay | 317,823 | Saltgate | yes | yes |
+| Slagstaithe | 147,387 | Ironford | yes | yes |
+| Farhold | 157,707 | Carrick | no | yes |
+| Eastclaim | 235,791 | Aurenne | no | yes |
 
-### R7 (357 km)
-- Start: 658.9,584.5 Qareth, Grassland, coast 263 km, nearest mountain symbol 196 km
-- End: 762.4,645.4 Qareth, Dry scrub, coast 207 km, nearest mountain symbol 388 km
-- Passes: Grassland/Qareth > Dry scrub/Qareth
+### Swordhaven to Qareth by sea
 
-### R8 (360 km)
-- Start: 270.5,367.5 Garrow, Highlands, coast 12 km, nearest mountain symbol 17 km
-- End: 142.8,384.6 WATER, -, coast 6 km, nearest mountain symbol 288 km
-- Passes: Highlands/Garrow > Temperate forest/Garrow > Temperate forest/Avastria > Temperate forest/Ironford > -/WATER
+| Ship | Spring to autumn | Winter |
+|---|---|---|
+| Small, shallow ship | 1,761 km, 25 days | 1,761 km, 41 days |
+| Ordinary ship | 3,354 km, 52 days | no sea route |
+| Large, deep ship | 3,354 km, 52 days | no sea route |
 
-## Temples and marked places
+## Trade routes
 
-- N temple 500,190: Avastria, Boreal forest
-- E temple 810,500: Oriel, Grassland
-- S temple 500,810: Aurenne, Grassland
-- W temple 190,500: Garrow, Temperate forest
-- F temple 500,500: Hallowmere, Peaks
-- Sunken Sea 455.3,710.3: WATER
-- Glass Sea 697.1,443.5: WATER
-- The Narrows 395.4,772.6: WATER
-- East March 773.4,301.3: Avastria
-- West March 175.1,327.2: Avastria
+Merchant wagons and ordinary ships.
+
+| Route | km | Days | Days in winter | Tolls |
+|---|---|---|---|---|
+| Beef and cheese for Ordan | 908 | 36 | 47 | none |
+| Food for Kessmark | 1,993 | 80 | 105 | Porthaven |
+| Food across the Narrows | 164 | 6 | 7 | none |
+| Hallowmere's winter stores | 460 | 31 | 44 | Porthaven, Porthaven's Warden |
+| Church tithes to the bank | 756 | 43 | 59 | Porthaven's Warden, Porthaven |
+| Arms and remedies for Carrick | 831 | 33 | 44 | none |
+| The escorted road | 346 | 14 | 18 | none |
+| The toll road | 919 | 37 | 49 | none |
+| Qareth and Dareth | 1,313 | 59 | 78 | none |
+| Bread for Qareth | 590 | 30 | 41 | none |
+| Qareth cargo on Mirevale boats | 259 | 7 | 8 | Mirevale |
+| Banned goods for Saffrane | 1,224 | 22 | 27 | Mirevale |
+| Iron and exiles from the north | 2,062 | 43 | closed | Mirevale |
+| The Ashpeak crossing | 697 | 41 | 68 | Ashpeak |
+| Ironford's forges | 167 | 8 | 11 | none |
+| Supplies for the West March | 1,665 | 67 | 87 | none |
+| Kessmark wool | 946 | 40 | 56 | none |
+| Calderon shipping to the ocean | 615 | 11 | 14 | Saltgate |
 
 ## Provinces
 
-| Province | Centre | Climate at centre | Type | Coast km |
-|---|---|---|---|---|
-| Avastria (capital) | 691,211 | Cold heath | mine | 182 |
-| Avastria West March 2 | 185,235 | Ice and tundra | forest | 50 |
-| Avastria North 3 | 385,137 | Ice and tundra | fishing | 96 |
-| Avastria Southwest | 315,273 | Cold heath | mine | 229 |
-| Avastria East | 505,211 | Cold heath | breadbasket | 140 |
-| Avastria East March 2 | 785,273 | Cold heath | mine | 104 |
-| Avastria North 2 | 547,143 | Ice and tundra | forest | 158 |
-| Avastria Northwest | 323,203 | Boreal forest | forest | 81 |
-| Avastria West March | 209,325 | Boreal forest | forest | 106 |
-| Avastria East March | 751,177 | Ice and tundra | fishing | 63 |
-| Avastria Southeast | 705,285 | Cold heath | breadbasket | 283 |
-| Avastria East 2 | 607,231 | Cold heath | breadbasket | 339 |
-| Avastria West 2 | 251,249 | Boreal forest | forest | 75 |
-| Avastria North | 469,125 | Ice and tundra | hunting | 110 |
-| Avastria West | 397,221 | Cold heath | mine | 116 |
-| Holt of Varn (capital) | 375,347 | Grassland | pasture | 208 |
-| Holt of Varn West | 289,347 | Highlands | mine | 46 |
-| Holt of Varn Northeast | 409,299 | Cold heath | pasture | 271 |
-| Holt of Varn Southeast | 423,379 | Grassland | grain | 319 |
-| Kessmark (capital) | 511,313 | Cold heath | pasture | 336 |
-| Kessmark South | 489,355 | Grassland | grain | 415 |
-| Kessmark Northwest | 461,299 | Cold heath | pasture | 264 |
-| Kessmark Northeast | 535,279 | Cold heath | pasture | 302 |
-| Dunmere (capital) | 621,371 | Grassland | pasture | 161 |
-| Dunmere Southwest | 605,581 | Grassland | grain | 303 |
-| Dunmere Southeast | 629,435 | Highlands | mine | 68 |
-| Dunmere Northwest | 595,307 | Cold heath | mine | 321 |
-| Dunmere Northeast | 679,345 | Cold heath | mine | 149 |
-| Dunmere Far Southeast | 629,537 | Grassland | grain | 177 |
-| Saffrane (capital) | 793,415 | Grassland | mine | 146 |
-| Saffrane Northeast | 893,335 | Cold heath | fishing | 52 |
-| Saffrane South | 865,455 | Temperate forest | grain | 79 |
-| Saffrane Northwest | 815,345 | Cold heath | pasture | 77 |
-| Saffrane East | 861,389 | Cold heath | fishing | 41 |
-| Oriel (capital) | 767,513 | Grassland | pasture | 146 |
-| Oriel East | 887,523 | Fens | fishing | 60 |
-| Oriel Northwest | 683,509 | Grassland | forest | 65 |
-| Oriel South | 807,567 | Grassland | pasture | 169 |
-| Oriel Southwest | 735,569 | Grassland | pasture | 226 |
-| Oriel Northeast | 821,511 | Grassland | pasture | 198 |
-| Qareth (capital) | 715,689 | Dry scrub | mine | 215 |
-| Qareth Far Northeast | 907,615 | Fens | hunting | 48 |
-| Qareth Southwest | 647,815 | Highlands | mine | 78 |
-| Qareth West | 629,687 | Dry scrub | mine | 165 |
-| Qareth Southeast | 791,719 | Dry scrub | fishing | 75 |
-| Qareth North | 769,631 | Dry scrub | pasture | 194 |
-| Qareth Northwest | 669,629 | Dry scrub | pasture | 307 |
-| Qareth Northeast | 821,667 | Dry scrub | hunting | 59 |
-| Qareth South | 703,771 | Dry scrub | mine | 103 |
-| Brannoch (capital) | 563,763 | Grassland | grain | 165 |
-| Brannoch South | 581,809 | Dry scrub | grain | 134 |
-| Brannoch Northwest | 553,719 | Warm woodland | grain | 115 |
-| Brannoch East | 613,755 | Grassland | mine | 68 |
-| Aurenne (capital) | 421,817 | Warm woodland | forest | 101 |
-| Aurenne Far East | 735,847 | Warm woodland | fishing | 66 |
-| Aurenne Northwest | 151,735 | Temperate forest | forest | 68 |
-| Aurenne Southeast | 635,897 | Grassland | fishing | 70 |
-| Aurenne West | 277,845 | Warm woodland | fishing | 37 |
-| Aurenne East | 499,835 | Grassland | grain | 98 |
-| Calderon (capital) | 527,653 | Grassland | grain | 108 |
-| Calderon West | 481,639 | Dry scrub | grain | 63 |
-| Calderon Northeast | 561,623 | Grassland | mine | 221 |
-| Calderon South | 521,695 | Warm woodland | grain | 37 |
-| Velmont (capital) | 305,699 | Grassland | pasture | 201 |
-| Velmont Northeast | 341,639 | Dry scrub | pasture | 162 |
-| Velmont West | 239,713 | Warm woodland | forest | 83 |
-| Velmont East | 373,721 | Grassland | fishing | 90 |
-| Velmont Northwest | 257,649 | Grassland | grain | 211 |
-| Velmont South | 321,769 | Dry scrub | mine | 89 |
-| Porthaven (capital) | 407,627 | Dry scrub | grain | 94 |
-| Porthaven Northwest | 363,547 | Grassland | grain | 84 |
-| Porthaven East | 439,591 | Highlands | mine | 157 |
-| Porthaven West | 379,589 | Dry scrub | grain | 127 |
-| Carrick (capital) | 195,595 | Warm woodland | hunting | 68 |
-| Carrick Far Northeast | 309,591 | Grassland | grain | 41 |
-| Carrick Southwest | 181,655 | Warm woodland | grain | 72 |
-| Carrick Northeast | 259,585 | Temperate forest | grain | 132 |
-| Garrow (capital) | 261,455 | Temperate forest | hunting | 177 |
-| Garrow Northeast | 325,429 | Grassland | mine | 140 |
-| Garrow West | 193,443 | Temperate forest | hunting | 89 |
-| Garrow Southeast | 333,497 | Grassland | grain | 142 |
-| Garrow Southwest | 217,517 | Temperate forest | forest | 89 |
-| Garrow North | 245,395 | Temperate forest | grain | 79 |
-| Fell Commune (capital) | 647,125 | Ice and tundra | hunting | 105 |
-| Fell Commune Northwest | 611,85 | Ice and tundra | fishing | 49 |
-| Ashpeak (capital) | 723,379 | Grassland | mine | 76 |
-| Saltgate (capital) | 303,813 | Warm woodland | fishing | 36 |
-| Hallowmere (capital) | 505,501 | Peaks | mine | 396 |
-| Hallowmere West | 401,479 | Highlands | mine | 264 |
-| Hallowmere Northeast | 545,431 | Highlands | mine | 278 |
-| Hallowmere South | 529,573 | Highlands | mine | 264 |
-| Hallowmere East | 575,505 | Highlands | mine | 233 |
-| Hallowmere Northwest | 467,437 | Highlands | pasture | 453 |
-| Hallowmere Southwest | 449,537 | Peaks | pasture | 293 |
-| Mirevale (capital) | 895,679 | Fens | grain | 71 |
-| Mirevale Far Northeast | 949,553 | Fens | fishing | 24 |
-| Mirevale Southwest | 867,729 | Fens | hunting | 40 |
-| Mirevale Northeast | 939,611 | Fens | fishing | 23 |
-| Ironford (capital) | 161,377 | Temperate forest | mine | 39 |
-| Holt of Varn Northwest | 335,321 | Highlands | pasture | 157 |
-| Kessmark North | 495,265 | Highlands | mine | 212 |
-| Mirevale Far Southwest | 829,755 | Fens | fishing | 39 |
+Farmland, grazing and woods are in thousands of km².
+
+| Province | Type | Food a year | Area | Farmland | Grazing | Woods | Rain | Frost-free months | Shore km |
+|---|---|---|---|---|---|---|---|---|---|
+| Avastria (capital) | mine | 6 | 42.2 | 4.4 | 23.2 | 0 | 35 | 3.7 | 0 |
+| Avastria West March 2 | forest | 6 | 33.7 | 0.9 | 1.3 | 14.5 | 283 | 4.1 | 420 |
+| Avastria North 3 | fishing | 16 | 56.2 | 0 | 0.6 | 3.1 | 177 | 3 | 258 |
+| Avastria Southwest | mine | 6 | 43.2 | 0 | 14.1 | 15.6 | 129 | 4.1 | 0 |
+| Avastria East | breadbasket | 30 | 43.4 | 12.3 | 24.3 | 8.6 | 60 | 3.5 | 0 |
+| Avastria East March 2 | mine | 6 | 51.6 | 0.6 | 30.2 | 0 | 26 | 3.9 | 163 |
+| Avastria North 2 | forest | 6 | 56.6 | 0 | 5.5 | 8.3 | 81 | 3.2 | 88 |
+| Avastria Northwest | forest | 6 | 33.1 | 0 | 0.8 | 29 | 148 | 3.7 | 23 |
+| Avastria West March | forest | 6 | 46.4 | 4.8 | 3.4 | 37.6 | 195 | 4.7 | 43 |
+| Avastria East March | fishing | 16 | 42.6 | 0.2 | 4.9 | 0 | 34 | 3.3 | 453 |
+| Avastria Southeast | breadbasket | 30 | 44.4 | 31.1 | 37.7 | 0 | 17 | 4.4 | 0 |
+| Avastria East 2 | breadbasket | 30 | 61.4 | 24.4 | 44.6 | 1.2 | 40 | 3.7 | 0 |
+| Avastria West 2 | forest | 6 | 31.7 | 0 | 0.1 | 31.5 | 147 | 4.1 | 3 |
+| Avastria North | hunting | 12 | 46.3 | 0 | 0.5 | 3 | 95 | 3.1 | 160 |
+| Avastria West | mine | 6 | 56.8 | 0.3 | 24.4 | 11.6 | 82 | 3.3 | 105 |
+| Holt of Varn (capital) | pasture | 18 | 20.9 | 16.6 | 18.5 | 0 | 25 | 4.2 | 0 |
+| Holt of Varn West | mine | 6 | 20.5 | 5.8 | 10.5 | 0 | 96 | 3.3 | 50 |
+| Holt of Varn Northeast | pasture | 18 | 34.2 | 4.5 | 19.7 | 0 | 34 | 3.4 | 0 |
+| Holt of Varn Southeast | grain | 24 | 36.9 | 33.8 | 34.9 | 0 | 28 | 4.3 | 0 |
+| Kessmark (capital) | pasture | 18 | 14.4 | 5.8 | 11 | 0 | 38 | 3.7 | 0 |
+| Kessmark South | grain | 24 | 22.5 | 21.6 | 22 | 0 | 29 | 4.3 | 0 |
+| Kessmark Northwest | pasture | 18 | 14.5 | 0.3 | 8.5 | 0 | 31 | 3.5 | 0 |
+| Kessmark Northeast | pasture | 18 | 14.4 | 0.3 | 7.6 | 0 | 41 | 3.3 | 0 |
+| Dunmere (capital) | pasture | 18 | 38.3 | 29 | 34.6 | 0 | 34 | 4.6 | 0 |
+| Dunmere Southwest | grain | 24 | 20.2 | 18.2 | 20.1 | 0 | 16 | 6.1 | 0 |
+| Dunmere Southeast | mine | 6 | 27.5 | 16.6 | 22.2 | 0 | 28 | 4.5 | 140 |
+| Dunmere Northwest | mine | 6 | 38.6 | 12.2 | 24.8 | 0 | 47 | 3.6 | 0 |
+| Dunmere Northeast | mine | 6 | 25.7 | 4.4 | 14.7 | 0 | 54 | 3.9 | 0 |
+| Dunmere Far Southeast | grain | 24 | 24.3 | 19.8 | 24.1 | 0 | 14 | 5.9 | 0 |
+| Saffrane (capital) | mine | 6 | 48.3 | 25.2 | 22.1 | 20.7 | 81 | 5.3 | 28 |
+| Saffrane Northeast | fishing | 16 | 24.6 | 1.3 | 7.6 | 13.1 | 151 | 4.8 | 543 |
+| Saffrane South | grain | 24 | 31 | 18.9 | 13.4 | 17.6 | 87 | 5.9 | 155 |
+| Saffrane Northwest | pasture | 18 | 30.5 | 1.7 | 16.6 | 0 | 27 | 4.2 | 70 |
+| Saffrane East | fishing | 16 | 10.2 | 4.4 | 8 | 0 | 31 | 5.1 | 155 |
+| Oriel Central | pasture | 18 | 14.9 | 14.9 | 14.9 | 0 | 24 | 6.5 | 0 |
+| Oriel East | fishing | 16 | 27.2 | 8.7 | 9.8 | 0 | 41 | 7.2 | 313 |
+| Oriel Northwest | forest | 6 | 43.8 | 33.8 | 31.2 | 12.6 | 67 | 5.9 | 43 |
+| Oriel South | pasture | 18 | 36.6 | 32.7 | 32.4 | 0 | 26 | 7.2 | 53 |
+| Oriel Southwest | pasture | 18 | 36.1 | 35.7 | 36.1 | 0 | 23 | 7.1 | 0 |
+| Oriel (capital) | pasture | 18 | 28.6 | 27.9 | 27.6 | 1 | 32 | 6.4 | 0 |
+| Qareth Central | mine | 6 | 49.7 | 0.4 | 3.2 | 0 | 32 | 8.2 | 0 |
+| Qareth Far Northeast | hunting | 12 | 18.8 | 3.9 | 4.1 | 1 | 97 | 8.3 | 83 |
+| Qareth Southwest | mine | 6 | 30.9 | 6.9 | 10.4 | 0 | 81 | 8.9 | 203 |
+| Qareth West | mine | 6 | 50.8 | 2.4 | 13.7 | 0 | 33 | 7.4 | 0 |
+| Qareth (capital) | fishing | 16 | 34.6 | 6.4 | 8.1 | 5.4 | 93 | 9 | 413 |
+| Qareth North | pasture | 18 | 40.5 | 25.7 | 29.4 | 0 | 25 | 7.7 | 0 |
+| Qareth Northwest | pasture | 18 | 29.9 | 14.3 | 16.9 | 0 | 18 | 7.5 | 0 |
+| Qareth Northeast | hunting | 12 | 33.3 | 16.5 | 18.5 | 0 | 35 | 8.1 | 343 |
+| Qareth South | mine | 6 | 41.8 | 10.1 | 16.8 | 0.7 | 35 | 8.8 | 175 |
+| Brannoch (capital) | grain | 24 | 10.8 | 9.8 | 8.9 | 1.9 | 81 | 9.2 | 0 |
+| Brannoch South | grain | 24 | 29.9 | 10.9 | 12.8 | 0 | 51 | 9.5 | 0 |
+| Brannoch Northwest | grain | 24 | 38.3 | 18 | 5.8 | 29.3 | 233 | 8.5 | 5 |
+| Brannoch East | mine | 6 | 19.1 | 12.3 | 14.2 | 0 | 238 | 8.1 | 5 |
+| Aurenne (capital) | forest | 6 | 66.4 | 40.8 | 16.9 | 49.4 | 177 | 9.9 | 423 |
+| Aurenne Far East | fishing | 16 | 29.2 | 15.2 | 5.6 | 21.2 | 146 | 10.4 | 600 |
+| Aurenne Northwest | forest | 6 | 21.4 | 9.7 | 0.8 | 20.6 | 239 | 9.4 | 298 |
+| Aurenne Southeast | fishing | 16 | 63.3 | 28.1 | 13.8 | 36.4 | 230 | 10.5 | 885 |
+| Aurenne West | fishing | 16 | 20.5 | 7.1 | 1 | 13.9 | 313 | 10.5 | 618 |
+| Aurenne East | grain | 24 | 51.2 | 32.6 | 31.3 | 6.6 | 96 | 10.1 | 403 |
+| Calderon (capital) | grain | 24 | 17 | 7.3 | 5.3 | 6.6 | 95 | 7.5 | 0 |
+| Calderon West | grain | 24 | 15.9 | 6 | 6 | 1.9 | 109 | 7 | 125 |
+| Calderon Northeast | mine | 6 | 14.9 | 6.6 | 9.8 | 0 | 56 | 6.1 | 0 |
+| Calderon South | grain | 24 | 10.6 | 5.2 | 0.2 | 10.4 | 346 | 8.5 | 53 |
+| Velmont (capital) | pasture | 18 | 26.9 | 24.8 | 25.3 | 0 | 72 | 8.4 | 0 |
+| Velmont Northeast | pasture | 18 | 30.9 | 17 | 20.7 | 0 | 43 | 7.6 | 0 |
+| Velmont West | forest | 6 | 29.7 | 17.2 | 14.1 | 11.7 | 193 | 8.4 | 160 |
+| Velmont East | fishing | 16 | 42.1 | 28.3 | 27.7 | 0 | 60 | 8.6 | 238 |
+| Velmont Northwest | grain | 24 | 31.4 | 26.2 | 30.7 | 0.8 | 127 | 7.6 | 0 |
+| Velmont South | mine | 6 | 34.5 | 11.5 | 12.9 | 0 | 115 | 8.5 | 100 |
+| Porthaven (capital) | grain | 24 | 17.5 | 5.7 | 5.4 | 0 | 71 | 7.3 | 40 |
+| Porthaven Northwest | grain | 24 | 12.3 | 8.4 | 6.8 | 5.5 | 191 | 5.9 | 5 |
+| Porthaven East | mine | 6 | 14.3 | 3.9 | 5.1 | 0 | 83 | 5.5 | 0 |
+| Porthaven West | grain | 24 | 17.6 | 8.4 | 7.1 | 3.5 | 121 | 6.4 | 8 |
+| Carrick Far Southwest | forest | 6 | 19 | 6.6 | 1 | 17.9 | 344 | 8.8 | 288 |
+| Carrick (capital) | hunting | 12 | 25.7 | 12.4 | 3.3 | 22.4 | 200 | 7.4 | 33 |
+| Carrick Far Northeast | grain | 24 | 24.7 | 14 | 9.8 | 14.9 | 70 | 6.8 | 128 |
+| Carrick Southwest | grain | 24 | 30 | 15.7 | 3 | 27 | 259 | 8.1 | 170 |
+| Carrick Northeast | grain | 24 | 26.2 | 13.7 | 10.9 | 15.3 | 111 | 7 | 0 |
+| Garrow (capital) | hunting | 12 | 22.3 | 10.7 | 4.6 | 17.7 | 72 | 5.7 | 0 |
+| Garrow Northeast | mine | 6 | 41.4 | 25.2 | 32.4 | 2.1 | 135 | 4.9 | 0 |
+| Garrow West | hunting | 12 | 43.7 | 14.5 | 0.1 | 43.6 | 207 | 5.7 | 125 |
+| Garrow Southeast | grain | 24 | 45.9 | 28.7 | 22.1 | 23.7 | 79 | 6.1 | 0 |
+| Garrow Southwest | forest | 6 | 27.2 | 6.4 | 1.1 | 23.3 | 240 | 6 | 60 |
+| Garrow North | grain | 24 | 27.1 | 10.8 | 4.5 | 21.2 | 120 | 5.6 | 50 |
+| Fell Commune (capital) | hunting | 12 | 35.3 | 0 | 6.1 | 0 | 57 | 2.9 | 105 |
+| Fell Commune Northwest | fishing | 16 | 15.7 | 0 | 0.1 | 0 | 90 | 2.6 | 85 |
+| Ashpeak (capital) | mine | 6 | 26.5 | 4.9 | 13.6 | 0 | 87 | 3.3 | 118 |
+| Saltgate (capital) | fishing | 16 | 9.4 | 1.3 | 2.4 | 2.9 | 537 | 8.5 | 185 |
+| Hallowmere (capital) | mine | 6 | 26.9 | 0 | 0 | 0 | 25 | 0.2 | 0 |
+| Hallowmere West | mine | 6 | 36.4 | 0.8 | 7.5 | 1.5 | 76 | 3.1 | 0 |
+| Hallowmere Northeast | mine | 6 | 44.1 | 0.6 | 10 | 0 | 22 | 2.5 | 0 |
+| Hallowmere South | mine | 6 | 42.8 | 1 | 8.6 | 0 | 29 | 3.6 | 0 |
+| Hallowmere East | mine | 6 | 39.1 | 1.2 | 8.9 | 0 | 14 | 2.7 | 55 |
+| Hallowmere Northwest | pasture | 18 | 44.1 | 0.1 | 7.3 | 0 | 41 | 1.9 | 0 |
+| Hallowmere Southwest | pasture | 18 | 42.5 | 0.4 | 5.6 | 0 | 65 | 2.7 | 33 |
+| Mirevale (capital) | grain | 24 | 24.8 | 0.3 | 0.3 | 0 | 44 | 9 | 175 |
+| Mirevale Far Northeast | fishing | 16 | 3.7 | 0.7 | 0.8 | 0 | 111 | 7.8 | 198 |
+| Mirevale Southwest | hunting | 12 | 12.3 | 0.2 | 0.2 | 0 | 65 | 9.5 | 138 |
+| Mirevale Northeast | fishing | 16 | 5.1 | 0.2 | 0.2 | 0 | 40 | 8.5 | 155 |
+| Ironford (capital) | mine | 6 | 8.9 | 2.7 | 0.1 | 8.8 | 329 | 5.1 | 8 |
+| Holt of Varn Northwest | pasture | 18 | 14.5 | 4.2 | 8.6 | 0 | 49 | 3.2 | 0 |
+| Kessmark North | mine | 6 | 12.2 | 0 | 5.2 | 0 | 35 | 2.8 | 0 |
+| Mirevale Far Southwest | fishing | 16 | 10.3 | 0.5 | 0.4 | 0.2 | 69 | 9.8 | 65 |
+| The West Isle | poor isle | 2 | 110.4 | 22.1 | 3.8 | 106.6 | 297 | 6.5 | 1943 |
+| The North-west Isle | poor isle | 2 | 19.6 | 0.1 | 1.1 | 0 | 290 | 3.1 | 588 |
+| The South Isles | poor isle | 2 | 12.7 | 4.8 | 1.6 | 8.4 | 370 | 10.6 | 598 |
+| The North-east Isles | poor isle | 2 | 7 | 0.8 | 1.6 | 1.3 | 117 | 4.1 | 260 |
+| The South-west Isles | poor isle | 2 | 1.6 | 0.9 | 0.7 | 0.9 | 327 | 10.3 | 120 |
+| The North Isles | poor isle | 2 | 1.2 | 0 | 0.2 | 0 | 235 | 2.7 | 100 |

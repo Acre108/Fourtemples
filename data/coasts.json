@@ -67,7 +67,7 @@
  ],
  "anchorages": ["Patience Bay","Long Wait Bay","Merrack Roads","Withen Bay","Vigil Bay","The Bay of Qareth","Porters' Bay","Elbow Bay","Swordhaven Roads"],
  "places": [
-  {"n":"The Emberneck","k":"isthmus","in":["aur","qar"],"p":[673.7,847.5],"d":"The only land between the Emberland and Qareth, about 21 km from sea to sea. Low, windy ground with a customs hut at each end."},
+  {"n":"The Emberneck","k":"isthmus","in":["aur","qar"],"p":[673.7,847.5],"d":"The only land between the Emberland and Qareth, about 21 km from sea to sea. Each side has a customs hut, and the ground between them is no man's land."},
   {"n":"The Toll Line","k":"gate","in":["salt","aur"],"p":[345.5,816.3],"d":"Guard boats lie here from shore to sands. Safe water is about 10 km wide, so no laden ship passes out of their reach. Those that owe wait in Patience Bay."},
   {"n":"The Compline Deep","k":"passage","in":["salt","aur"],"p":[334,829],"d":"The one deep passage through the Narrows, close under Compline. The Sunken Sea's outflow runs through it, so ships leave quickly and wait for a wind to come back."},
   {"n":"The Withy Marks","k":"passage","in":["mir","qar"],"p":[850,696],"d":"Lines of willow rods marking the deep water. Only the pilots know which rods are still true, and once they moved the lot."},

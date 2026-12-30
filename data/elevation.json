@@ -19,7 +19,7 @@
  "gaps": [
   {"n":"the spur above the upper Selath, on the toll road","p":[614,554],"h":22},
   {"n":"the Amber Hills, on the East March road","p":[801,324],"h":25},{"n":"the hills below Gatehold, on the Brannoch to Qareth road","p":[637,770],"h":26},{"n":"the ridge east of Ashpeak, on the Saffrane road","p":[729,417],"h":26},
-  {"n":"the Lampfells, on the Carrick to Garrow road","p":[239,504],"h":19},{"n":"the ridge behind Saltgate","p":[334,804],"h":16},
+  {"n":"the Lampfells, on the Carrick to Garrow road","p":[239,504],"h":19},{"n":"the ridge behind Saltgate","p":[329,810],"h":16},
   {"n":"Hallowmere's eastern foot, on the toll road","p":[621,502],"h":21},{"n":"Hallowmere's eastern foot, on the Oriel road","p":[617,436],"h":21},{"n":"the mountain's foot north of First Step, on the toll road","p":[621,469],"h":20},{"n":"the upper Tarsin, on the toll road","p":[591,583],"h":23},{"n":"the hills by Oath Peak, on the Calderon to Qareth road","p":[555,619],"h":20},{"n":"the Wethern valley, on the Garrow to Porthaven road","p":[397,564],"h":25}],
  "hollowsNote": "Ground the model finds lower than any way out, so that water would stand on it. Every one of 300 squares or more (a square is 2.5 km), or 4 or more deep, must be explained here; tools/check-elevation.js checks it. Smaller ones are ordinary uneven ground.",
  "hollows": [

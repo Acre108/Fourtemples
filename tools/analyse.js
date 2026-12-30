@@ -1,3 +1,4 @@
+// HISTORICAL: describes the original map. For the current one use tools/facts.js.
 // Derives geography facts and region renders from data/map-raw.json. Scale: 1 map unit = 2.5 km.
 const fs=require('fs'),path=require('path');const root=path.join(__dirname,'..');
 const {G,PRV,K}=JSON.parse(fs.readFileSync(root+'/data/map-raw.json'));const S=2.5;
@@ -11,7 +12,7 @@ const bio=p=>{let o='-';G.bio.forEach((d,i)=>{if(inP(p,d))o=G.bn[i]});return o};
 const L=rings(G.land);const seg=(p,a,b)=>{const t=Math.max(0,Math.min(1,((p[0]-a[0])*(b[0]-a[0])+(p[1]-a[1])*(b[1]-a[1]))/((b[0]-a[0])**2+(b[1]-a[1])**2||1)));return Math.hypot(p[0]-a[0]-t*(b[0]-a[0]),p[1]-a[1]-t*(b[1]-a[1]))};
 const coast=p=>Math.min(...L.map(r=>Math.min(...r.map((a,i)=>seg(p,a,r[(i+1)%r.length])))));
 const mtnD=p=>Math.min(...G.mtn.map(m=>Math.hypot(m[0]-p[0],m[1]-p[1])));
-let o='# Computed geography facts\n\nCoordinates: x grows east, y grows SOUTH, centre 500,500. 1 unit = 2.5 km. Compass top = north.\n\n## Realms\n\n| Realm | Area km2 | Detached pieces (km2 @ centre) | Climate mix |\n|---|---|---|---|\n';
+let o="# Historical: geography facts of the original map\n\n**Out of date on purpose.** These figures describe the original map (data/map-raw.json), before version 2 moved rivers, capitals, borders and coasts. For current figures see geography-facts.md. Written by tools/analyse.js.\n\n"+'Coordinates: x grows east, y grows SOUTH, centre 500,500. 1 unit = 2.5 km. Compass top = north.\n\n## Realms\n\n| Realm | Area km2 | Detached pieces (km2 @ centre) | Climate mix |\n|---|---|---|---|\n';
 for(const k in G.k){const rs=rings(G.k[k]).map(r=>({a:ar(r)*S*S,c:[0,1].map(i=>Math.round(r.reduce((s,p)=>s+p[i],0)/r.length)),r}));const outer=rs.filter(x=>!rs.some(y=>y!==x&&inR(x.r[0],y.r)));
  o+=`| ${NM[k]} | ${Math.round(outer.reduce((s,x)=>s+x.a,0)).toLocaleString('en')} | ${outer.map(x=>Math.round(x.a).toLocaleString('en')+' @ '+x.c).join('; ')} | ${(G.bmix[k]||[]).map(([b,p])=>G.bn[b]+' '+p+'%').join(', ')} |\n`}
 const all=L.map(r=>({a:ar(r)*S*S,r}));o+=`\nLargest land outlines (km2, some are lakes/holes): ${all.sort((a,b)=>b.a-a.a).slice(0,8).map(x=>Math.round(x.a).toLocaleString('en')+(all.some(y=>y!==x&&inR(x.r[0],y.r))?' [hole = inland water]':'')+' @ '+[0,1].map(i=>Math.round(x.r.reduce((s,p)=>s+p[i],0)/x.r.length))).join('; ')}\n`;
@@ -21,7 +22,7 @@ G.rivers.forEach((d,i)=>{const p=rings(d)[0];let len=0;p.forEach((q,j)=>j&&(len+
  o+=`### R${i+1} (${Math.round(len*S)} km)\n- Start: ${e(p[0])}\n- End: ${e(p.at(-1))}\n- Passes: ${seq.join(' > ')}\n\n`});
 o+='## Temples and marked places\n\n';for(const[t,p]of Object.entries(G.temples))o+=`- ${t.toUpperCase()} temple ${p}: ${realm(p)}, ${bio(p)}\n`;for(const[t,p]of Object.entries({...G.seas,...G.march}))o+=`- ${t} ${p}: ${realm(p)}\n`;
 o+='\n## Provinces\n\n| Province | Centre | Climate at centre | Type | Coast km |\n|---|---|---|---|---|\n';for(const p of PRV)if(p[0]!='isle')o+=`| ${p[1]}${p[5]?' (capital)':''} | ${p[3]},${p[4]} | ${bio([p[3],p[4]])} | ${p[6][6]} | ${Math.round(coast([p[3],p[4]])*S)} |\n`;
-fs.writeFileSync(root+'/data/geography-facts.md',o);
+fs.writeFileSync(root+'/data/geography-facts-original-map.md',o);
 const BC=['#e8eef0','#3f6b55','#8c8a6a','#4f8a4a','#a9b55a','#2f7a60','#c4a05a','#8a8580','#d8d6d0','#78a89a'];
 const R={world:[0,0,1000,1000],north:[80,40,780,400],west:[40,330,400,400],east:[600,280,380,560],south:[80,560,760,400],centre:[320,330,360,360]};
 fs.mkdirSync(root+'/data/renders',{recursive:true});

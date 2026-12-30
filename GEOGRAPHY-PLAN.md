@@ -1,6 +1,6 @@
 # Four Temples geography improvement plan
 
-**Status** — Agreed 30 December 2026. Stages 1 to 6 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
+**Status** — Agreed 30 December 2026. All seven stages are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
 
 Start with the local inconsistencies players can see, then the coasts, which shape the politics. Build the full elevation layer next, and use it to refine the climate. The food and trade reviews need only Stage 1, so they can run at any point after it and be confirmed at the end.
 
@@ -190,7 +190,7 @@ Then take the river mouths (6C), the northern valleys and mountain approaches (6
 
 **Done, 30 December 2026.** Coastline, borders, provinces, yields, rivers and all 18 trade itineraries are the same as in Stage 5B. What was measured and decided:
 
-- **Emberneck.** 21.3 km from sea to sea at (673.7,847.5), height about 9. It is now an isthmus on both sheets, and the width, height and lack of any other land route are checked. About 400 sq km on the neck belongs to neither realm. It is a gap left by the drawn borders, reported here and not changed.
+- **Emberneck.** 21.3 km from sea to sea at (673.7,847.5), height about 9. It is now an isthmus on both sheets, and the width, height and lack of any other land route are checked. About 400 sq km on the neck belongs to neither realm. It was a gap left by the drawn borders, and is now no man’s land by ruling 31.
 - **Ship sizes.** Small, ordinary and large. Only small ships cross the Zarrine Bar, waiting a day for the tide, or ten days for calm weather in winter. Large ships cannot use Pilotsgate, Skerrow or the two landings on the contested strip. The planner uses an ordinary ship unless told otherwise.
 
   | Swordhaven to Qareth | Spring to autumn | Winter |
@@ -211,6 +211,18 @@ Then take the river mouths (6C), the northern valleys and mountain approaches (6
 
 **Depends on Stage 6.** Review the finished map and atlas together once the terrain and navigation changes have been checked.
 
-- [ ] Review the political, terrain, climate and trade views together, and repeat every Stage 1 check.
-- [ ] Refresh the geography report from the current data and label historical measurements clearly.
-- [ ] Record any unresolved design choices separately from confirmed canon.
+- [x] Review the political, terrain, climate and trade views together, and repeat every Stage 1 check.
+- [x] Refresh the geography report from the current data and label historical measurements clearly.
+- [x] Record any unresolved design choices separately from confirmed canon.
+
+**Done, 30 December 2026.** Borders, terrain, yields and all 18 trade itineraries are unchanged.
+
+- **Views reviewed together:** kingdoms, climate, rainfall, elevation, resources, languages, and trade with the coasts. They agree with each other.
+- **Stage 1 checks repeated:** all seven repairs hold in the data. Oriel, the Glasswater, Parna Falls, Cinder Ford, the Narrows and the Strela were also inspected close up.
+- **Found and fixed:** the gap in the ridge behind Saltgate was recorded in the sea, and its check looked only for gaps that were too high. Both are corrected. The key no longer lists coast symbols while that layer is off.
+- **New checks:** main roads stay on land, gaps match their planned height, and the geography report matches the map.
+- **Planner:** 6,768 journeys between every pair of places, ship size and season were tried. Every one gives either a sea route or a reason why there is none.
+- **Geography report:** `data/geography-facts.md` is now measured from the current map by `tools/facts.js`. The old figures are kept in `data/geography-facts-original-map.md`, marked historical, and so are the two tools that measure the original map.
+- **Canon:** rulings 31 to 35 are recorded. Everything still waiting for a decision is under “Proposed” in `data/decisions.md`.
+
+After any later change, rebuild both maps, run `node tools/facts.js`, then `node tools/check-all.js`, which runs every check at once.

@@ -1,3 +1,4 @@
+// HISTORICAL: measures the original map (data/map-raw.json), not the current one.
 // Independent check of the measurements behind the geography review. 1 unit = 2.5 km.
 const fs=require('fs'),path=require('path');const {G,PRV}=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/map-raw.json')));const S=2.5;
 const rings=d=>d.split('M').filter(Boolean).map(r=>r.replace('Z','').split('L').map(p=>p.split(',').map(Number)));
