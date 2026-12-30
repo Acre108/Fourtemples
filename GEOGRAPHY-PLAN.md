@@ -1,6 +1,6 @@
 # Four Temples geography improvement plan
 
-**Status** — Agreed 30 December 2026. Stages 1 and 2 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
+**Status** — Agreed 30 December 2026. Stages 1 to 3 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
 
 Start with the local inconsistencies players can see, then the coasts, which shape the politics. Build the full elevation layer next, and use it to refine the climate. The food and trade reviews need only Stage 1, so they can run at any point after it and be confirmed at the end.
 
@@ -88,12 +88,23 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 ## Stage 3 — Establish elevation and drainage
 
+**Done, 30 December 2026.** The settings are in `data/elevation.json` and the model in `tools/elevation.js`. The world map has an Elevation view with watersheds, both pages have hill shading, and the atlas gives a height for each town and landmark. All of it is proposed. `node tools/check-elevation.js --list` repeats the checks.
+
+- **Main finding:** the Glass Sea must stand above the Selath where the Glasswater joins it, and the Kessen above the Glass Sea. So Holt, Kessmark and northern Dunmere are a high plain. This also helps explain their cold heath.
+- **Rivers:** all 165 run downhill or level to the sea, a lake or another river. There are no uphill reaches.
+- **Closed basins:** the White Floor, the Kettle’s crater lake and one small tundra pool in the north, near (392,76). Nothing else is unexplained.
+- **Gorges:** five rivers cut through high ground: the Iron river, Ash Beck, Barfane, Medna and Ladle Beck.
+- **Roads:** nine passes. Eleven more places where main roads cross high ground are now low gaps, listed in the data file.
+- **Hallowmere:** the capital has a sheltered shelf, the Lee, and its own stream, the Almswater.
+- **Limits:** where the first draft left small hollows, the model raised valley floors by up to about 7 points out of 100. Heights are a guide to shape, not a survey.
+- **Unchanged:** coast, borders, terrain, yields and every travel time.
+
 **Depends on Stage 1.** This is the full elevation layer for the whole continent. Build a reproducible elevation layer using the existing coast, ranges, peaks, glaciers, passes, lakes and rivers as constraints. Start with relative heights. Avoid assigning precise mountain elevations without a reason.
 
-- [ ] Pilot the model in Hallowmere and the Glass Sea basin. Place ridgelines and saddles, give each lake a level surface and trace each river to its destination. Resolve conflicts by adjusting the local landform or course.
-- [ ] Give Hallowmere’s capital a sheltered inhabited valley or shelf and a reliable water source. Distinguish settlement, summer grazing and permanent ice. Trace the supply road from Porthaven and the outflow of each glacier.
-- [ ] Extend the model across the continent. Inspect the Kingswall passes, Shieldback divide, Parna Falls, the White Floor salt basin and the Tarsin’s route towards the fens.
-- [ ] Produce a relief view, watershed boundaries and a list of uphill reaches, unexplained sinks and roads crossing ridges outside credible passes. Document intentional magical effects and closed basins.
+- [x] Pilot the model in Hallowmere and the Glass Sea basin. Place ridgelines and saddles, give each lake a level surface and trace each river to its destination. Resolve conflicts by adjusting the local landform or course.
+- [x] Give Hallowmere’s capital a sheltered inhabited valley or shelf and a reliable water source. Distinguish settlement, summer grazing and permanent ice. Trace the supply road from Porthaven and the outflow of each glacier.
+- [x] Extend the model across the continent. Inspect the Kingswall passes, Shieldback divide, Parna Falls, the White Floor salt basin and the Tarsin’s route towards the fens.
+- [x] Produce a relief view, watershed boundaries and a list of uphill reaches, unexplained sinks and roads crossing ridges outside credible passes. Document intentional magical effects and closed basins.
 
 **Complete when** every main river has a continuous downhill or level course to a known destination, the Glass Sea drains through the Glasswater, and each strategic pass has a credible approach from both sides.
 

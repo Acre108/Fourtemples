@@ -1,0 +1,22 @@
+{
+ "note": "Inputs for the elevation model (tools/elevation.js). Heights are relative: 0 is the sea and 100 is the summit at the Fifth Temple. They are not metres. base = height of each terrain type before smoothing. Everything here is proposed.",
+ "base": [6,9,15,10,8,8,11,32,42,1,11,14,40,7,19],
+ "dome": [[0,100],[14,92],[26,80],[45,68],[70,54],[95,41],[118,31],[140,23],[165,12]],
+ "uplift": [
+  {"n":"The high plain between the Kingswall and Hallowmere","at":[[378,398],[372,365],[340,345],[375,335],[410,345],[460,325],[515,315],[570,330],[615,350],[650,375]],"r":26,"add":15},
+  {"n":"The Glass Sea shelf","at":[[690,400],[735,425],[745,460],[720,490],[690,495]],"r":17,"add":10},
+  {"n":"Ashpeak's high valley","at":[[724,384],[734,394]],"r":8,"add":15}],
+ "controls": [{"river":"Selath","p":[640,519.5],"h":13}, {"river":"Repna","p":[362,401],"h":31}, {"river":"Wethern","p":[395,561.7],"h":25}],
+ "lakes": {"Cinder Mere": 23, "Shield Lake": 27, "Long Mere": 13},
+ "shelves": [{"n":"The Lee","p":[500,525],"r":5,"h":76}],
+ "passes": [
+  {"n":"The Northern Pass","p":[508,250],"h":38},{"n":"The Holt Pass","p":[348,294],"h":37},{"n":"The Pilgrim Pass","p":[441,578],"h":29,"up":[500,500]},{"n":"The Harbour Gate","p":[434,647],"h":6,"up":[440,600]},
+  {"n":"The Ashpeak Pass","p":[716,352],"h":35},{"n":"The Garrow Gap","p":[355,407],"h":32},{"n":"The Marzan Pass","p":[650,293],"h":41},{"n":"The Goat Door","p":[434,411],"h":36,"up":[500,500]},{"n":"The Emberneck","p":[666,858],"h":3}],
+ "gaps": [
+  {"n":"the Amber Hills, on the East March road","p":[801,324],"h":25},{"n":"the hills below Gatehold, on the Brannoch to Qareth road","p":[637,770],"h":26},{"n":"the ridge east of Ashpeak, on the Saffrane road","p":[729,417],"h":26},
+  {"n":"the Lampfells, on the Carrick to Garrow road","p":[239,504],"h":19},{"n":"the ridge behind Saltgate","p":[334,804],"h":16},
+  {"n":"Hallowmere's eastern foot, on the toll road","p":[621,502],"h":21},{"n":"Hallowmere's eastern foot, on the Oriel road","p":[617,436],"h":21},{"n":"the mountain's foot north of First Step, on the toll road","p":[621,469],"h":20},{"n":"the upper Tarsin, on the toll road","p":[591,583],"h":23},{"n":"the hills by Oath Peak, on the Calderon to Qareth road","p":[555,619],"h":20},{"n":"the Wethern valley, on the Garrow to Porthaven road","p":[397,564],"h":25}],
+ "peaks": {"Mount Aurel": 72, "The Smoker": 30, "Stary Korol": 62, "Golova": 66, "Mount Kajar": 62, "Old Khorin": 58, "The Pommel": 46, "Takhteshar": 48, "Oath Peak": 44, "The Warden's Chair": 44, "Musterhead": 30, "Lamp Knowe": 30, "The Bursar": 32, "The Old Steward": 34, "Carn Gethlin": 38, "Carn Orrach": 48, "Old Baba": 58, "Krivy Zub": 50, "Old Kohrazad": 36, "The Listener": 82, "Mount Contrition": 70},
+ "closed": [{"n":"The White Floor","p":[702,696],"h":3.5,"d":"A closed basin. Rare floods run in from the Dry Sea and dry up as salt."}],
+ "fall": 2.5
+}

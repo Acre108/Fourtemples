@@ -130,6 +130,7 @@ NET.trade=RD.trade.map(t=>{const j=plan(NET,t.path[0],t.path.at(-1),{mode:'wagon
 const SH={};for(const f of fs.readdirSync(root+'/data/sheets').filter(f=>f.endsWith('.json'))){try{const s=JSON.parse(fs.readFileSync(root+'/data/sheets/'+f));SH[s.id]=s}catch(e){}}
 for(const s of Object.values(SH))for(const[i,o]of Object.entries(s.ports||{}))if(NET.places[i]){NET.places[i].name=o.n;NET.places[i].d=o.d}
 const ATLAS=LF.atlas||'';
+const RL=require('./relief.js')(require('./elevation.js')());
 // ---- 8. Page
 let h=fs.readFileSync(root+'/sources/world-map-original.html','utf8');
 const sub=(a,b)=>{const n=h.split(a).length-1;if(n!==1)throw Error(n+' matches: '+a.slice(0,80));h=h.replace(a,()=>b)};
@@ -175,6 +176,7 @@ cut('<ul class="notes">','</section>',`<ul class="notes">
 <li>The map tables are four equal wedges around a round Centre table. Kingdoms keep their own borders, so some reach onto two tables.</li>
 <li>The Fell Commune, Ashpeak and Saltgate are placeholder names for unplayed realms. Ironford is occupied, and a facilitator runs it.</li>
 <li>The four cardinal temples sit exactly on the compass points, each the same distance from the Fifth Temple.</li>
+<li>Heights are relative: the sea is 0 and the Fifth Temple 100. They come from a model that makes every river run downhill, and no figure is in metres.</li>
 <li>The ring around the world is the Ice Wall. Nobody at the table knows what lies past it.</li></ul>`);
 sub("Absorbs Ashford\\'s lands.'","Absorbs Ashford\\'s lands. Holds the northern end of the contested strip.'");sub("the end of the proper order of the world.'","the end of the proper order of the world. Holds the middle and south of the contested strip, and claims the rest.'");
 // shoals, cliffs, currents and ice, drawn under the land; cliffs on top of it
@@ -211,13 +213,20 @@ sub(".s{fill:",".s{paint-order:stroke;stroke:#06191bcc;stroke-width:3px;stroke-l
 // language view
 const pats=[...new Set(PRV.filter(p=>p[7]&&p[7][1]).map(p=>p[7].join('-')))].map(q=>{const[a,b]=q.split('-');return`<pattern id="lg-${q}" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="${LG.languages[a].colour}"/><rect width="2.8" height="9" fill="${LG.languages[b].colour}"/></pattern>`}).join('');
 sub('<pattern id="occ"',pats+'<pattern id="occ"');
+sub(" res:{n:'Resources'"," elev:{n:'Elevation',c:()=>'transparent'},\n res:{n:'Resources'");
 sub(" mage:{n:'Mage rulers'"," lang:{n:'Languages',c:()=>'#2f4442'},\n mage:{n:'Mage rulers'");
 sub("const VIEWS={","const LG="+JSON.stringify(LG.languages)+",LTX=p=>p&&p[7]?`Mostly ${LG[p[7][0]].name}${p[7][1]?', with '+LG[p[7][1]].name+' as the minority language':''}.`:'No settled language.';\nconst VIEWS={");
 sub("e.style.fill=view=='res'?","e.style.fill=view=='lang'?(l=>!l?'':l[1]?`url(#lg-${l.join('-')})`:LG[l[0]].colour)(PRV[+e.dataset.pv][7]):view=='res'?");
 sub("lay.prov||view=='res'?'':'none';","lay.prov||view=='res'||view=='lang'?'':'none';$('#kb').style.display=view=='lang'?'':'none';");
 sub('<g id="riv"','<g id="kb" fill="none" stroke-linejoin="round" pointer-events="none">${Object.values(G.k).map(d=>`<path d="${d}" class="nss" stroke="#06191b" stroke-width="3.6"/>`).join(\'\')}${Object.values(G.k).map(d=>`<path d="${d}" class="nss" stroke="#fff" stroke-width="1.3"/>`).join(\'\')}</g><g id="riv"');
-sub("const RTXT=r=>","const RTXT=r=>view=='lang'?LTX(PRV.find(p=>p[6]===r)):");
+sub('const RTXT=r=>','const ELT='+JSON.stringify(PRV.map(p=>RL.prov(p[2])))+';\nconst RTXT=r=>');
+sub("const RTXT=r=>","const RTXT=r=>view=='elev'?ELT[PRV.findIndex(p=>p[6]===r)]:view=='lang'?LTX(PRV.find(p=>p[6]===r)):");
 sub(" else if(view=='table')h+="," else if(view=='lang')h+=`<ul>${Object.values(LG).map(l=>`<li title=\"${esc(l.about)}\"><i style=\"background:${l.colour}\"></i><b>${l.name}</b></li>`).join('')}<li>Stripes show a minority language. White lines are kingdom borders.</li></ul>`;\n else if(view=='table')h+=");
+// elevation view, and soft shading under the other views while Terrain is on
+sub('<g id="ter" pointer-events="none">','<g id="elv" clip-path="url(#lc)" pointer-events="none"><image href="'+RL.tint+'" width="1000" height="1000"/></g><g id="shd" clip-path="url(#lc)" pointer-events="none"><image href="'+RL.shade+'" width="1000" height="1000"/></g><g id="ter" pointer-events="none">');
+sub("$('#ter').style.display=lay.terrain&&view!='clim'?'':'none';","$('#ter').style.display=lay.terrain&&view!='clim'&&view!='elev'?'':'none';$('#elv').style.display=view=='elev'?'':'none';$('#shd').style.display=lay.terrain&&view!='elev'&&view!='res'?'':'none';");
+sub("$('#mts').style.display=lay.terrain?'':'none';","$('#mts').style.display=lay.terrain&&view!='elev'?'':'none';");
+sub(" else if(view=='table')h+="," else if(view=='elev')h+='<ul>"+RL.BANDS.map(([,c,n])=>'<li><i style="background:'+c+'"></i><b>'+n+'</b></li>').join('')+"<li><i style=\"height:4px;background:#a35fb8\"></i>Watershed</li><li>Heights are relative, not in metres.</li></ul>';\n else if(view=='table')h+=");
 // a capital that shares its point with a temple is drawn beside the temple symbol
 sub("for(const[t,o]of Object.entries(CITY)){const a=P(o.p);","for(const[t,o]of Object.entries(CITY)){const a=P(o.p);if(o.k=='cap'&&Object.values(G.temples).some(q=>q[0]==o.p[0]&&q[1]==o.p[1]))a[0]-=R+9;");
 sub("<h3>Ruling house</h3>","<h3>Languages</h3><ul>${PRV.filter(p=>p[0]==id).sort((a,b)=>b[5]-a[5]).map(p=>`<li>${esc(p[1])}<small>${LTX(p)}</small></li>`).join('')}</ul><h3>Ruling house</h3>");

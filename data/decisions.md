@@ -28,6 +28,7 @@ Rulings by the project owner. These outrank every other source.
 | 22 | 2026-12-30 | **Names** are grounded fantasy with nods to local history or geography, in the style of the language each place speaks. No joke names. |
 | 23 | 2026-12-30 | **Oriel's capital stands at the Eastern Temple**, with the city around it, at (810,500). Its capital bonus is in the same province. |
 | 24 | 2026-12-30 | **The project repository is public**, including the shared history. |
+| 25 | 2026-12-30 | **The Zarrine Bar** closes the Bay of Qareth to all but small, shallow ships. Bigger ships reach Qareth by the Salt Channels, with Mirevale's pilots. |
 
 ## Proposed in map version 2, awaiting confirmation
 
@@ -46,8 +47,10 @@ Rulings by the project owner. These outrank every other source.
 - Channels cut to free three isles from the Avastrian coast, harbours for Saltgate (Matins Quay) and Ironford (Slagstaithe), and high ground closing the gap beside the Ashpeak Pass.
 - Ashford, the old seat of House Ashby, is placed in eastern Carrick at (299,613), beside the Wethern. The briefings name the Ashford lands but not where they are. No strong view either way, so it stays.
 - Why the Glass Sea is round: a star fell there before the first kingdoms. Glass from the impact still washes up on its shores, which gives the sea its name.
-- Coastal detail in data/coasts.json: shoals, cliffs, currents, winter ice, anchorages and their names. The main proposals: the Tithe Sands force ships under Saltgate’s fort at Compline; the Zarrine Bar closes Qareth’s bay to all but small, shallow ships, so big ones need Mirevale’s pilots; rocks and a west wind rule out a harbour under Brannoch’s cliffs.
+- Coastal detail in data/coasts.json: shoals, cliffs, currents, winter ice, anchorages and their names. The main proposals: the Tithe Sands force ships under Saltgate’s fort at Compline; rocks and a west wind rule out a harbour under Brannoch’s cliffs.
 - Compline, Saltgate’s fort, stands on the point beside the deep passage, at (341.2,816.6).
+- The elevation model (data/elevation.json, tools/elevation.js): relative heights only, 0 at the sea and 100 at the Fifth Temple. The main proposals: Holt, Kessmark and northern Dunmere stand on a high plain between the Kingswall and Hallowmere, because the Glass Sea has to stand above the river that drains it; the White Floor is a closed basin; low gaps carry the main roads through hills that have no named pass.
+- Hallowmere's capital stands on a sheltered shelf south of the summit, the Lee, watered by a new stream, the Almswater.
 - A new outer lane runs round the outside of Mirevale and closes in winter.
 
 ## Open

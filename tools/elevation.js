@@ -1,0 +1,60 @@
+// Builds the relative elevation model from the coast, terrain, ranges, passes, lakes and rivers in map-v2.json, data/elevation.json and the sheets.
+// Used by the map and atlas builds and by tools/check-elevation.js. Heights: 0 sea, 100 the summit at the Fifth Temple.
+const fs=require('fs'),L=require('./sheetlib.js'),N=L.N,NN=N*N,E=JSON.parse(fs.readFileSync(L.root+'/data/elevation.json','utf8'));
+const sheets=Object.fromEntries(L.IDS.map(i=>[i,JSON.parse(fs.readFileSync(L.root+'/data/sheets/'+i+'.json','utf8'))])),hyp=Math.hypot;
+const cell=p=>Math.min(N-1,Math.max(0,Math.floor(p[1])))*N+Math.min(N-1,Math.max(0,Math.floor(p[0]))),D8=[1,-1,N,-N,N+1,N-1,-N+1,-N-1];
+const sample=(l,s=.5)=>{const o=[[...l[0],0]];let t=0;for(let i=1;i<l.length;i++){const a=l[i-1],b=l[i],d=hyp(b[0]-a[0],b[1]-a[1]),n=Math.ceil(d/s)||1;for(let k=1;k<=n;k++)o.push([a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n,t+d*k/n]);t+=d}return o};
+const blur=(g,r,n=3)=>{let a=Float32Array.from(g);for(let k=0;k<n;k++)for(const[st,ln]of[[1,N],[N,1]]){const b=new Float32Array(NN);for(let i=0;i<N;i++){let s=0;for(let j=-r;j<N;j++){if(j+r<N)s+=a[i*ln+(j+r)*st];if(j-r-1>=0)s-=a[i*ln+(j-r-1)*st];if(j>=0)b[i*ln+j*st]=s/(2*r+1)}}a=b}return a};
+class Heap{constructor(){this.h=[]}push(k,v){const h=this.h;let i=h.push([k,v])-1;while(i){const p=(i-1)>>1;if(h[p][0]<=h[i][0])break;[h[p],h[i]]=[h[i],h[p]];i=p}}pop(){const h=this.h,r=h[0],l=h.pop();if(h.length){h[0]=l;let i=0;for(;;){let m=i;for(const c of[2*i+1,2*i+2])if(c<h.length&&h[c][0]<h[m][0])m=c;if(m==i)break;[h[m],h[i]]=[h[i],h[m]];i=m}}return r}}
+module.exports=()=>{
+ const notes={raised:[],cut:[],sinks:[]};
+ // ---- water bodies: the ocean, and each lake
+ const body=new Int16Array(NN).fill(-1),lakes=[];{const q=[cell([500,14])];body[q[0]]=0;const fl=(q,id)=>{let n=0,x=0,y=0;while(q.length){const c=q.pop();n++;x+=c%N;y+=Math.floor(c/N);for(const d of[1,-1,N,-N]){const e=c+d;if(e>=0&&e<NN&&body[e]<0&&!L.LAND[e]){body[e]=id;q.push(e)}}}return{n,p:[x/n,y/n]}};fl(q,0);for(let c=0;c<NN;c++)if(!L.LAND[c]&&body[c]<0){body[c]=lakes.length+1;const b=fl([c],lakes.length+1);const nm=L.LF.labels.filter(l=>l.k=='water').map(l=>[l.n,hyp(l.p[0]-b.p[0],l.p[1]-b.p[1])]).sort((a,b)=>a[1]-b[1])[0];lakes.push({...b,n2:b.n,id:lakes.length+1,n:nm[1]<25&&b.n>20?nm[0]:'pool near '+b.p.map(Math.round)})}}
+ const wdist=(p,l)=>l.length<2?hyp(p[0]-l[0][0],p[1]-l[0][1]):L.lineDist(p,l);
+ // ---- raw land
+ let base=new Float32Array(NN);const T=new Int8Array(NN).fill(-1);for(let c=0;c<NN;c++)if(L.LAND[c]){T[c]=L.terrain([c%N,Math.floor(c/N)]);base[c]=E.base[T[c]]}
+ const far=blur(L.LAND,14),R=blur(base,3);
+ const dome=r=>{const d=E.dome;for(let i=1;i<d.length;i++)if(r<d[i][0]){const u=(r-d[i-1][0])/(d[i][0]-d[i-1][0]);return d[i-1][1]+(d[i][1]-d[i-1][1])*u}return 0};
+ const nz=(x,y)=>Math.sin(x/7.3+y/11.9)*Math.sin(y/6.1-x/13.7+2)+.6*Math.sin(x/3.1-y/4.7+1)*Math.sin(y/2.9+x/5.3);
+ for(let c=0;c<NN;c++)if(L.LAND[c]){const x=c%N+.5,y=Math.floor(c/N)+.5,f=far[c];let h=R[c]+6*Math.max(0,f-.5);const t=T[c],r=hyp(x-500,y-500);if(r<165){const d=dome(r);h=d>h?d:h}for(const u of E.uplift){const d=wdist([x,y],u.at)/u.r;if(d<3)h+=u.add*Math.exp(-d*d/2)}h+=nz(x,y)*(t==9?.15:t==7||t==8?2.2:.3);R[c]=Math.max(.6,h)}
+ const bump=(p,w,f)=>{const m=Math.ceil(w*3.2);for(let y=-m;y<=m;y++)for(let x=-m;x<=m;x++){const q=[p[0]+x,p[1]+y];if(q[0]<0||q[1]<0||q[0]>=N||q[1]>=N)continue;const c=cell(q);if(L.LAND[c])f(c,Math.exp(-(x*x+y*y)/(2*w*w)))}};
+ for(const[x,y,s]of L.G.mtn)bump([x,y],3.6*Math.max(.7,s),(c,g)=>{R[c]+=(hyp(x-500,y-500)<150?7:19)*s*g});
+ const pk=[...L.LF.volcanoes,...L.IDS.flatMap(i=>sheets[i].marks.filter(m=>m.k=='peak'))];for(const m of pk){const h=E.peaks[m.n];if(!h)continue;const b=R[cell(m.p)];bump(m.p,m.n=='Mount Aurel'?9:3.5,(c,g)=>{R[c]+=Math.max(0,h-b)*g});let top=0;bump(m.p,2,c=>top=Math.max(top,R[c]));bump(m.p,1.3,c=>top=Math.max(top,R[c]));const lift=Math.max(0,top+3-R[cell(m.p)]);if(lift)bump(m.p,1.8,(c,g)=>{R[c]+=lift*g})}
+ for(const m of L.IDS.flatMap(i=>sheets[i].marks.filter(m=>m.k=='gorge'))){bump(m.p,3.4,(c,g)=>{R[c]+=11*g})}
+ for(const s of E.shelves)bump(s.p,s.r,(c,g)=>{const w=Math.min(1,g*1.25);R[c]=R[c]*(1-w)+s.h*w});
+ for(const s of E.closed)bump(s.p,9,(c,g)=>{R[c]=R[c]*(1-g)+s.h*g});
+ for(const d of L.G.coast.cliffs)for(const p of sample(L.rings(d)[0],1))bump(p,2.5,(c,g)=>{R[c]=Math.max(R[c],11*g)});
+ for(const p of E.passes){const m=34;for(let y=-m;y<=m;y++)for(let x=-m;x<=m;x++){const c=cell([p.p[0]+x,p.p[1]+y]),d=hyp(x,y);if(L.LAND[c]&&d<m){p.crest=Math.max(p.crest||0,d<16?R[c]:0)}}}
+ // roads over a pass are cut to a steady climb; the pass itself is the low point of its ridge
+ const roads=L.NET.edges.filter(e=>'HRT'.includes(e.t)&&e.d).map(e=>({e,l:sample(L.rings(e.d)[0],1)}));
+ for(const p of[...E.gaps,...E.passes]){for(const{l}of roads)for(const q of l){const d=hyp(q[0]-p.p[0],q[1]-p.p[1]);if(d<30)bump(q,1.8,(c,g)=>{const up=p.up&&(q[0]-p.p[0])*(p.up[0]-p.p[0])+(q[1]-p.p[1])*(p.up[1]-p.p[1])>0,cap=p.h+(up?.55:-.12)*d+(1-g)*16;if(R[c]>cap)R[c]=cap})}bump(p.p,2.2,(c,g)=>{const cap=p.h+(1-g)*14;if(R[c]>cap)R[c]=cap;else if(g>.8&&R[c]<p.h)R[c]=p.h})}
+ // ---- rivers: each runs downhill to the sea, a lake or another river
+ const riv=[...L.RIV.map((r,i)=>({n:r.n,l:r.l,main:1})),...L.IDS.flatMap(id=>sheets[id].rivers.map(r=>({n:r.n,l:r.pts,id})))].map((r,i)=>({...r,i,s:sample(r.l)}));
+ const wb=p=>{let b=body[cell(p)];if(b>=0)return b;for(let r=1;r<=2.5;r+=.5)for(let a=0;a<16;a++){b=body[cell([p[0]+r*Math.cos(a*.3927),p[1]+r*Math.sin(a*.3927)])];if(b>=0)return b}return-1};
+ for(const r of riv){const z=r.l.at(-1),j=riv.filter(o=>o!=r).map(o=>({o,...L.proj(z,o.l)})).sort((a,b)=>a.d-b.d||(b.o.main||0)-(a.o.main||0)).find(j=>hyp(j.q[0]-j.o.l[0][0],j.q[1]-j.o.l[0][1])>.6||L.proj(j.o.l[0],r.l).d<.6);const b=wb(z);r.to=j&&j.d<1.2&&!(b>=0&&body[cell(z)]>=0)?{r:j.o,q:j.q}:b>=0?{b}:{r:j.o,q:j.q};const a=body[cell(r.l[0])]>=0?body[cell(r.l[0])]:wb(r.l[0]);if(a>0){r.from=a;(lakes[a-1].out||=[]).push(r)}
+  r.falls=[...L.IDS.flatMap(i=>sheets[i].marks.filter(m=>m.k=='waterfall'))].map(m=>L.proj(m.p,r.l)).filter(q=>q.d<.7).map(q=>q.q)}
+ const shoreRaw=b=>{const m=[];for(let c=N;c<NN-N;c++)if(body[c]==b)for(const d of D8)if(L.LAND[c+d])m.push(R[c+d]);m.sort((a,b)=>a-b);return m[Math.floor(m.length*.25)]};for(const k of lakes){k.raw=E.lakes[k.n]??shoreRaw(k.id);if(E.lakes[k.n]){const w=Math.sqrt(k.n2/3.14)+6;for(let y=-40;y<=40;y++)for(let x=-40;x<=40;x++){const c=cell([k.p[0]+x,k.p[1]+y]),v=k.raw+1-.8*Math.max(0,hyp(x,y)-w);if(L.LAND[c]&&R[c]<v)R[c]=v}}}
+ const lakeZ=b=>{const k=lakes[b-1];if(k.z==null)k.z=k.out?solve(k.out[0]).z[0]:k.raw;return k.z};
+ const solve=r=>{if(r.z)return r;if(r.busy)throw Error('rivers form a loop at '+r.n);r.busy=1;const n=r.s.length;let end=r.to.b===0?0:r.to.b?lakeZ(r.to.b):(()=>{const o=solve(r.to.r);let m=1e9,z=0;o.s.forEach((p,i)=>{const d=hyp(p[0]-r.to.q[0],p[1]-r.to.q[1]);if(d<m){m=d;z=o.z[i]}});return z})();
+  const raw=r.s.map(p=>{const c=cell(p);return L.LAND[c]?R[c]:body[c]>0?lakes[body[c]-1].raw:0}),z=new Array(n);let m=r.from?Math.min(lakes[r.from-1].raw,raw[0]):raw[0];const ct=E.controls.filter(c=>c.river==r.n).map(c=>{let b=1e9,at=0;for(const p of r.s){const d=hyp(p[0]-c.p[0],p[1]-c.p[1]);if(d<b){b=d;at=p[2]}}return{at,h:c.h}});r.s.forEach((p,i)=>{m=Math.min(m,raw[i]);for(const c of ct)if(p[2]<=c.at)m=Math.min(m,c.h+.5*(c.at-p[2]));z[i]=m});
+  const step=new Array(n).fill(0);for(const q of r.falls){let b=1e9,k=0;r.s.forEach((p,i)=>{const d=hyp(p[0]-q[0],p[1]-q[1]);if(d<b){b=d;k=i}});step[Math.max(1,Math.min(n-1,k))]=E.fall}
+  z[n-1]=end;for(let i=n-2;i>=0;i--)z[i]=Math.max(z[i],z[i+1]+.012*(r.s[i+1][2]-r.s[i][2])+step[i+1]);r.z=z;r.raw=raw;
+  let up=[0],cu=[0];z.forEach((v,i)=>{if(!L.LAND[cell(r.s[i])])return;if(v-raw[i]>up[0])up=[v-raw[i],r.s[i]];if(raw[i]-v>cu[0])cu=[raw[i]-v,r.s[i]]});if(up[0]>4)notes.raised.push({n:r.n,by:up[0],p:up[1]});if(cu[0]>14)notes.cut.push({n:r.n,by:cu[0],p:cu[1]});return r};
+ riv.forEach(solve);lakes.forEach(k=>lakeZ(k.id));
+ // ---- shape valleys to the river levels (nearest river by brushfire)
+ const H=new Float32Array(NN),src=new Int32Array(NN).fill(-1),sys=new Int16Array(NN).fill(-1),RZ=new Float32Array(NN).fill(1e9);for(const r of riv)r.s.forEach((p,i)=>{const c=cell(p);if(L.LAND[c]&&r.z[i]<RZ[c]){RZ[c]=r.z[i];src[c]=c;sys[c]=r.i}});
+ {let q=[];for(let c=0;c<NN;c++)if(src[c]==c)q.push(c);const dd=(c,s)=>hyp(c%N-s%N,Math.floor(c/N)-Math.floor(s/N));while(q.length){const nx=[];for(const c of q)for(const d of D8){const e=c+d;if(e<0||e>=NN||!L.LAND[e])continue;const s=src[c],v=dd(e,s);if(v<16&&(src[e]<0||v<dd(e,src[e])-1e-6)){src[e]=s;nx.push(e)}}q=nx}
+ for(let c=0;c<NN;c++){if(body[c]==0){H[c]=0;continue}if(body[c]>0){H[c]=lakes[body[c]-1].z;continue}let h=R[c];const s=src[c];if(s>=0){const d=dd(c,s),z=RZ[s];if(!d)h=z;else{h=Math.min(h,z+1.5*Math.pow(d,1.35));if(d<3)h=Math.max(h,z+.12*d)}}H[c]=h}}
+ for(const k of lakes)for(let c=N;c<NN-N;c++)if(body[c]==k.id)for(const d of D8){const e=c+d;if(L.LAND[e]&&sys[e]<0&&H[e]<k.z+.1)H[e]=k.z+.1}
+ // ---- trace drainage from every outlet inwards; whatever has to be filled is an unexplained sink
+ const seen=new Uint8Array(NN),down=new Int32Array(NN).fill(-1),fill=new Float32Array(NN),hp=new Heap;const root=new Int16Array(NN).fill(-1);for(let c=0;c<NN;c++)if(body[c]==0)seen[c]=1;for(let c=N;c<NN-N;c++)if(body[c]==0&&D8.some(d=>L.LAND[c+d]))hp.push(0,c);
+ E.closed.forEach((s,i)=>{const c=cell(s.p);seen[c]=1;root[c]=1000+i;H[c]=Math.min(H[c],s.h);hp.push(H[c],c)});for(const k of lakes)if(!k.out){k.closed=1;for(let c=0;c<NN;c++)if(body[c]==k.id){seen[c]=1;hp.push(k.z,c);root[c]=2000+k.id}}
+ const pass=new Uint8Array(NN);for(const p of E.passes)for(let y=-3;y<=3;y++)for(let x=-3;x<=3;x++)pass[cell([p.p[0]+x,p.p[1]+y])]=1;
+ const trunk=r=>{while(r.to.r||r.to.b){r=r.to.r||(lakes[r.to.b-1].out||[])[0];if(!r)break}return r};
+ while(hp.h.length){const[h,c]=hp.pop();for(const d of D8){const e=c+d;if(e<0||e>=NN||seen[e])continue;seen[e]=1;down[e]=c;let lv=H[c]+.0005;if(H[e]<lv&&L.LAND[e]&&sys[e]<0){/* cut the sill down along the way out, but never a river, lake or pass */let x=c,want=H[e]-.0005;const path=[];while(x>=0&&L.LAND[x]&&sys[x]<0&&H[x]>want&&!pass[x]&&H[x]-want<9){path.push(x);want-=.0005;x=down[x]}const stop=x<0?-1:H[x];want=H[e]-.0005;for(const y of path){H[y]=Math.min(H[y],Math.max(want,stop+.0005*(path.length-path.indexOf(y))));want-=.0005}lv=H[c]+.0005}if(H[e]<lv){fill[e]=lv-H[e];H[e]=lv}root[e]=sys[e]>=0?trunk(riv[sys[e]]).i:body[e]>0&&lakes[body[e]-1].out?trunk(lakes[body[e]-1].out[0]).i:root[c];hp.push(H[e],e)}}
+ {const done=new Uint8Array(NN);for(let c=0;c<NN;c++)if(fill[c]>1.5&&!done[c]){const q=[c];done[c]=1;let n=0,b=0,at=c;while(q.length){const x=q.pop();n++;if(fill[x]>b){b=fill[x];at=x}for(const d of D8)if(!done[x+d]&&fill[x+d]>.5){done[x+d]=1;q.push(x+d)}}if(n>12)notes.sinks.push({p:[at%N,Math.floor(at/N)],by:b,n})}}
+ return{N,H,R,body,lakes,riv,root,down,fill,roads,notes,E,cell,sample,sheets,L}};
+if(require.main===module){console.time('model');const M=module.exports();console.timeEnd('model');const f=p=>p.slice(0,2).map(Math.round)+'';
+ for(const k of['raised','cut'])for(const a of M.notes[k])console.log(k,a.n,a.by.toFixed(1),f(a.p),L.NAMES[L.realmAt(a.p)]||'');for(const a of M.notes.sinks.sort((a,b)=>b.n-a.n))console.log('sink',f(a.p),'deep',a.by.toFixed(1),'cells',a.n,L.NAMES[L.realmAt(a.p)]||'');
+ for(const k of M.lakes)console.log('lake',k.n,'level',k.z.toFixed(1),'raw',k.raw.toFixed(1),k.out?'drains by '+k.out.map(r=>r.n):'closed');for(const r of M.riv.filter(r=>r.main))console.log(r.n.padEnd(14),r.z[0].toFixed(1),'->',r.z.at(-1).toFixed(1),r.to.b===0?'sea':r.to.b?M.lakes[r.to.b-1].n:r.to.r.n);for(const p of E.passes)console.log('pass',p.n,'height',M.H[cell(p.p)].toFixed(1),'crest nearby',(p.crest||0).toFixed(0));
+ const P=[['Fifth Temple',[500,500]],['Hallowmere',[500,524]],...M.sheets.hal.towns.map(t=>[t.n,t.p])];console.log(P.map(([n,p])=>n+' '+M.H[cell(p)].toFixed(0)).join(', '))}
