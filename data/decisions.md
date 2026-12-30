@@ -30,6 +30,10 @@ Rulings by the project owner. These outrank every other source.
 | 24 | 2026-12-30 | **The project repository is public**, including the shared history. |
 | 25 | 2026-12-30 | **The Zarrine Bar** closes the Bay of Qareth to all but small, shallow ships. Bigger ships reach Qareth by the Salt Channels, with Mirevale's pilots. |
 | 26 | 2026-12-30 | **The northern high plain:** Holt of Varn, Kessmark and northern Dunmere stand on a plateau between the Kingswall and Hallowmere. |
+| 27 | 2026-12-30 | **Avastria's grain belt** lies on deep, wind-blown soil. |
+| 28 | 2026-12-30 | **Porthaven's plain is dry** because its limestone soaks up the rain. |
+| 29 | 2026-12-30 | **Mirevale's drinking water** is rain off the roofs, or comes by boat from ponds in the fresh middle of the fen. |
+| 30 | 2026-12-30 | **Aurenne's failing harvests:** a magical artifact lost power when the third temple (the Northern) was silenced. |
 
 ## Proposed in map version 2, awaiting confirmation
 
@@ -52,8 +56,10 @@ Rulings by the project owner. These outrank every other source.
 - Compline, Saltgate’s fort, stands on the point beside the deep passage, at (341.2,816.6).
 - The elevation model (data/elevation.json, tools/elevation.js): relative heights only, 0 at the sea and 100 at the Fifth Temple. The main proposals: the White Floor is a closed basin; low gaps carry the main roads through hills that have no named pass.
 - Hallowmere's capital stands on a sheltered shelf south of the summit, the Lee, watered by a new stream, the Almswater.
-- Climate (data/climate.json, tools/climate.js): rainfall, frost-free months and the reasons for each climate boundary. The main proposals: Avastria's grain belt lies on deep wind-blown soil; Porthaven's plain is dry because its limestone drinks the rain.
-- Mirevale is fresh in the middle and salt marsh round the rim. Drinking water is rain off the roofs or ponds in the middle of the fen.
+- Climate (data/climate.json, tools/climate.js): rainfall, frost-free months and the reasons for each climate boundary. The figures are proposals; the reasons in rulings 27 to 29 are canon.
+- The Sowing Lamp: the name and working of Aurenne's artifact (ruling 30). The Sovereign carries it round the temple wheat each spring. Only those fields depend on it.
+- Food and trade (data/economy.json, and cargo, season and waiting in data/routes.json): why each realm buys or sells food, and the other ways each dependency could be met.
+- **Balance change, not applied:** Aurenne East yields 16 food instead of 24 in the main game, to show the failing harvest.
 - A new outer lane runs round the outside of Mirevale and closes in winter.
 
 ## Open

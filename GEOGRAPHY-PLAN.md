@@ -1,6 +1,6 @@
 # Four Temples geography improvement plan
 
-**Status** — Agreed 30 December 2026. Stages 1 to 4 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
+**Status** — Agreed 30 December 2026. Stages 1 to 5 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
 
 Start with the local inconsistencies players can see, then the coasts, which shape the politics. Build the full elevation layer next, and use it to refine the climate. The food and trade reviews need only Stage 1, so they can run at any point after it and be confirmed at the end.
 
@@ -125,23 +125,27 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 **Can start after Stage 1.** Run it together with Stage 5B, then confirm the results against Stage 4. Compare province production with usable farmland, growing season, soil, irrigation, grazing, fisheries and access to markets. Treat game yields as abstractions.
 
-- [ ] Start with Avastria East, Southeast and East 2. All three produce 30 food despite differing grassland coverage. Check whether fertile valleys, intensity of farming or other food sources explain the figures.
-- [ ] Check Velmont’s export surplus, Aurenne’s failing harvests, Brannoch’s irrigation, Qareth’s imported bread and Hallowmere’s dependence on winter stores against their mapped resources.
-- [ ] Review towns flagged by the sheet validator for distance from water. Look for wells, springs, cisterns, markets or other explanations before moving settlements.
-- [ ] Produce a province comparison with existing yield, supporting geography, proposed correction and impact on neighbouring countries. Separate description changes from proposed balance changes.
+- [x] Start with Avastria East, Southeast and East 2. All three produce 30 food despite differing grassland coverage. Check whether fertile valleys, intensity of farming or other food sources explain the figures.
+- [x] Check Velmont’s export surplus, Aurenne’s failing harvests, Brannoch’s irrigation, Qareth’s imported bread and Hallowmere’s dependence on winter stores against their mapped resources.
+- [x] Review towns flagged by the sheet validator for distance from water. Look for wells, springs, cisterns, markets or other explanations before moving settlements.
+- [x] Produce a province comparison with existing yield, supporting geography, proposed correction and impact on neighbouring countries. Separate description changes from proposed balance changes.
 
 **Complete when** the principal food surpluses and shortages have credible explanations, all flagged towns have been reviewed, and agreed strip yields remain intact.
+
+**Done, 30 December 2026.** `tools/food.js` measures farmland, grazing, woods and shore in each province, and `data/economy.json` gives the reasons. Main findings: the three Avastrian grain provinces reach the same yield by different means (little land but well watered, or wide land that rests every other year); realms grow similar totals, and buy food because of the seasons in which they have none. All flagged towns now say where their water comes from. No yield was changed. One balance change is proposed in `data/decisions.md` (Aurenne East).
 
 ## Stage 5B — Test trade and economic dependencies
 
 **Can start after Stage 1,** alongside Stage 5A. Detailed logistics are out of scope: put the relationships named in the briefings first. Review the 18 itineraries in `data/routes.json` using the rebuilt network. Distinguish relationships established by briefings from proposed paths.
 
-- [ ] Start with Velmont to Kessmark, currently about 1,993 km and 80 wagon days. Identify durable cargoes, livestock stages, supply stops, brokers and storage. Explain the wartime detour and who profits along the way.
-- [ ] Check the timing of Hallowmere’s winter stores, Aurenne’s grain imports, Qareth’s bread supply and Brannoch’s access to Swordhaven.
-- [ ] For each route record cargo, origin, destination, transport mode, travel time, seasonal limits and tolls. Distinguish travel time from time spent waiting or transferring cargo.
-- [ ] List any routes that undermine a stated political dependency. Determine whether the alternative is viable, prohibitively costly or intended as a source of tension.
+- [x] Start with Velmont to Kessmark, currently about 1,993 km and 80 wagon days. Identify durable cargoes, livestock stages, supply stops, brokers and storage. Explain the wartime detour and who profits along the way.
+- [x] Check the timing of Hallowmere’s winter stores, Aurenne’s grain imports, Qareth’s bread supply and Brannoch’s access to Swordhaven.
+- [x] For each route record cargo, origin, destination, transport mode, travel time, seasonal limits and tolls. Distinguish travel time from time spent waiting or transferring cargo.
+- [x] List any routes that undermine a stated political dependency. Determine whether the alternative is viable, prohibitively costly or intended as a source of tension.
 
 **Complete when** every major dependency has a credible supply chain and each disputed route has a documented explanation or proposed revision.
+
+**Done, 30 December 2026.** Each of the 18 routes in `data/routes.json` has its cargo, season, waiting time and tolls, separate from its travel time. Ten dependencies are tested against their alternatives in `data/economy.json`, and each has a verdict. Main findings: Velmont's way round the war to Kessmark is no slower than the old road through Ordan; Aurenne has other sellers of food, but none with any in spring; light goods can avoid Saltgate by going overland to Swordhaven. `tools/check-economy.js` repeats the comparisons.
 
 ## Final review
 

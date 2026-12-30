@@ -3,7 +3,7 @@
  "tagline": "Green fields over old fire, with the Southern Temple burning in the middle.",
  "land": "Aurenne is in three parts. The heartland lies between the Sunken Sea and the southern ocean, wooded in the west and open round the temple. The Emberland, across a narrow sound, is black rock and forest under Mount Aurel, tied to Qareth by a neck of land. The third part is the middle and south of the contested strip.",
  "climate": "Warm and damp, though the Ice Wall is close. Heat rising from the Underfire keeps frost off the fields and fills the winter with fog. Rain comes from the west and thins out towards Brannoch.",
- "living": "Timber, fish and one real stretch of wheat beside the temple. Black soil under the Emberland grows vines and beans. The rest of the bread comes over the Narrows from Velmont, which Aurenne would rather not discuss.",
+ "living": "Timber, fish and one real stretch of wheat beside the temple. That wheat needs the Sowing Lamp, which has burned low since the Northern Temple fell silent. Black soil under the Emberland grows vines and beans. The rest of the bread comes over the Narrows from Velmont, which Aurenne would rather not discuss.",
  "capital": {
   "d": "Seat of House Aurel. The Sovereign's processions start here and end at the temple."
  },
@@ -36,7 +36,7 @@
     517,
     824
    ],
-   "d": "The market of the temple wheatlands. The first sheaf of every harvest is cut here."
+   "d": "The market of the temple wheatlands, round a ring of old wells. The first sheaf of every harvest is cut here."
   },
   {
    "n": "Plainsong",
@@ -99,7 +99,7 @@
     566,
     915
    ],
-   "d": "Lords who let a village starve once served their year here. Now it presses wine."
+   "d": "Lords who let a village starve once served their year here. Now it presses wine, and drinks from cisterns because the ash holds no streams."
   },
   {
    "n": "Blackmantle",
@@ -135,7 +135,7 @@
     207,
     780
    ],
-   "d": "Chief town of the strip. Half its streets have a Serevani name and an Ordanic one."
+   "d": "Chief town of the strip, living on rain cisterns. Half its streets have a Serevani name and an Ordanic one."
   },
   {
    "n": "Kettleside",
@@ -382,7 +382,7 @@
     818
    ],
    "r": 12,
-   "d": "The kingdom's one great wheatland, spread round the Southern Temple. It came in thin two years ago."
+   "d": "The kingdom's one great wheatland, spread round the Southern Temple. It has come in thin since the Sowing Lamp burned low."
   },
   {
    "n": "The Warm Ground",
@@ -446,6 +446,15 @@
   }
  ],
  "marks": [
+  {
+   "n": "The Sowing Lamp",
+   "k": "wonder",
+   "p": [
+    484,
+    806
+   ],
+   "d": "Carried round the wheat each spring to bless it, and kept here in its own chapel. It has burned low since the north fell silent."
+  },
   {
    "n": "The Bishop's Bath",
    "k": "spring",
