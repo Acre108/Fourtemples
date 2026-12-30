@@ -6,7 +6,7 @@ const OX=585,OY=754.08;// offsets that put both pilot patches on tile corners
 const toPx=(u,v,h)=>[(u+OX)*S,(v-h+OY)*S*K];
 // ---- palette: seven tones for each material, cooler in shadow and warmer in light
 const MAT={sea:'#2f6f80',shoal:'#5fa39a',sand:'#d9c48c',mud:'#8f8263',grass:'#7ba04c',dry:'#b9a862',heath:'#8b9156',rock:'#8b8d92',crag:'#9a8a78',snow:'#e6edf2',ice:'#b4d6e2',dirt:'#c0a273',wheat:'#d8b551',crop:'#93ad4e',plough:'#8d6a48',marsh:'#7b8a50',
- leaf:'#4c8443',leaf2:'#6b953e',pine:'#33695a',olive:'#7d8f5c',palm:'#5d9248',stone:'#b0aa9c',plaster:'#ebe2cc',ochre:'#dcae70',tile:'#bf6040',slate:'#5f6f82',thatch:'#b99852',wood:'#80583a',copper:'#5fa88c',gold:'#e2b23f',azure:'#3f8fae',red:'#b63f3c'};
+ leaf:'#4c8443',leaf2:'#6b953e',pine:'#33695a',olive:'#7d8f5c',palm:'#5d9248',stone:'#b0aa9c',plaster:'#ebe2cc',ochre:'#dcae70',tile:'#bf6040',slate:'#5f6f82',thatch:'#b99852',wood:'#80583a',copper:'#5fa88c',gold:'#e2b23f',azure:'#3f8fae',red:'#b63f3c',basalt:'#53515c',rose:'#d8937f',grey:'#97907f',brick:'#a4523f'};
 const M=Object.fromEntries(Object.keys(MAT).map((k,i)=>[k,i*7])),PAL=[];const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 for(const k in MAT){const b=hx(MAT[k]);for(let t=0;t<7;t++){const f=(t-3.4)/3.4,to=f<0?[24,34,66]:[255,246,214],a=Math.abs(f)*(f<0?.68:.5);PAL.push(b.map((v,i)=>Math.round(v+(to[i]-v)*a)))}}
 const DARK=PAL.length;PAL.push([28,33,48]);const LIT=PAL.length;PAL.push([255,221,120]);const GLASS=PAL.length;PAL.push([58,74,96]);while(PAL.length<255)PAL.push([0,0,0]);PAL.push([204,214,227]);const NONE=255;
@@ -64,4 +64,4 @@ const tree=(type,seed)=>{const R=rng(seed),W=26,H=34,c=new Uint8Array(W*H).fill(
   for(let y=0;y<H;y++)for(let x=0;x<W;x++){let b=-9,n=0;for(const[X,Y,r]of bl){const dx=(x-X)/r,dy=(y-Y)/r,q=1-dx*dx-dy*dy;if(q>0){const z=Math.sqrt(q)*r-Y*.25;if(z>b){b=z;n=-dx*.62-dy*.5+Math.sqrt(q)*.5}}}if(b>-9){const g=y>top+rr*.75?-1:0;c[y*W+x]=mat+Math.max(0,Math.min(6,Math.round(2.2+n*2.9+g+(hash(x>>1,y>>1,seed)>.8?-1:0))))}}}
  // darker rim
  const e=c.slice();for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=y*W+x;if(e[i]==NONE)continue;if((y==H-1||e[i+W]==NONE||x==W-1||e[i+1]==NONE)&&e[i]<M.stone)c[i]=e[i]-Math.min(e[i]%7,2)}return{W,H,c,cx,by}};
-module.exports={S,K,OX,OY,toUV,toXY,toPx,M,PAL,NONE,DARK,LIT,GLASS,hash,noise,fbm,ridge,rng,seedOf,png,Frame,Kit,T,tree,toneOf,LIGHT};
+module.exports={SNOWY,S,K,OX,OY,toUV,toXY,toPx,M,PAL,NONE,DARK,LIT,GLASS,hash,noise,fbm,ridge,rng,seedOf,png,Frame,Kit,T,tree,toneOf,LIGHT};
