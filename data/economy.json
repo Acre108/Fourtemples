@@ -1,6 +1,6 @@
 {
  "note": "Why each country has the food it has, and who depends on whom. Yields are the game's own and are not changed here. Farmland is measured by tools/food.js. Travel times are worked out when the map is built. Everything is proposed except what decisions.md or a briefing says.",
- "lamp": {"n": "The Sowing Lamp", "d": "Aurenne's Sovereign carries the Sowing Lamp round the temple wheat each spring, and its light is the blessing. It drew its strength from three lit temples. When the Northern Temple fell silent two years ago the lamp burned low, and the wheat has come in thin ever since. Only the fields it is carried through depend on it. Brannoch's wheat next door grows from ditches and has not failed."},
+ "blessing": {"n":"The Sowing Stone","d":"An obelisk in the temple wheat. Each spring Aurenne's Sovereign walks the fields to bless them, and the stone carries the blessing into the ground. It drew its strength from three lit temples. When the Northern Temple fell silent two years ago the stone began to fade, and the harvest has been thinner ever since. Only the fields around it depend on it. Brannoch's wheat next door grows from ditches and has not failed."},
  "realms": {
   "ava": ["level", "Three grain provinces carry the forests, mines and coasts. Nothing comes in during spring, so grain is counted and seized in winter."],
   "holt": ["buys", "Lambs and milk in spring, a little grain in autumn, then nothing for half the year. The exiled court is one household too many."],
@@ -36,7 +36,7 @@
   "Mirevale": "The autumn food is mostly the eel run. The barley grows on banks of dredged mud.",
   "Brannoch": "Wheat grows wherever a ditch reaches and nowhere else.",
   "Brannoch South": "Wheat grows wherever a ditch reaches and nowhere else.",
-  "Aurenne East": "The temple wheat. It has come in thin since the Sowing Lamp burned low.",
+  "Aurenne East": "The temple wheat. It has come in thin since the Sowing Stone began to fade.",
   "Aurenne Southeast": "Black soil that would feed many more. Ash falls and forest keep the farms few, and vines and beans take the best of it.",
   "Velmont East": "Dry grass that lives on wells. The herds have it, and most families fish the Sunken Sea.",
   "Garrow North": "Clearings cut from the forest. They are small, wet and manured by the oxen that plough them.",
@@ -59,8 +59,5 @@
   {"n": "Carrick on Porthaven's arms", "main": {"t": "Porthaven by road", "a": "por", "b": "car", "by": "land"}, "alt": [{"t": "Calderon by sea, past the Narrows", "a": "calp", "b": "carp", "by": "sea"}], "v": "Costly choice", "d": "Ships are quicker, but Saltgate counts and taxes every crate, so everyone soon knows what Carrick has bought."},
   {"n": "The West March on the grain belt", "main": {"t": "The Northern Temple to the camp", "a": "nt", "b": "wm", "by": "land"}, "alt": [{"t": "The capital to the camp", "a": "ava", "b": "wm", "by": "land"}], "v": "Works", "d": "Avastria East, the nearest grain province, supplies the front. Ox teams eat part of every load, so a hungry winter in the grain belt is felt in the trenches by spring."},
   {"n": "Dunmere and Saffrane on Ashpeak", "main": {"t": "Over the Ashpeak Pass", "a": "dun", "b": "saf", "by": "land", "via": ["ap", "ash"]}, "alt": [{"t": "Round through Oriel", "a": "dun", "b": "saf", "by": "land", "via": ["ori"]}], "v": "Works", "d": "The pass saves little time in good weather and loses it in winter. Ashpeak's real advantage is that it does not ask what is in the cart, and Oriel does."}
- ],
- "proposed": [
-  "Aurenne East yields 24 food in a normal year. For the main game, with the lamp burning low, 16 would show a third of the harvest lost. The Southern playtest would keep 24."
  ]
 }

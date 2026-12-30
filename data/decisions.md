@@ -33,7 +33,7 @@ Rulings by the project owner. These outrank every other source.
 | 27 | 2026-12-30 | **Avastria's grain belt** lies on deep, wind-blown soil. |
 | 28 | 2026-12-30 | **Porthaven's plain is dry** because its limestone soaks up the rain. |
 | 29 | 2026-12-30 | **Mirevale's drinking water** is rain off the roofs, or comes by boat from ponds in the fresh middle of the fen. |
-| 30 | 2026-12-30 | **Aurenne's failing harvests:** a magical artifact lost power when the third temple (the Northern) was silenced. |
+| 30 | 2026-12-30 | **Aurenne's failing harvests:** a magical obelisk lost power when the third temple (the Northern) was silenced. Aurenne East keeps its full yield of 24 food. |
 
 ## Proposed in map version 2, awaiting confirmation
 
@@ -57,9 +57,8 @@ Rulings by the project owner. These outrank every other source.
 - The elevation model (data/elevation.json, tools/elevation.js): relative heights only, 0 at the sea and 100 at the Fifth Temple. The main proposals: the White Floor is a closed basin; low gaps carry the main roads through hills that have no named pass.
 - Hallowmere's capital stands on a sheltered shelf south of the summit, the Lee, watered by a new stream, the Almswater.
 - Climate (data/climate.json, tools/climate.js): rainfall, frost-free months and the reasons for each climate boundary. The figures are proposals; the reasons in rulings 27 to 29 are canon.
-- The Sowing Lamp: the name and working of Aurenne's artifact (ruling 30). The Sovereign carries it round the temple wheat each spring. Only those fields depend on it.
+- The Sowing Stone: the name, place and working of Aurenne's obelisk (ruling 30). It stands in the temple wheat at (484,806) and carries the Sovereign's spring blessing into the ground. Only the fields around it depend on it.
 - Food and trade (data/economy.json, and cargo, season and waiting in data/routes.json): why each realm buys or sells food, and the other ways each dependency could be met.
-- **Balance change, not applied:** Aurenne East yields 16 food instead of 24 in the main game, to show the failing harvest.
 - A new outer lane runs round the outside of Mirevale and closes in winter.
 
 ## Open

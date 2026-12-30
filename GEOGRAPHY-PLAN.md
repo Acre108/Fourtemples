@@ -4,7 +4,7 @@
 
 Start with the local inconsistencies players can see, then the coasts, which shape the politics. Build the full elevation layer next, and use it to refine the climate. The food and trade reviews need only Stage 1, so they can run at any point after it and be confirmed at the end.
 
-**Order** — Stage 1, coasts, elevation, climate, then food and trade together.
+**Order** — Stage 1, coasts, elevation, climate, then food and trade together. Stage 6 brings elevation and coasts together. Stage 7 is the final review.
 
 ## What stays fixed
 
@@ -132,7 +132,7 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 **Complete when** the principal food surpluses and shortages have credible explanations, all flagged towns have been reviewed, and agreed strip yields remain intact.
 
-**Done, 30 December 2026.** `tools/food.js` measures farmland, grazing, woods and shore in each province, and `data/economy.json` gives the reasons. Main findings: the three Avastrian grain provinces reach the same yield by different means (little land but well watered, or wide land that rests every other year); realms grow similar totals, and buy food because of the seasons in which they have none. All flagged towns now say where their water comes from. No yield was changed. One balance change is proposed in `data/decisions.md` (Aurenne East).
+**Done, 30 December 2026.** `tools/food.js` measures farmland, grazing, woods and shore in each province, and `data/economy.json` gives the reasons. Main findings: the three Avastrian grain provinces reach the same yield by different means (little land but well watered, or wide land that rests every other year); realms grow similar totals, and buy food because of the seasons in which they have none. All flagged towns now say where their water comes from. No yield was changed.
 
 ## Stage 5B — Test trade and economic dependencies
 
@@ -147,7 +147,40 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 **Done, 30 December 2026.** Each of the 18 routes in `data/routes.json` has its cargo, season, waiting time and tolls, separate from its travel time. Ten dependencies are tested against their alternatives in `data/economy.json`, and each has a verdict. Main findings: Velmont's way round the war to Kessmark is no slower than the old road through Ordan; Aurenne has other sellers of food, but none with any in spring; light goods can avoid Saltgate by going overland to Swordhaven. `tools/check-economy.js` repeats the comparisons.
 
-## Final review
+## Stage 6 — Refine elevation, coasts and navigation
+
+**Next, after Stages 5A and 5B.** Use the completed terrain, climate and trade work to check where rivers meet the sea and how ships reach each harbour. Start with the measurements below and repeat them against the current build before editing. The proposed dimensions are design options, not canon.
+
+### 6A. Correct the Emberneck
+
+- [ ] Measure the shortest coast-to-coast crossing near (674,847). The review found roughly 21 km of land here. The marker at (666,858) is on wider ground, while the Aurenne sheet describes a crossing only a few kilometres wide.
+- [ ] Move the landmark to the constriction and classify it as an isthmus. Compare a 5–10 km neck with retaining the existing coastline and revising the description. Check the two customs posts, the route to Dervanah and the border before choosing. Flag any territorial change separately.
+- [ ] Reconcile the relative height of about 8 at the old marker with the target of 3 in `data/elevation.json`. Replace the pass-height exemption in `tools/check-elevation.js` with checks for a continuous land crossing, width and elevation at the agreed site.
+
+### 6B. Review drainage and mountain approaches
+
+- [ ] Rank the 36 areas the model automatically filled by extent and depth. Start near (313,443), (428,278), (631,260) and (642,589). Compare the original terrain with the adjusted surface and trace each outlet. Keep justified corrections. Where the terrain supports a marsh, lake or valley, show it and explain how it drains.
+- [ ] Plot road heights on both sides of Ashpeak Pass and the Garrow Gap. Check long level sections against the surrounding slopes. Treat the Pilgrim Pass as a gateway into a climbing valley and inspect the Marzan and Goat Door tracks separately from the main roads.
+- [ ] Add secondary spurs, foothills and erosion where they explain a watershed, settlement or route. Prioritise the Kingswall, Shieldback, Hallowmere and Mount Aurel. Preserve the White Floor’s closed basin and the Glass Sea’s outlet.
+
+### 6C. Connect rivers and relief to the shoreline
+
+- [ ] Inspect the Selath, Tarsin, Wethern, Tamber, Belka and Strela mouths. Use slope, sediment supply, waves and tides to decide where estuaries, deltas, bars or tidal creeks belong. Check nearby ports and settlements against the revised shore.
+- [ ] Distinguish the glacial inlets and exposed shores of Avastria and Fell, Garrow’s rocky headlands, the farming coasts of Carrick and Velmont, Aurenne’s volcanic bays and Brannoch’s cliffs. Follow the transition from Qareth’s dry headlands through Mirevale’s mudflats to Oriel’s floodplains and Saffrane’s rocky north.
+- [ ] Add broad depth classes for tidal shallows, ordinary coastal water and deep passages in `data/coasts.json`. Use the same boundaries in the world map, atlas and route checks. Verify that each anchorage has a usable approach.
+
+### 6D. Test the maritime chokepoints
+
+- [ ] **Saltgate.** The nearest mapped lane passes about 9 km from Compline. Test the full width of navigable water across the 14 km strait. Compare moving the deep channel closer to the fort with using patrol boats, signals and Patience Bay to enforce tolls. Preserve a plausible shallow crossing for fishing boats.
+- [ ] **Qareth and Mirevale.** Give the planner shallow, ordinary and deep-draught vessel options. Restrict the Zarrine Bar to shallow vessels under suitable conditions. Route larger ships through the Salt Channels and apply winter closures to the outer passage. Keep the rules simple enough to explain on the map.
+- [ ] **Route tests.** Compare Swordhaven to Qareth by the direct crossing (about 1,750 km) and around Mirevale (about 3,350 km). Test each vessel class in summer and winter. When no sea passage exists, report that explicitly and present any overland alternative separately.
+- [ ] **Other approaches.** Confirm the Caltrops still explain Brannoch’s dependence on Swordhaven. Keep a risky but possible landing at the Western Temple and check the northern harbours against the winter ice.
+
+**Complete when** the Emberneck’s description and dimensions agree, the largest terrain corrections have recorded explanations, and the same coastal features govern both the drawings and the planner. Rebuild both maps, rerun the sheet, geography, elevation, climate and economy checks, and compare all 18 trade itineraries with Stage 5B. Record any changes to access, travel times, tolls, borders or yields before Stage 7.
+
+## Stage 7 — Final review
+
+**Depends on Stage 6.** Review the finished map and atlas together once the terrain and navigation changes have been checked.
 
 - [ ] Review the political, terrain, climate and trade views together, and repeat every Stage 1 check.
 - [ ] Refresh the geography report from the current data and label historical measurements clearly.
