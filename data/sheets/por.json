@@ -120,7 +120,9 @@
     360,
     531
    ],
-   "d": "A great family of carriers built this walled warehouse on the road to Garrow. It holds blankets, boots and mule feed, all of it numbered."
+   "d": "House Ravel, carriers by trade, built this walled warehouse on the road to Garrow. It holds blankets, boots and mule feed, all of it numbered.",
+   "fam": "House Ravel",
+   "seat": 1
   },
   {
    "n": "Russetford",
@@ -274,6 +276,28 @@
     610
    ],
    "d": "Summit people settled here to nurse pilgrims who had climbed too fast. The cure is barley broth, silence and three days in bed."
+  },
+  {
+   "n": "Openlatch",
+   "k": "castle",
+   "p": [
+    424,
+    617
+   ],
+   "fam": "House Marlowe",
+   "seat": 1,
+   "d": "House Marlowe's seat began as an inn, and the front door still has no lock. The guest book goes back to the founder. The spring is in the cellar."
+  },
+  {
+   "n": "Tallygarth",
+   "k": "castle",
+   "p": [
+    399,
+    629
+   ],
+   "fam": "House Vance",
+   "seat": 1,
+   "d": "House Vance drills its guards in one yard and its clerks in the other. A well was sunk before the vault, in case of a long siege or a long audit."
   }
  ],
  "rivers": [
@@ -716,6 +740,14 @@
   [
    "Haltermarket",
    "Havercroft"
+  ],
+  [
+   "Openlatch",
+   "Russetford"
+  ],
+  [
+   "Tallygarth",
+   "Deepwell"
   ]
  ],
  "filled": 1

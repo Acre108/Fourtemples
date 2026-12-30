@@ -70,14 +70,17 @@ Rulings by the project owner. These outrank every other source.
 | 64 | 2026-12-30 | **Water sources** added to the descriptions of 44 older places: Blackmantle, Fordkeep, Three Corners, Standfast, Stairfoot, Corngarth, Hurstead, Compline, Lowbell, Pellcopper, Wardensgate, Sorbhan, Tinslade, Lampsilver, Rudovar, Brodna, Posledna, Glasna, Briskov, Poklon, Vesovo, Kanisar, Arvandar, Olenets Yard, Sanjvar, Charmand, Hesaban, Kohzarad, Khorineth, Thessavarand, Ormezareth, Chubar, Melikhadora, Yasmarineth, Ardashun, Mozdar, Neyeshan, Namakhar, Ahanvar, Mahrezane, Zervanah, Chrysovane, Darkhythe, Strandwick. |
 | 65 | 2026-12-30 | **Three older places moved** to match their descriptions or stand on lower ground: Three Corners 10 km to the Wethern, Brodna 6 km to the Zelna, and Breadhallow 20 km off the peaks and onto the pilgrim road. |
 | 66 | 2026-12-30 | **Capital descriptions** reworded where a family’s seat is now a castle. |
+| 67 | 2026-12-30 | **Whether priests may marry** is one of the central questions that separate the denominations of the faith. |
+| 68 | 2026-12-30 | **Every played house has a castle as its major seat**, including the ten that had none. |
 
 ## Proposed, awaiting confirmation
 
 - **Family trees** for the 29 played houses and the ruling circles of the four unplayed realms (Kelidar of Ashpeak, Tarrant of Ironford, Zimin of the Fell Commune, Averell of Saltgate): every person, age, marriage and note in `data/houses.json`. Ages are at the opening of the main game, spring of Year One.
-- **Marriage conventions** used in the trees: people may marry from 18; senior clergy are shown unmarried; children take the name of the parent whose house they are listed under. No succession law is assumed.
+- **Marriage conventions** used in the trees: people may marry from 18; children take the name of the parent whose house they are listed under. No succession law is assumed.
 - **Three possible heirs in Garrow**: the king’s eldest child Owain drowned nine years ago and left a daughter and a son, so the line runs through them, through Meredith or through Cadoc, depending on the law chosen.
 - **Losses at Cinder Ford** that shape the matches: the queen of Brannoch’s husband, the High Marcher of Carrick’s eldest son, and others in Varn, Ashby, Hale, Morrow and Ystrad.
-- **Ten houses have no major seat yet**: Dellacourt, Hale, Harrow, Kestrel, Mallory, Marlowe, Ravel, Sable, Vance and Ystrad.
+- **Ten new major seats:** existing castles Highstaple (Harrow), Longvault (Sable) and Packstone (Ravel); new castles Mastcourt (Dellacourt) and Highmews (Kestrel) in Velmont, Fairhand (Hale) and Smokeglass (Mallory) in Calderon, Openlatch (Marlowe) and Tallygarth (Vance) in Porthaven, and Baldric (Ystrad) in Brannoch.
+- **Each branch’s answer on married priests** (`data/faith.json`): the Great Church no, the Western Rite yes, the Temple of Aurenne expects it, the Quiet Order never, the northern parishes disputed, the Vale undecided. The Great Church treats western priests’ marriages as void and their children as illegitimate.
 
 ## Open
 

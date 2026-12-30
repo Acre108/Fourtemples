@@ -1,0 +1,23 @@
+{
+ "note": "May a priest marry? One of the central questions that separate the branches of the faith (ruling 67). The branches' answers are proposed. The id is the value of vows in houses.json. free: 1 if someone in this branch's orders may marry.",
+ "branches": [
+  {"id":"great","n":"The Great Church","where":"Hallowmere, the Conclave, and most parishes of the centre and east","a":"No","free":0,
+   "why":"A priest serves all the temples, so no single house may have a claim on one. A married priest has heirs, and heirs would turn a temple into an inheritance, which the Accord of the Summit exists to prevent.",
+   "edge":"A widow or widower may take vows and keep their children, as Prince-Priest Eusebius did. To marry, a priest must first give up every office. Everyone who sits in the Conclave is held to this rule, whatever is done at home."},
+  {"id":"west","n":"The Western Rite","where":"Garrow and Carrick","a":"Yes","free":1,
+   "why":"An oath is sworn aloud with a hand on the listener's shoulder. Someone who may not make the greatest oath of all has no business hearing other people's.",
+   "edge":"Village priests in the west kept spouses for generations and paid the Conclave a fine for it. Since this winter's break they pay nothing, and even the pontiff may marry. The Great Church calls these marriages void and the children illegitimate, so an inheritance can depend on who is judging it."},
+  {"id":"south","n":"The Temple of Aurenne","where":"Aurenne, and Brannoch with less ceremony","a":"They should","free":1,
+   "why":"The blessing passes by blood. The sovereign is high priest, so an unmarried one is a danger to the harvest, and a childless one is worse.",
+   "edge":"Temple clergy need the sovereign's leave to marry. Brannoch's chaplains need only their commander's, and the service takes about four minutes. The Archbishop of the South took the Conclave's vow in order to sit there, and is the one senior priest in Aurenne who may not marry."},
+  {"id":"quiet","n":"The Quiet Order","where":"Oriel","a":"Never","free":0,
+   "why":"In the East the gods made no promises. A wedding is a promise spoken aloud, so the Order's members do not make one.",
+   "edge":"Vows are for life, and there is no leaving to marry. Prince-Abbots therefore come from House Solenne by way of nephews and nieces, which makes the marriages of the unvowed Solennes a matter of state."},
+  {"id":"north","n":"The northern parishes","where":"Kessmark, Holt of Varn and the lands Avastria holds","a":"Disputed","free":1,
+   "why":"The Mage Kings let priests marry by royal licence, and sold the licences. The Great Church objected and took a share.",
+   "edge":"In Holt the Mage Queen still issues licences. Kessmark's Assembly says a priest is a citizen and needs nobody's leave. Avastria registers the marriage and leaves out the word priest."},
+  {"id":"vale","n":"The Vale parishes","where":"Velmont, Calderon and Porthaven","a":"Undecided","free":0,
+   "why":"The Vale keeps the Great Church's rule on paper. Many of its villages grew up under Aurenne, and still expect the priest to have a family.",
+   "edge":"Velmont's parishes look away, Calderon's draw up a contract that avoids the word marriage, and Porthaven asks which side of the pass the couple came from. Each side of the schism would like the Vale to choose."}
+ ]
+}

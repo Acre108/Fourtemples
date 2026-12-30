@@ -280,6 +280,17 @@
     750
    ],
    "d": "Stables the mules that carry Deepwatch iron. A mule may refuse a load here, which is more than a recruit may do."
+  },
+  {
+   "n": "Baldric",
+   "k": "castle",
+   "p": [
+    523,
+    801
+   ],
+   "fam": "House Ystrad",
+   "seat": 1,
+   "d": "House Ystrad's seat by the Aurenne border, with wells in both yards. It is named for the belt worn across from one shoulder to the other, as the family is."
   }
  ],
  "rivers": [
@@ -732,6 +743,10 @@
   [
    "Remount",
    "Coldboots"
+  ],
+  [
+   "Baldric",
+   "Saddlecloth"
   ]
  ],
  "filled": 1

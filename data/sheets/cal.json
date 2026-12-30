@@ -107,7 +107,9 @@
     488,
     664
    ],
-   "d": "One of the great families stores pledged cargo here, on the road up from Pilgrim Quay. The walls are thickest around the pepper."
+   "d": "House Sable stores pledged cargo here, on the road up from Pilgrim Quay. The walls are thickest around the pepper, and the furs hang above it.",
+   "fam": "House Sable",
+   "seat": 1
   },
   {
    "n": "Countersign",
@@ -270,6 +272,28 @@
     665
    ],
    "d": "Goat farmers below the iron hills. Their cheese ripens in the First Vault, where the families' silver used to be."
+  },
+  {
+   "n": "Fairhand",
+   "k": "castle",
+   "p": [
+    519,
+    630
+   ],
+   "fam": "House Hale",
+   "seat": 1,
+   "d": "House Hale's seat among the Thymelands, on a good spring. Letters from relations in five countries are copied here in a fair hand and filed."
+  },
+  {
+   "n": "Smokeglass",
+   "k": "castle",
+   "p": [
+    526,
+    680
+   ],
+   "fam": "House Mallory",
+   "seat": 1,
+   "d": "House Mallory built beside the Shipwood for the fuel its glassworks burn. The windows were made here, and from outside they show only the sky."
   }
  ],
  "rivers": [
@@ -647,6 +671,14 @@
   [
    "Lastwell",
    "Dryford"
+  ],
+  [
+   "Fairhand",
+   "Gaugepost"
+  ],
+  [
+   "Smokeglass",
+   "Keelmarket"
   ]
  ],
  "filled": 1
