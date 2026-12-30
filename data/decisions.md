@@ -81,6 +81,7 @@ Rulings by the project owner. These outrank every other source.
 - **Losses at Cinder Ford** that shape the matches: the queen of Brannoch’s husband, the High Marcher of Carrick’s eldest son, and others in Varn, Ashby, Hale, Morrow and Ystrad.
 - **Ten new major seats:** existing castles Highstaple (Harrow), Longvault (Sable) and Packstone (Ravel); new castles Mastcourt (Dellacourt) and Highmews (Kestrel) in Velmont, Fairhand (Hale) and Smokeglass (Mallory) in Calderon, Openlatch (Marlowe) and Tallygarth (Vance) in Porthaven, and Baldric (Ystrad) in Brannoch.
 - **Each branch’s answer on married priests** (`data/faith.json`): the Great Church no, the Western Rite yes, the Temple of Aurenne expects it, the Quiet Order never, the northern parishes disputed, the Vale undecided. The Great Church treats western priests’ marriages as void and their children as illegitimate.
+- **Slight tides inside the Sunken Sea**, shown on the pixel-art map (`maps/tiny/`). The strong tides stay outside, as at the Zarrine Bar.
 
 ## Open
 
@@ -89,3 +90,4 @@ Rulings by the project owner. These outrank every other source.
 ## Drawing conventions
 
 - Hairline gaps between borders, none larger than about 450 sq km, come from the drawing. The nearest realm holds them. The Emberneck strip (ruling 31) is the only one with a meaning.
+- The pixel-art map is generated from the atlas by `node tools/tiny/build.js` and shows spring of Year One. Positions follow the atlas; buildings, trees and ships are drawn far larger than scale, and mountain shapes between recorded heights are decoration. The atlas wins if they differ.
