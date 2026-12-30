@@ -151,10 +151,20 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 **Next, after Stages 5A and 5B.** Use the completed terrain, climate and trade work to check where rivers meet the sea and how ships reach each harbour. Start with the measurements below and repeat them against the current build before editing. The proposed dimensions are design options, not canon.
 
+### Order of work
+
+Do these three first, because players will notice them most. The details are in the sections named.
+
+1. **Ship sizes (6D).** The planner warns about the Zarrine Bar but still sends large ships over it. Send them round Mirevale and through the Salt Channels instead. When winter ice leaves no sea route, say so.
+2. **The Emberneck (6A).** Move the marker to the narrowest point and correct the wording to the measured width, about 21 km. Leave the coastline and borders as they are.
+3. **Saltgate (6D).** Show on the map where the guard boats stop ships, and how far a laden ship can stray from the marked lane.
+
+Then take the river mouths (6C), the northern valleys and mountain approaches (6B), and the rest of the stage.
+
 ### 6A. Correct the Emberneck
 
 - [ ] Measure the shortest coast-to-coast crossing near (674,847). The review found roughly 21 km of land here. The marker at (666,858) is on wider ground, while the Aurenne sheet describes a crossing only a few kilometres wide.
-- [ ] Move the landmark to the constriction and classify it as an isthmus. Compare a 5–10 km neck with retaining the existing coastline and revising the description. Check the two customs posts, the route to Dervanah and the border before choosing. Flag any territorial change separately.
+- [ ] Move the landmark to the constriction and classify it as an isthmus. Keep the existing coastline and revise the description to match the measured width. Consider a 5–10 km neck only if a tighter crossing turns out to matter between Aurenne and Qareth. Check the two customs posts, the route to Dervanah and the border before choosing. Flag any territorial change separately.
 - [ ] Reconcile the relative height of about 8 at the old marker with the target of 3 in `data/elevation.json`. Replace the pass-height exemption in `tools/check-elevation.js` with checks for a continuous land crossing, width and elevation at the agreed site.
 
 ### 6B. Review drainage and mountain approaches
@@ -171,7 +181,7 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 ### 6D. Test the maritime chokepoints
 
-- [ ] **Saltgate.** The nearest mapped lane passes about 9 km from Compline. Test the full width of navigable water across the 14 km strait. Compare moving the deep channel closer to the fort with using patrol boats, signals and Patience Bay to enforce tolls. Preserve a plausible shallow crossing for fishing boats.
+- [ ] **Saltgate.** The nearest mapped lane passes about 9 km from Compline. Test the full width of navigable water across the 14 km strait. Compare moving the deep channel closer to the fort with using patrol boats, signals and Patience Bay to enforce tolls. Draw the point where guard boats intercept ships and the limit of safe water for a laden ship. Preserve a plausible shallow crossing for fishing boats.
 - [ ] **Qareth and Mirevale.** Give the planner shallow, ordinary and deep-draught vessel options. Restrict the Zarrine Bar to shallow vessels under suitable conditions. Route larger ships through the Salt Channels and apply winter closures to the outer passage. Keep the rules simple enough to explain on the map.
 - [ ] **Route tests.** Compare Swordhaven to Qareth by the direct crossing (about 1,750 km) and around Mirevale (about 3,350 km). Test each vessel class in summer and winter. When no sea passage exists, report that explicitly and present any overland alternative separately.
 - [ ] **Other approaches.** Confirm the Caltrops still explain Brannoch’s dependence on Swordhaven. Keep a risky but possible landing at the Western Temple and check the northern harbours against the winter ice.
