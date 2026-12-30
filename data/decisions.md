@@ -59,11 +59,15 @@ Rulings by the project owner. These outrank every other source.
 | 53 | 2026-12-30 | **Climate:** the rainfall and frost-free months in data/climate.json, and the reason for each climate boundary. |
 | 54 | 2026-12-30 | **The Sowing Stone** is Aurenne’s obelisk (ruling 30). It stands in the temple wheat at (484,806) and carries the Sovereign’s spring blessing into the ground. Only the fields around it depend on it. |
 | 55 | 2026-12-30 | **Food and trade:** why each realm buys or sells food, and the other ways each dependency could be met, in data/economy.json. Cargo, season and waiting are in data/routes.json. |
-| 56 | 2026-12-30 | **Two map layers:** the world map shows cities, capitals, temples and larger features. Every settlement below a city, and every castle, appears only on the kingdom maps. |
+| 56 | 2026-12-30 | **Two map layers:** the world map shows cities, capitals, temples, major harbours and larger features. Every other settlement below a city, and every castle, appears only on the kingdom maps. |
+| 57 | 2026-12-30 | **Major harbours stay on the world map.** |
+| 58 | 2026-12-30 | **Castles and families:** each existing family has at least one castle, its major seat. Other castles need not belong to a family. |
 
 ## Proposed, awaiting confirmation
 
-- Nothing at present.
+- Which harbours are major (data/routes.json): Pilgrim Quay, Butter Quay, Narrowhythe, Swordhaven, Pilotsgate, Khamoravesh, Serapharan, Ustrela, Merrack and Matins Quay. Minor: Midsummer Quay, Ledogavan, Skerrow, Slagstaithe, Farhold and Eastclaim. Porthaven’s and Qareth’s harbours are at their capitals.
+- Carrick’s 25 new places: 4 castles, 4 towns and 17 villages (data/sheets/car.json). Caddowgarth is House Carrick’s major seat, and Ashlaw is House Ashby’s.
+- Meremarket moved 5 km north, to stand nearer the Long Mere.
 
 ## Open
 

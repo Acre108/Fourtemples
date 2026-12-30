@@ -1,17 +1,17 @@
 # Four Temples settlement plan
 
-**Status:** proposed 30 December 2026, not started. This adds the next layer down: more towns, villages and castles in every kingdom.
+**Status:** agreed 30 December 2026. Steps 1 and 2 are done, and Carrick is waiting for review. This adds the next layer down: more towns, villages and castles in every kingdom.
 
 ## The rule
 
-The world map shows cities, capitals, temples and larger features. Every settlement below a city, and every castle, appears only on the kingdom maps (ruling 56).
+The world map shows cities, capitals, temples, major harbours and larger features. Every other settlement below a city, and every castle, appears only on the kingdom maps (rulings 56 and 57).
 
 ## Where we start
 
 - The kingdom sheets hold 213 named settlements for 103 provinces: towns, villages, harbours, mines, forts and holy places. The unclaimed isles have seven more.
 - No sheet has a castle. Seventeen places are forts, which are garrison posts.
 - Coverage is thin in the big realms. In Avastria the average point is 96 km from a named settlement, and the emptiest is 348 km away. In Calderon those figures are 36 km and 85 km.
-- The world map shows no towns or villages, but it does show 16 harbours once you zoom in. Those come off it in Step 1.
+- The world map showed no towns or villages, but it did show 16 harbours once you zoomed in. Ten are major and stay. Six are minor and appear only at the end of a chosen journey.
 
 ## What each kind means
 
@@ -69,7 +69,19 @@ The unclaimed isles get nothing, because no kingdom holds them. Targets can bend
 | Mirevale | Two only: moated houses on firm ground. The fen does most of the defending |
 | Ironford, Saltgate | One each |
 
-Families named in the briefings get their seats first. Other castles are described by their office or purpose, so the map doesn't invent noble houses.
+Every existing family gets one castle marked as its major seat, and may hold others. Castles without a family are described by their office or purpose (ruling 58).
+
+| Realm | Families needing a major seat |
+|---|---|
+| Aurenne, Brannoch | Aurel; Brannagh |
+| Calderon, Velmont, Porthaven | Ferrant; Morrow; Lisle |
+| Carrick | Carrick at Caddowgarth, Ashby at Ashlaw (done) |
+| Garrow | Garrow, Thorne |
+| Hallowmere | Pell |
+| Holt of Varn, Kessmark | Varn; Revel, Quillon and Brisk |
+| Dunmere, Saffrane, Oriel, Qareth, Mirevale | Ostrel; Amaranth; Solenne; Tarsis; Corvane |
+
+The southern playtest put castles in eight provinces: Aurenne, Aurenne East, Brannoch, Calderon, Velmont, Porthaven, Qareth and Saltgate. Each gets one here too. The list is in `data/families.json`, and the checks enforce it.
 
 ## Rules every new place must pass
 
@@ -87,18 +99,18 @@ Families named in the briefings get their seats first. Other castles are describ
 
 ### Step 1. Prepare both maps
 
-- [ ] Add the castle as its own kind, with a symbol that can't be mistaken for a fort.
-- [ ] Show towns and castles when a kingdom opens. Bring in villages as the reader zooms, with a button to show them all.
-- [ ] Keep every place findable by search at any zoom.
-- [ ] Take harbours off the world map. The journey planner still lists them, and marks only the two ends of a chosen journey.
-- [ ] Add the rules above to the checks, including one that fails if a place below a city reaches the world map.
+- [x] Add the castle as its own kind, with a symbol that can't be mistaken for a fort.
+- [x] Show towns and castles when a kingdom opens. Bring in villages as the reader zooms, with a button to show them all.
+- [x] Keep every place findable by search at any zoom.
+- [x] Keep the ten major harbours on the world map and take off the six minor ones. The journey planner still lists them all.
+- [x] Add the rules above to the checks, including one that fails if a place below a city reaches the world map.
 
-**Done when** the present 220 places draw correctly on the sheets, and none of them shows on the world map unless it is an end of a chosen journey.
+**Done when** the present 220 places draw correctly on the sheets, and only major harbours, and the ends of a chosen journey, show on the world map.
 
 ### Step 2. Try it on Carrick
 
-- [ ] Fill Carrick to its target. It has farmland, forest, a contested province and named noble houses, so it tests most of the rules.
-- [ ] Check how it reads at three zoom levels and on a phone.
+- [x] Fill Carrick to its target. It has farmland, forest, a contested province and named noble houses, so it tests most of the rules.
+- [x] Check how it reads at three zoom levels and on a phone.
 - [ ] **Stop for your review** of density, castle style and tone before the rest is written.
 
 ### Step 3. Fill the other kingdoms
@@ -117,8 +129,8 @@ Each batch is checked, looked at sheet by sheet, and put online before the next 
 - [ ] Confirm that borders, yields, trade routes and journey times are unchanged.
 - [ ] List the new places as proposed, ready for you to confirm.
 
-## Decisions for you
+## Decisions
 
-1. **Density.** About 395 new places, taking the kingdoms from 213 to about 608. Recommended: go with this, and adjust after Carrick.
-2. **Harbours.** Recommended: take all 16 off the world map, as your rule implies.
-3. **Noble families.** Recommended: use only houses the briefings name. The alternative is to invent minor families, which gives players more to work with but adds political canon.
+- **Harbours:** major ones stay on the world map (ruling 57).
+- **Families:** each existing family has a major seat, and other castles need no family (ruling 58).
+- **Density:** the targets above are in use until Carrick is reviewed.

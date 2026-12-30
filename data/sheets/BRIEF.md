@@ -13,7 +13,7 @@ You are filling in one country of a fantasy atlas for the megagame Four Temples.
 - `tagline` (max 90 characters), `land` (420), `climate` (320), `living` (420).
 - `capital`: `{"d"}`. Unclaimed isles: say there is none. `known`: optional descriptions for fixed places such as temples and passes, keyed by exact name.
 - `ports`: every harbour listed by the facts tool needs a real name and a description. The current names are placeholders.
-- `towns`: kinds town, village, fort, port, shrine, mine.
+- `towns`: kinds town, village, castle, fort, port, shrine, mine. A castle may carry `fam`, a family from data/families.json, and `seat: 1` if it is that family's major seat. Villages show on the sheet only when zoomed in or switched on. Set `filled: 1` once the sheet meets SETTLEMENT-PLAN.md, then run `node tools/check-settlements.js`. data/sheets/car.json is the finished example for this layer.
 - `rivers`: `pts` from source to mouth, 4 to 9 points. `areas`: kinds forest, hills, range, moor, marsh, plain, valley, sand, lava, ice, with `r`, a radius in units.
 - `marks`: kinds peak, volcano, waterfall, gorge, spring, cave, ruin, bridge, light, battlefield, wonder, pass. `coast`: kinds bay, cape, island, strait, beach, lagoon.
 - `roads`: pairs of names. The tool draws the route. Link most towns to the capital, a harbour or a world road. Skip places nobody would build a road to.

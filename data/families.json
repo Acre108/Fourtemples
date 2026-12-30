@@ -1,0 +1,25 @@
+{
+ "note": "Families named in the briefings or on the original map (ruling 58). Each has exactly one castle marked as its major seat, in its own realm. A castle on a sheet carries fam for its family and seat:1 for a major seat. Other castles need no family. castleProvinces: provinces with a castle in the original playtest data, which must have one here.",
+ "families": [
+  {"realm":"aur","n":"House Aurel"},
+  {"realm":"bra","n":"House Brannagh"},
+  {"realm":"cal","n":"House Ferrant"},
+  {"realm":"vel","n":"House Morrow"},
+  {"realm":"por","n":"House Lisle"},
+  {"realm":"car","n":"House Carrick"},
+  {"realm":"car","n":"House Ashby"},
+  {"realm":"gar","n":"House Garrow"},
+  {"realm":"gar","n":"House Thorne"},
+  {"realm":"hal","n":"House Pell"},
+  {"realm":"holt","n":"House Varn"},
+  {"realm":"kess","n":"House Revel"},
+  {"realm":"kess","n":"House Quillon"},
+  {"realm":"kess","n":"House Brisk"},
+  {"realm":"dun","n":"House Ostrel"},
+  {"realm":"saf","n":"House Amaranth"},
+  {"realm":"ori","n":"House Solenne"},
+  {"realm":"qar","n":"House Tarsis"},
+  {"realm":"mir","n":"House Corvane"}
+ ],
+ "castleProvinces": ["Aurenne","Aurenne East","Brannoch","Calderon","Velmont","Porthaven","Qareth","Saltgate"]
+}

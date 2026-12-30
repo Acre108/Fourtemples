@@ -1,5 +1,6 @@
 {
  "note": "Source for the road and sea network. Roads are routed over terrain by tools/routes.js. Positions are map coordinates; ports snap to the nearest coast. Real harbour names are in data/sheets. Trade status: briefing = the trade comes from a briefing; ruling = confirmed by ruling 43.",
+ "majorHarbours": ["calp","velp","aurp","brap","mirp","orip","safp","avap","carp","salp"],
  "speeds": {"note": "km a day by road class (H high road, R road, T track, S sea lane, O outer sea lane); embark = days lost boarding ship",
   "army": {"name": "Army", "H": 20, "R": 17, "T": 12, "S": 60, "O": 25, "embark": 10},
   "wagon": {"name": "Merchant wagons", "H": 25, "R": 20, "T": 10, "S": 90, "O": 45, "embark": 4},

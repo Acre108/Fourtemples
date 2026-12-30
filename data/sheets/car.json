@@ -5,7 +5,7 @@
  "climate": "Rain comes in off the sea and most of it falls on the western woods. The south-west is mild enough for walnuts. East of the Levy Hills it is drier, with clear autumns that suit the harvest and cold springs that do not.",
  "living": "Wheat first, since it feeds Ordan's army, then venison, hides and horses from the hills and woods. The strip sends timber. Arms and remedies come by road from Porthaven, and beef from Velmont, usually paid for. Every spring the marches meet for the Count, which is part muster, part fair and part courtroom.",
  "capital": {
-  "d": "Seat of House Carrick. Any family that has sent a soldier may knock at the High Marcher's door, and this year many have."
+  "d": "Where the High Marcher holds court. Any family that has sent a soldier may knock at the door, and this year many have."
  },
  "ports": {
   "carp": {
@@ -25,7 +25,7 @@
     299.1,
     612.9
    ],
-   "d": "Old seat of House Ashby on the Wethern. Locals still give directions from where the throne used to be."
+   "d": "The old royal town of House Ashby, on the Wethern. Locals still give directions from where the throne used to be."
   },
   {
    "n": "Drovestone",
@@ -68,7 +68,7 @@
    "k": "town",
    "p": [
     317,
-    581
+    579
    ],
    "d": "A grain market by the Long Mere, founded by Vale traders."
   },
@@ -116,6 +116,235 @@
     742
    ],
    "d": "Carrick's fort on the disputed line, facing Halfclaim. The garrison insists that the shared egg farm is on its side."
+  },
+  {
+   "n": "Caddowgarth",
+   "k": "castle",
+   "p": [
+    189,
+    601
+   ],
+   "fam": "House Carrick",
+   "seat": 1,
+   "d": "Stands where the Caddow bends below the capital. The great hall seats four hundred, and the marches have filled it for funerals this year."
+  },
+  {
+   "n": "Ashlaw",
+   "k": "castle",
+   "p": [
+    305,
+    607
+   ],
+   "fam": "House Ashby",
+   "seat": 1,
+   "d": "On a grassy rise above Ashford. The hall has a raised step at one end, and nobody has stood on it for forty years."
+  },
+  {
+   "n": "Wethergard",
+   "k": "castle",
+   "p": [
+    212,
+    655
+   ],
+   "d": "A constable holds this for the marches, above the lower Wethern crossings. Its cattle pen is larger than its hall."
+  },
+  {
+   "n": "Merestone",
+   "k": "castle",
+   "p": [
+    333,
+    573
+   ],
+   "d": "Watches the Porthaven side of the Long Mere. The castellan opens every cart of arms and remedies, and keeps a list."
+  },
+  {
+   "n": "Osiergarth",
+   "k": "town",
+   "p": [
+    324,
+    541
+   ],
+   "d": "Basket and hurdle makers on the Sallow Burn. Half the grain in Carrick travels in something woven here."
+  },
+  {
+   "n": "Burnfold",
+   "k": "town",
+   "p": [
+    250,
+    566
+   ],
+   "d": "Hill lads coming down the Musterburn are fed, shod and counted here before they go north."
+  },
+  {
+   "n": "Gwenstead",
+   "k": "town",
+   "p": [
+    201,
+    634
+   ],
+   "d": "The upper market of the Gwennel. Walnuts, bacon and flour are sold under one long roof."
+  },
+  {
+   "n": "Caddowmouth",
+   "k": "town",
+   "p": [
+    152,
+    608
+   ],
+   "d": "Small boats bring fish and salt up to the capital from here. Anything bigger uses Merrack."
+  },
+  {
+   "n": "Rookhanger",
+   "k": "village",
+   "p": [
+    213,
+    570
+   ],
+   "d": "Charcoal burners on a wooded slope in the Marchwood. Their smoke is a better guide to the wind than any flag."
+  },
+  {
+   "n": "Kennelstow",
+   "k": "village",
+   "p": [
+    191,
+    567
+   ],
+   "d": "Breeds hounds for the marcher lords. Strangers are announced about a mile in advance."
+  },
+  {
+   "n": "Fallowdene",
+   "k": "village",
+   "p": [
+    173,
+    609
+   ],
+   "d": "Keeps the deer park on the lower Caddow. Venison is salted here every autumn for the levies."
+  },
+  {
+   "n": "Shellgarth",
+   "k": "village",
+   "p": [
+    161,
+    588
+   ],
+   "d": "A cockle and mussel village. The lanes are paved with shells, and bare feet are not advised."
+  },
+  {
+   "n": "Gangtide",
+   "k": "village",
+   "p": [
+    136,
+    742
+   ],
+   "d": "Named for the days when a parish walks its bounds. This one's bounds cross the disputed line, so the walk is now shorter."
+  },
+  {
+   "n": "Lentwood",
+   "k": "village",
+   "p": [
+    141,
+    731
+   ],
+   "d": "Loggers near the head of the Dithern. They float the winter's cut down to the coast when the snow melts."
+  },
+  {
+   "n": "Barleyrigg",
+   "k": "village",
+   "p": [
+    330,
+    599
+   ],
+   "d": "Long ploughed strips running down to the Wethern. The river waters them, since the rain seldom does."
+  },
+  {
+   "n": "Drybarn",
+   "k": "village",
+   "p": [
+    334,
+    546
+   ],
+   "d": "Settled by Vale farmers. Their barns stand on stone legs to keep out rats, and the neighbours have begun to copy them."
+  },
+  {
+   "n": "Ponyfold",
+   "k": "village",
+   "p": [
+    293,
+    587
+   ],
+   "d": "Rounds up the half-wild ponies of the Horse Tops each autumn. The stone pens are older than the houses."
+  },
+  {
+   "n": "Spelkholt",
+   "k": "village",
+   "p": [
+    303,
+    537
+   ],
+   "d": "Splits ash into shingles and hurdles at the edge of the Axewoods. A spelk is a splinter, and everyone here has had a few."
+  },
+  {
+   "n": "Mastholt",
+   "k": "village",
+   "p": [
+    163,
+    630
+   ],
+   "d": "Drives its pigs into the Walnut Shaws when the nuts and acorns fall. The hams go to Merrack."
+  },
+  {
+   "n": "Hobfoot",
+   "k": "village",
+   "p": [
+    184,
+    673
+   ],
+   "d": "The crossing on the Little Hob. Each spring the village finds its footbridge and carries it back."
+  },
+  {
+   "n": "Sheafdene",
+   "k": "village",
+   "p": [
+    196,
+    650
+   ],
+   "d": "A wheat village in a fold of the south-west. The Millgarth millers all want its custom, and it lets them wait."
+  },
+  {
+   "n": "Cocklestow",
+   "k": "village",
+   "p": [
+    160,
+    668
+   ],
+   "d": "A fishing village above the sands. Boats are dragged up by the same horses that race on Racing Strand."
+  },
+  {
+   "n": "Oxlaw",
+   "k": "village",
+   "p": [
+    243,
+    588
+   ],
+   "d": "Still ploughs with oxen, at the head of the Caddow. It lends teams to widows free of charge."
+  },
+  {
+   "n": "Longrigg",
+   "k": "village",
+   "p": [
+    272,
+    591
+   ],
+   "d": "Sheep and barley under the Levy Hills. The church tower doubles as a wool store."
+  },
+  {
+   "n": "Pelstead",
+   "k": "village",
+   "p": [
+    249,
+    610
+   ],
+   "d": "Cattle sleep downstairs and people upstairs, behind stone walls. Velmont is a short ride away, and raids go both ways."
   }
  ],
  "rivers": [
@@ -562,6 +791,91 @@
   [
    "Farhold",
    "Hardstane"
+  ],
+  [
+   "Carrick",
+   "Caddowgarth"
+  ],
+  [
+   "Caddowgarth",
+   "Fallowdene"
+  ],
+  [
+   "Fallowdene",
+   "Caddowmouth"
+  ],
+  [
+   "Ashford",
+   "Ashlaw"
+  ],
+  [
+   "Drovestone",
+   "Wethergard"
+  ],
+  [
+   "Meremarket",
+   "Merestone"
+  ],
+  [
+   "Osiergarth",
+   "Axeholt"
+  ],
+  [
+   "Osiergarth",
+   "Drybarn"
+  ],
+  [
+   "Tallywick",
+   "Burnfold"
+  ],
+  [
+   "Burnfold",
+   "Hollinford"
+  ],
+  [
+   "Millgarth",
+   "Gwenstead"
+  ],
+  [
+   "Gwenstead",
+   "Drovestone"
+  ],
+  [
+   "Hartrow",
+   "Kennelstow"
+  ],
+  [
+   "Axeholt",
+   "Spelkholt"
+  ],
+  [
+   "Hardstane",
+   "Gangtide"
+  ],
+  [
+   "Millgarth",
+   "Sheafdene"
+  ],
+  [
+   "Hobfoot",
+   "Wethermouth"
+  ],
+  [
+   "Cocklestow",
+   "Hobfoot"
+  ],
+  [
+   "Meremarket",
+   "Barleyrigg"
+  ],
+  [
+   "Tallywick",
+   "Longrigg"
+  ],
+  [
+   "Drovestone",
+   "Pelstead"
   ]
- ]
+ ],
+ "filled": 1
 }
