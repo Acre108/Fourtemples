@@ -1,0 +1,685 @@
+{
+ "id": "hal",
+ "tagline": "One great mountain, six rivers of ice and a single cart road to the top.",
+ "land": "Hallowmere is one round massif, highest in the middle, with the Fifth Temple on the summit. Six glaciers run out from the ice around it, and each feeds a river that leaves the country as soon as it can. Between the glaciers stand bare spurs. Outside them lies a broad ring of highland, cut by steep valleys where nearly everyone lives.",
+ "climate": "Cold at every height and season. Western slopes take the rain and the deepest snow. Eastern slopes are dry, bright and windy, and live on meltwater. The pilgrim road needs clearing from autumn to spring, and every household owes some weeks of it.",
+ "living": "Mines ring the mountain, and goats graze whatever is too steep to dig. Terraces grow barley, turnips and patience. It is never enough, so winter food comes up the pilgrim road from Porthaven. Tithes arrive the same way and go back down to Calderon's banks. Mule tracks link the outer valleys, but no wheel has survived one.",
+ "capital": {
+  "d": "Seat of House Pell and the Custodians, with the Conclave next door. The archive has six centuries of treaties and a list of who broke each one."
+ },
+ "known": {
+  "Fifth Temple": "Dormant, at the summit of the world. The Custodians sweep the steps daily and write down that nothing happened."
+ },
+ "ports": {},
+ "towns": [
+  {
+   "n": "Firstrest",
+   "k": "village",
+   "p": [
+    454,
+    568
+   ],
+   "d": "The first beds above the Pilgrim Pass."
+  },
+  {
+   "n": "Breadhallow",
+   "k": "town",
+   "p": [
+    467,
+    555
+   ],
+   "d": "The winter stores are counted and kept here, about halfway up the cart road."
+  },
+  {
+   "n": "Lowbell",
+   "k": "shrine",
+   "p": [
+    481,
+    541
+   ],
+   "d": "A hostel on the last stretch of the climb, with soup, a bench and a bell for lost pilgrims."
+  },
+  {
+   "n": "Mirrorside",
+   "k": "village",
+   "p": [
+    420,
+    559
+   ],
+   "d": "Reed-cutters and trout fishers beside the Mirror."
+  },
+  {
+   "n": "Pennorrin",
+   "k": "town",
+   "p": [
+    402,
+    503
+   ],
+   "d": "Market where the Orrin leaves the ice. Half the stalls trade in Ordanic, and all of them sell socks."
+  },
+  {
+   "n": "Ironcell",
+   "k": "mine",
+   "p": [
+    394,
+    462
+   ],
+   "d": "Good ore, dug since the first Custodians. The miners bless each new shaft."
+  },
+  {
+   "n": "Kozlinka",
+   "k": "village",
+   "p": [
+    446,
+    430
+   ],
+   "d": "Goat village with a Bohgarian name and forty kinds of cheese, one of them for visitors."
+  },
+  {
+   "n": "Thawmarket",
+   "k": "town",
+   "p": [
+    519,
+    386
+   ],
+   "d": "The chief market of the north side, on the Thawwater."
+  },
+  {
+   "n": "Pellcopper",
+   "k": "mine",
+   "p": [
+    549,
+    411
+   ],
+   "d": "A copper mine opened by House Pell, whose founders had prayed for silver."
+  },
+  {
+   "n": "Wardensgate",
+   "k": "fort",
+   "p": [
+    586,
+    430
+   ],
+   "d": "The eastern watch: two wardens, a gate and a notice."
+  },
+  {
+   "n": "Sorbhan",
+   "k": "mine",
+   "p": [
+    588,
+    470
+   ],
+   "d": "Lead and a little silver, worked by Darethi-speaking crews. They named it for the lead."
+  },
+  {
+   "n": "Barefoot",
+   "k": "town",
+   "p": [
+    595,
+    497
+   ],
+   "d": "Stands above First Step Lake, where eastern pilgrims wash their feet and local cobblers wait."
+  },
+  {
+   "n": "Tinslade",
+   "k": "mine",
+   "p": [
+    512,
+    589
+   ],
+   "d": "Tin and slate from the southern spurs. Most crews are Vale speakers."
+  },
+  {
+   "n": "Underhallow",
+   "k": "town",
+   "p": [
+    547,
+    588
+   ],
+   "d": "The warmest town in the country. Ore goes down from here and onions come up."
+  },
+  {
+   "n": "Lampsilver",
+   "k": "mine",
+   "p": [
+    532,
+    466
+   ],
+   "d": "Silver for the temple lamps, dug above the last grass."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Thawwater",
+   "pts": [
+    [
+     507,
+     413
+    ],
+    [
+     510,
+     405
+    ],
+    [
+     509,
+     397
+    ],
+    [
+     514,
+     388
+    ],
+    [
+     519,
+     379
+    ],
+    [
+     523,
+     371
+    ],
+    [
+     526,
+     361
+    ]
+   ],
+   "d": "Runs from the northern ice to the Zelna, white with ground rock in spring."
+  },
+  {
+   "n": "Kozna",
+   "pts": [
+    [
+     470,
+     431
+    ],
+    [
+     478,
+     423
+    ],
+    [
+     485,
+     413
+    ],
+    [
+     493,
+     405
+    ],
+    [
+     502,
+     400
+    ],
+    [
+     509,
+     397
+    ]
+   ],
+   "d": "A goat-country stream. Every pool in it belongs to a particular goat."
+  },
+  {
+   "n": "Morningwater",
+   "pts": [
+    [
+     566,
+     432
+    ],
+    [
+     562,
+     421
+    ],
+    [
+     559,
+     411
+    ],
+    [
+     554,
+     401
+    ],
+    [
+     549,
+     391
+    ],
+    [
+     543,
+     379
+    ],
+    [
+     545,
+     363
+    ]
+   ],
+   "d": "Drops off the north-east slopes to join the Kessen, turning ore hammers on the way."
+  },
+  {
+   "n": "The Long Water",
+   "pts": [
+    [
+     430,
+     442
+    ],
+    [
+     420,
+     449
+    ],
+    [
+     409,
+     455
+    ],
+    [
+     403,
+     465
+    ],
+    [
+     395,
+     476
+    ],
+    [
+     388,
+     487
+    ],
+    [
+     387,
+     499
+    ],
+    [
+     383,
+     512
+    ]
+   ],
+   "d": "Winds the length of the western valley to the Orrin and floods at the same time each year."
+  },
+  {
+   "n": "Gwenlas",
+   "pts": [
+    [
+     427,
+     523
+    ],
+    [
+     417,
+     526
+    ],
+    [
+     407,
+     523
+    ],
+    [
+     398,
+     518
+    ],
+    [
+     388,
+     513
+    ]
+   ],
+   "d": "A clear stream off the wet western slopes. Pennorrin brews with it and says so on the barrel."
+  },
+  {
+   "n": "Leadwater",
+   "pts": [
+    [
+     565,
+     460
+    ],
+    [
+     573,
+     468
+    ],
+    [
+     578,
+     478
+    ],
+    [
+     585,
+     486
+    ],
+    [
+     600,
+     498
+    ],
+    [
+     602,
+     507
+    ]
+   ],
+   "d": "Rises on the dry side and turns the wheels at Sorbhan. It runs low by late summer."
+  },
+  {
+   "n": "Meekwater",
+   "pts": [
+    [
+     553,
+     566
+    ],
+    [
+     561,
+     569
+    ],
+    [
+     570,
+     568
+    ],
+    [
+     579,
+     564
+    ],
+    [
+     588,
+     556
+    ]
+   ],
+   "d": "The gentlest river on the mountain, and so the only one with a proper meadow."
+  },
+  {
+   "n": "Tamberhead",
+   "pts": [
+    [
+     540,
+     591
+    ],
+    [
+     544,
+     595
+    ],
+    [
+     553,
+     602
+    ]
+   ],
+   "d": "Leaves the southern ice in a great hurry and becomes the Tamber."
+  },
+  {
+   "n": "Grace Water",
+   "pts": [
+    [
+     499,
+     563
+    ],
+    [
+     496,
+     573
+    ],
+    [
+     499,
+     583
+    ],
+    [
+     493,
+     593
+    ],
+    [
+     488,
+     602
+    ],
+    [
+     485,
+     611
+    ]
+   ],
+   "d": "The first miles of the Pilgrim Water. Bottles filled here cost more in Porthaven."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Low Terraces",
+   "k": "valley",
+   "p": [
+    478,
+    584
+   ],
+   "r": 9,
+   "d": "Barley and turnips on stone steps below the pilgrim road. Some fields are smaller than the farmer's coat."
+  },
+  {
+   "n": "The Goat Stairs",
+   "k": "hills",
+   "p": [
+    479,
+    403
+   ],
+   "r": 12,
+   "d": "Broken northern pasture climbing in ledges. People use the paths, but did not make them."
+  },
+  {
+   "n": "The Bare Altar",
+   "k": "range",
+   "p": [
+    458,
+    484
+   ],
+   "r": 13,
+   "d": "High empty spurs west of the temple. Nothing grows, and nobody has been told to try."
+  },
+  {
+   "n": "The Long Valley",
+   "k": "valley",
+   "p": [
+    410,
+    475
+   ],
+   "r": 9,
+   "d": "The mountain's wettest farmland, with stone barns and steep terraces."
+  },
+  {
+   "n": "Crookback Wood",
+   "k": "forest",
+   "p": [
+    371,
+    484
+   ],
+   "r": 8,
+   "d": "Pines bent double by the west wind. Shipwrights admire them and leave without buying."
+  },
+  {
+   "n": "The Hushed Moor",
+   "k": "moor",
+   "p": [
+    562,
+    446
+   ],
+   "r": 9,
+   "d": "Dry heath on the sheltered side. Sound carries so well that shepherds argue without getting up."
+  },
+  {
+   "n": "The Dry Shoulder",
+   "k": "hills",
+   "p": [
+    597,
+    449
+   ],
+   "r": 9,
+   "d": "Rain rarely gets this far over the mountain. Snowfields above it are watched like savings."
+  },
+  {
+   "n": "The Thin Meadows",
+   "k": "valley",
+   "p": [
+    566,
+    577
+   ],
+   "r": 7,
+   "d": "Hay country along the Meekwater. The grass is short and the sermons on gratitude are not."
+  },
+  {
+   "n": "The Last Hills",
+   "k": "hills",
+   "p": [
+    507,
+    606
+   ],
+   "r": 9,
+   "d": "The southern foot of the massif. Porters going home take their coats off here."
+  },
+  {
+   "n": "The Sixth Finger",
+   "k": "ice",
+   "p": [
+    527,
+    556
+   ],
+   "r": 6,
+   "d": "The southern glacier, left out of the old name for the ice."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Listener",
+   "k": "peak",
+   "p": [
+    478,
+    463
+   ],
+   "d": "A leaning summit with one shoulder raised. It is said to be waiting for the temple to say something."
+  },
+  {
+   "n": "Mount Contrition",
+   "k": "peak",
+   "p": [
+    563,
+    524
+   ],
+   "d": "Easy to climb and very hard to come down, which is the point of the name."
+  },
+  {
+   "n": "The Callgate",
+   "k": "gorge",
+   "p": [
+    388,
+    484
+   ],
+   "d": "The Long Water runs through a slot two mules wide. Drivers shout ahead and wait for an answer."
+  },
+  {
+   "n": "Seven Amens",
+   "k": "waterfall",
+   "p": [
+    549,
+    391
+   ],
+   "d": "Seven drops on the Morningwater. In a hard winter all seven freeze and can be climbed."
+  },
+  {
+   "n": "Cold Mercy",
+   "k": "spring",
+   "p": [
+    499,
+    563
+   ],
+   "d": "Source of the Grace Water. Drinking it is a blessing, and so is being allowed to stop."
+  },
+  {
+   "n": "The Lower Archive",
+   "k": "cave",
+   "p": [
+    499,
+    543
+   ],
+   "d": "Dry caves for papers the capital has no room for. There are eleven miles of shelf."
+  },
+  {
+   "n": "The Bishop's Carry",
+   "k": "wonder",
+   "p": [
+    456,
+    526
+   ],
+   "d": "An ice bridge over a deep crevasse. Bishops are carried across and told to mind their feet."
+  },
+  {
+   "n": "The Goat Bridge",
+   "k": "bridge",
+   "p": [
+    509,
+    398
+   ],
+   "d": "One plank wide, where the Kozna meets the Thawwater."
+  },
+  {
+   "n": "The Accord Table",
+   "k": "wonder",
+   "p": [
+    484,
+    490
+   ],
+   "d": "A flat rock where the victors are said to have signed the Accord. The ink froze twice."
+  },
+  {
+   "n": "The Wind's Choir",
+   "k": "ruin",
+   "p": [
+    556,
+    482
+   ],
+   "d": "A chapel that lost its roof to a gale. The singing improved, so nobody replaced it."
+  },
+  {
+   "n": "The Goat Door",
+   "k": "pass",
+   "p": [
+    434,
+    411
+   ],
+   "d": "A steep notch on the edge of Holt. Good for goats, letters and people with one bag."
+  }
+ ],
+ "coast": [],
+ "roads": [
+  [
+   "Firstrest",
+   "Mirrorside"
+  ],
+  [
+   "Mirrorside",
+   "Pennorrin"
+  ],
+  [
+   "Pennorrin",
+   "Ironcell"
+  ],
+  [
+   "Ironcell",
+   "Kozlinka"
+  ],
+  [
+   "Kozlinka",
+   "The Goat Door"
+  ],
+  [
+   "Kozlinka",
+   "The Goat Stairs"
+  ],
+  [
+   "The Goat Stairs",
+   "The Goat Bridge"
+  ],
+  [
+   "The Goat Bridge",
+   "Thawmarket"
+  ],
+  [
+   "Thawmarket",
+   "Pellcopper"
+  ],
+  [
+   "Pellcopper",
+   "Lampsilver"
+  ],
+  [
+   "Pellcopper",
+   "Wardensgate"
+  ],
+  [
+   "Wardensgate",
+   "Sorbhan"
+  ],
+  [
+   "Sorbhan",
+   "Barefoot"
+  ],
+  [
+   "Firstrest",
+   "Tinslade"
+  ],
+  [
+   "Tinslade",
+   "Underhallow"
+  ]
+ ]
+}

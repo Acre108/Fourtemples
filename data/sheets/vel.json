@@ -1,0 +1,699 @@
+{
+ "id": "vel",
+ "tagline": "Cattle on the hills, wheat in one valley, and six barns the neighbours can see.",
+ "land": "The Cattle Downs cross the country from west to east. North of them, the wheat valley drains to the Wethern. South of them, open grass runs down to the Sunken Sea, with oak forest in the wet west and dry scrub along the east and south. A ridge of iron-bearing highland follows the Strip Water, and the land narrows to a point at the Narrows.",
+ "climate": "Mild, with rain off the Strip Water. The western forest gets most of it, the downs take the rest, and the east makes do with wells. Snow lies on the downs for a few weeks. The south is warm enough for thyme and too dry for much else.",
+ "living": "Something comes in every season: cheese in spring, fish in summer, wheat in autumn and forest pork in winter. The southern highlands add a little iron. Herds winter on the southern grass and climb to the downs after lambing. Most of the surplus leaves by the harbour or the two high roads, at one price for everybody.",
+ "capital": {
+  "d": "A city run round its cattle market. The council hall keeps the Famine Table, where nobody sits and nothing is served."
+ },
+ "ports": {
+  "velp": {
+   "n": "Butter Quay",
+   "d": "Velmont's great harbour on the Sunken Sea. Grain for Aurenne and cheese for Calderon leave from opposite ends of it."
+  }
+ },
+ "towns": [
+  {
+   "n": "Cadwen",
+   "k": "town",
+   "p": [
+    250,
+    659
+   ],
+   "d": "Market town of the wheat valley. Prices are called in Ordanic and written down in Vale speech, and both are checked."
+  },
+  {
+   "n": "Cousins' Watch",
+   "k": "fort",
+   "p": [
+    241,
+    639
+   ],
+   "d": "Guards the high road from Carrick. Cattle raiders caught here all claim to be visiting family."
+  },
+  {
+   "n": "Drovers' Rest",
+   "k": "town",
+   "p": [
+    278,
+    671
+   ],
+   "d": "Where the high road tops the downs. It has eleven inns and pens for four thousand cattle, and the cattle sleep better."
+  },
+  {
+   "n": "Wheyford",
+   "k": "town",
+   "p": [
+    309,
+    637
+   ],
+   "d": "Cheese town on the Whey Beck."
+  },
+  {
+   "n": "Three Corners",
+   "k": "village",
+   "p": [
+    342,
+    590
+   ],
+   "d": "A ford on the Wethern close to Carrick and Porthaven. The inn takes three kinds of coin and trusts none of them."
+  },
+  {
+   "n": "Longwell",
+   "k": "town",
+   "p": [
+    368,
+    655
+   ],
+   "d": "Grew up round the deepest well in the dry east. Cattle drink first, then horses, then guests."
+  },
+  {
+   "n": "Openbarn",
+   "k": "town",
+   "p": [
+    345,
+    713
+   ],
+   "d": "Holds one of the six public storehouses. Anyone may walk in each spring to see how full it is, and everyone does."
+  },
+  {
+   "n": "Herringate",
+   "k": "port",
+   "p": [
+    411,
+    726
+   ],
+   "d": "Fishing port at the mouth of the Churn. In summer the whole town smokes, and so does the fish."
+  },
+  {
+   "n": "Pannage",
+   "k": "town",
+   "p": [
+    235,
+    696
+   ],
+   "d": "Forest town named for the right to feed pigs on acorns. Its hams travel farther than its people."
+  },
+  {
+   "n": "Hog Landing",
+   "k": "port",
+   "p": [
+    201,
+    720
+   ],
+   "d": "Ships salt pork and oak down the Strip Water. The pigs walk here by themselves, more or less."
+  },
+  {
+   "n": "Candlepit",
+   "k": "mine",
+   "p": [
+    262,
+    755
+   ],
+   "d": "Iron mine in the highlands. Shifts are measured in candles, and the owners buy long ones."
+  },
+  {
+   "n": "Gracemarket",
+   "k": "town",
+   "p": [
+    314,
+    754
+   ],
+   "d": "Serevani market where the Saltgate road crosses the Lenten. Iron goes out and flour comes in."
+  },
+  {
+   "n": "Halfpsalm",
+   "k": "port",
+   "p": [
+    373,
+    773
+   ],
+   "d": "A Serevani fishing town. The church still has Aurenne's crown over the door, and the catch still goes to Velmont's market."
+  },
+  {
+   "n": "Standfast",
+   "k": "fort",
+   "p": [
+    336,
+    796
+   ],
+   "d": "Looks over the Narrows at Aurenne. It is named for Velmont's stand in the rebellion."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Churn",
+   "pts": [
+    [
+     297,
+     672
+    ],
+    [
+     298,
+     684
+    ],
+    [
+     303,
+     697
+    ],
+    [
+     317,
+     707
+    ],
+    [
+     338,
+     710
+    ],
+    [
+     362,
+     716
+    ],
+    [
+     384,
+     715
+    ],
+    [
+     399,
+     720
+    ],
+    [
+     411,
+     723
+    ]
+   ],
+   "d": "Velmont's own river, from the downs past the capital to the Sunken Sea. It runs white after rain on the chalk."
+  },
+  {
+   "n": "Pail Brook",
+   "pts": [
+    [
+     346,
+     676
+    ],
+    [
+     349,
+     686
+    ],
+    [
+     350,
+     697
+    ],
+    [
+     355,
+     706
+    ],
+    [
+     362,
+     716
+    ]
+   ],
+   "d": "Waters the herds on their way to market. Drovers stop here before the toll roads."
+  },
+  {
+   "n": "Tarrow",
+   "pts": [
+    [
+     291,
+     658
+    ],
+    [
+     278,
+     651
+    ],
+    [
+     264,
+     650
+    ],
+    [
+     251,
+     655
+    ],
+    [
+     240,
+     662
+    ],
+    [
+     227,
+     666
+    ],
+    [
+     210,
+     669
+    ]
+   ],
+   "d": "The river of the wheat valley. It turns nineteen mills before it reaches the Wethern."
+  },
+  {
+   "n": "Whey Beck",
+   "pts": [
+    [
+     322,
+     657
+    ],
+    [
+     317,
+     647
+    ],
+    [
+     309,
+     634
+    ],
+    [
+     304,
+     624
+    ],
+    [
+     298,
+     614
+    ]
+   ],
+   "d": "Runs north off the downs through the dairies. By Wheyford it is slightly cloudy, and trout grow fat in it."
+  },
+  {
+   "n": "Dustbourne",
+   "pts": [
+    [
+     366,
+     639
+    ],
+    [
+     356,
+     630
+    ],
+    [
+     345,
+     625
+    ],
+    [
+     334,
+     618
+    ],
+    [
+     323,
+     612
+    ]
+   ],
+   "d": "A stream of the dry east, empty for much of the year."
+  },
+  {
+   "n": "Mast Water",
+   "pts": [
+    [
+     256,
+     676
+    ],
+    [
+     250,
+     687
+    ],
+    [
+     238,
+     698
+    ],
+    [
+     226,
+     706
+    ],
+    [
+     213,
+     714
+    ],
+    [
+     200,
+     721
+    ]
+   ],
+   "d": "Brown with oak leaves from end to end. It floats timber down to Hog Landing."
+  },
+  {
+   "n": "Lenten",
+   "pts": [
+    [
+     272,
+     751
+    ],
+    [
+     287,
+     748
+    ],
+    [
+     304,
+     751
+    ],
+    [
+     323,
+     756
+    ],
+    [
+     344,
+     753
+    ],
+    [
+     366,
+     756
+    ],
+    [
+     389,
+     762
+    ]
+   ],
+   "d": "The only lasting river in the dry south. It thins to a trickle each summer but has never quite failed."
+  },
+  {
+   "n": "Ladle Beck",
+   "pts": [
+    [
+     244,
+     737
+    ],
+    [
+     240,
+     741
+    ],
+    [
+     236,
+     746
+    ],
+    [
+     232,
+     751
+    ]
+   ],
+   "d": "A short, steep stream that falls from the highlands almost straight into the Strip Water."
+  },
+  {
+   "n": "Penance",
+   "pts": [
+    [
+     288,
+     773
+    ],
+    [
+     302,
+     779
+    ],
+    [
+     317,
+     780
+    ],
+    [
+     333,
+     784
+    ],
+    [
+     351,
+     790
+    ]
+   ],
+   "d": "Runs red from the iron ground. Pilgrims once washed in it and came out looking worse."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Bread Valley",
+   "k": "valley",
+   "p": [
+    281,
+    642
+   ],
+   "r": 11,
+   "d": "The one good wheat valley, sheltered between the Levy Hills and the downs. Its harvest sets the mood of the whole council."
+  },
+  {
+   "n": "The Mastwood",
+   "k": "forest",
+   "p": [
+    218,
+    696
+   ],
+   "r": 12,
+   "d": "Warm oak forest full of pigs. In winter each village marks its own by the ears and argues about the rest."
+  },
+  {
+   "n": "The Calving Ground",
+   "k": "plain",
+   "p": [
+    330,
+    634
+   ],
+   "r": 11,
+   "d": "Soft northern grass where the herds drop their calves. Council meetings wait until they have finished."
+  },
+  {
+   "n": "The Thirsty Side",
+   "k": "plain",
+   "p": [
+    382,
+    668
+   ],
+   "r": 13,
+   "d": "Dry scrub towards Porthaven, good for goats and hard on cartwheels. Every well has an owner and a price."
+  },
+  {
+   "n": "The Winter Grass",
+   "k": "plain",
+   "p": [
+    272,
+    712
+   ],
+   "r": 14,
+   "d": "Open pasture that keeps growing when the downs are white. The herds come down to it in autumn."
+  },
+  {
+   "n": "Buttermilk Meadows",
+   "k": "plain",
+   "p": [
+    380,
+    703
+   ],
+   "r": 10,
+   "d": "Wet meadows by the lower Churn, cut for hay twice a year. The best butter in the Vale starts here."
+  },
+  {
+   "n": "The Iron Brow",
+   "k": "range",
+   "p": [
+    270,
+    768
+   ],
+   "r": 10,
+   "d": "Highland along the Strip Water. The seaward side is green and dripping, and the landward side is bare."
+  },
+  {
+   "n": "The Fasting Ground",
+   "k": "plain",
+   "p": [
+    354,
+    738
+   ],
+   "r": 14,
+   "d": "Thorn and thyme from the highlands to the sea. The bees do well out of it and nobody else does."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Burnt Carts",
+   "k": "ruin",
+   "p": [
+    284,
+    689
+   ],
+   "d": "Iron tyres in the grass, where farmers burned the carts of the Famine Tithe. Nobody mows here."
+  },
+  {
+   "n": "Droveway Bridge",
+   "k": "bridge",
+   "p": [
+    233,
+    629
+   ],
+   "d": "Carries the Carrick road over the Wethern. Cattle are driven across it to market."
+  },
+  {
+   "n": "Moonlight Gap",
+   "k": "pass",
+   "p": [
+    262,
+    623
+   ],
+   "d": "A dip in the Levy Hills just wide enough for two cows. It is much used, and only at night."
+  },
+  {
+   "n": "The Great Lick",
+   "k": "wonder",
+   "p": [
+    345,
+    657
+   ],
+   "d": "A block of rock salt as big as a barn, licked into curves by centuries of cattle."
+  },
+  {
+   "n": "The Cheese Caves",
+   "k": "cave",
+   "p": [
+    319,
+    667
+   ],
+   "d": "Cool chalk tunnels holding forty thousand cheeses. The oldest is older than the Compact and is not for sale."
+  },
+  {
+   "n": "Ladle Falls",
+   "k": "waterfall",
+   "p": [
+    238,
+    743
+   ],
+   "d": "Ladle Beck drops off the highland in a long curved spout. Ships in the Strip Water fill barrels nearby."
+  },
+  {
+   "n": "The Old Steward",
+   "k": "peak",
+   "p": [
+    285,
+    783
+   ],
+   "d": "The highest top in the southern highlands. Cloud on it means rain in Velmont, or at least an argument about rain."
+  },
+  {
+   "n": "Evening Light",
+   "k": "light",
+   "p": [
+    396,
+    753
+   ],
+   "d": "Lit at dusk to bring the fishing boats home."
+  },
+  {
+   "n": "The Old Tithe Office",
+   "k": "ruin",
+   "p": [
+    291,
+    731
+   ],
+   "d": "Aurenne's old tithe office, stripped in the rebellion. The roof went to a cowshed."
+  },
+  {
+   "n": "The Dry Font",
+   "k": "spring",
+   "p": [
+    343,
+    771
+   ],
+   "d": "A spring that rises in a stone basin on some feast days and not others. The priests keep careful notes."
+  },
+  {
+   "n": "The Red Cut",
+   "k": "gorge",
+   "p": [
+    306,
+    779
+   ],
+   "d": "The Penance has sliced down to raw iron ore here. Compasses are no use, and neither are most guides."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Skillet Bay",
+   "k": "bay",
+   "p": [
+    419,
+    736
+   ],
+   "d": "Round, shallow and warm by midsummer, when the herring come in and the whole coast stops for them."
+  },
+  {
+   "n": "Cape Plenty",
+   "k": "cape",
+   "p": [
+    414,
+    716
+   ],
+   "d": "The low green headland that ships from Calderon see first, usually with cows on it."
+  },
+  {
+   "n": "Hog Cove",
+   "k": "bay",
+   "p": [
+    203,
+    733
+   ],
+   "d": "Muddy anchorage south of Hog Landing."
+  },
+  {
+   "n": "The Flat Strand",
+   "k": "beach",
+   "p": [
+    368,
+    787
+   ],
+   "d": "Flat, empty sand facing Aurenne. On clear days each shore can count the other's boats."
+  }
+ ],
+ "roads": [
+  [
+   "Cadwen",
+   "Cousins' Watch"
+  ],
+  [
+   "Cadwen",
+   "Drovers' Rest"
+  ],
+  [
+   "Wheyford",
+   "Velmont"
+  ],
+  [
+   "Wheyford",
+   "Cadwen"
+  ],
+  [
+   "Wheyford",
+   "Three Corners"
+  ],
+  [
+   "Longwell",
+   "Butter Quay"
+  ],
+  [
+   "Longwell",
+   "Wheyford"
+  ],
+  [
+   "Openbarn",
+   "Velmont"
+  ],
+  [
+   "Openbarn",
+   "Herringate"
+  ],
+  [
+   "Herringate",
+   "Butter Quay"
+  ],
+  [
+   "Pannage",
+   "Velmont"
+  ],
+  [
+   "Pannage",
+   "Hog Landing"
+  ],
+  [
+   "Pannage",
+   "Cadwen"
+  ],
+  [
+   "Candlepit",
+   "Gracemarket"
+  ],
+  [
+   "Gracemarket",
+   "Halfpsalm"
+  ],
+  [
+   "Standfast",
+   "Halfpsalm"
+  ]
+ ]
+}

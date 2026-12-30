@@ -1,0 +1,491 @@
+{
+ "id": "bra",
+ "tagline": "Cork, wheat and garrisons, on watch for an enemy who last came two hundred years ago.",
+ "land": "Brannoch lies along the Tamber, between cork woods in the west and the Shieldback in the east. The middle is open wheat country, green wherever a ditch reaches and brown where it stops. The south is thorn scrub, crossed from well to well. Cliffs line the Sunken Sea, so its only harbour, Swordhaven, stands on Aurenne's land.",
+ "climate": "Warm and mostly dry. Rain from the west wets the cork woods, crosses the plain without stopping and falls on the Shieldback, which sends some of it back as streams. Southern brooks run in spring and are dust by midsummer.",
+ "living": "Wheat from the ditches, cork from the woods and iron from the Shieldback. Calderon pays for escorts on the trade road. Nearly every family has somebody in the garrisons, and wages come home more reliably than the pensions do. Water is shared before business is discussed.",
+ "capital": {
+  "d": "Seat of House Brannagh, built as a camp and never quite unpacked. The streets are straight and the wells have sentries."
+ },
+ "ports": {},
+ "towns": [
+  {
+   "n": "Threesummers",
+   "k": "town",
+   "p": [
+    590,
+    767
+   ],
+   "d": "Holds the Tamber crossing on the Qareth road. It is named after the campaign, and most of its inns are too."
+  },
+  {
+   "n": "Priorsmill",
+   "k": "town",
+   "p": [
+    580,
+    741
+   ],
+   "d": "Mill town where the Corkwater meets the Tamber. The first mills belonged to a priory."
+  },
+  {
+   "n": "Cork Muster",
+   "k": "town",
+   "p": [
+    530,
+    743
+   ],
+   "d": "Strips, boils and presses the cork harvest. Every bottle in Serevan is stopped with something from here."
+  },
+  {
+   "n": "Wardcross",
+   "k": "town",
+   "p": [
+    554,
+    701
+   ],
+   "d": "Where Calderon's wagons meet their escorts. Prices are called in Vale speech and argued in Serevani."
+  },
+  {
+   "n": "Vesting",
+   "k": "village",
+   "p": [
+    532,
+    787
+   ],
+   "d": "Brannoch's rulers change out of armour here on the way to be anointed."
+  },
+  {
+   "n": "Haltwell",
+   "k": "town",
+   "p": [
+    581,
+    799
+   ],
+   "d": "The last sure water on the ride south. Horses drink first, then children, then officers."
+  },
+  {
+   "n": "Fordkeep",
+   "k": "fort",
+   "p": [
+    610,
+    826
+   ],
+   "d": "Watches the lower Tamber. The garrison has learned to fish, since nothing else comes over the river."
+  },
+  {
+   "n": "Gatehold",
+   "k": "fort",
+   "p": [
+    624,
+    763
+   ],
+   "d": "The fort on the Qareth road, below the gap in the hills. Its gate is oiled every morning, whether or not it opens."
+  },
+  {
+   "n": "Deepwatch",
+   "k": "mine",
+   "p": [
+    624,
+    744
+   ],
+   "d": "Iron mine in the Shieldback. Shifts are called watches, and the foreman inspects boots."
+  },
+  {
+   "n": "Old Vasharan",
+   "k": "village",
+   "p": [
+    609,
+    777
+   ],
+   "d": "Orchards between the Tamber and the Cassia. People speak Veyrish at home and Serevani at the gate."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Corkwater",
+   "pts": [
+    [
+     512,
+     744
+    ],
+    [
+     522,
+     739
+    ],
+    [
+     534,
+     738
+    ],
+    [
+     546,
+     736
+    ],
+    [
+     558,
+     737
+    ],
+    [
+     570,
+     734
+    ],
+    [
+     584,
+     736
+    ]
+   ],
+   "d": "Rises in the Cork Hills and runs brown with bark. Tanners are fond of it and nobody else drinks it twice."
+  },
+  {
+   "n": "Sharewater",
+   "pts": [
+    [
+     501,
+     760
+    ],
+    [
+     514,
+     762
+    ],
+    [
+     528,
+     758
+    ],
+    [
+     542,
+     762
+    ],
+    [
+     556,
+     768
+    ],
+    [
+     570,
+     770
+    ],
+    [
+     584,
+     777
+    ],
+    [
+     595,
+     779
+    ],
+    [
+     604.7,
+     784
+    ]
+   ],
+   "d": "The capital's river. Its water is measured out by the hour, and the sluice-keepers outrank most captains."
+  },
+  {
+   "n": "Shortwater",
+   "pts": [
+    [
+     534,
+     796
+    ],
+    [
+     548,
+     794
+    ],
+    [
+     562,
+     799
+    ],
+    [
+     576,
+     803
+    ],
+    [
+     590,
+     803
+    ],
+    [
+     602,
+     808
+    ],
+    [
+     613,
+     809
+    ]
+   ],
+   "d": "Strong in spring and a string of pools by harvest. Every pool has a name and a rota."
+  },
+  {
+   "n": "Lammas Brook",
+   "pts": [
+    [
+     560,
+     820
+    ],
+    [
+     572,
+     818
+    ],
+    [
+     586,
+     823
+    ],
+    [
+     600,
+     831
+    ],
+    [
+     614,
+     834
+    ]
+   ],
+   "d": "Runs through winter and spring, and is usually dry by Lammas."
+  },
+  {
+   "n": "Drummer's Beck",
+   "pts": [
+    [
+     618,
+     734
+    ],
+    [
+     611,
+     739
+    ],
+    [
+     608,
+     746
+    ],
+    [
+     602,
+     750
+    ],
+    [
+     597,
+     754
+    ]
+   ],
+   "d": "Falls off the Shieldback after rain, loudly enough to be heard in Priorsmill."
+  },
+  {
+   "n": "Muster Beck",
+   "pts": [
+    [
+     586,
+     692
+    ],
+    [
+     581,
+     699
+    ],
+    [
+     581,
+     707
+    ],
+    [
+     577,
+     715
+    ],
+    [
+     577,
+     724
+    ]
+   ],
+   "d": "Cold all year. Recruits are marched up it to learn about wet feet."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Corkwood",
+   "k": "forest",
+   "p": [
+    530,
+    725
+   ],
+   "r": 14,
+   "d": "Cork oak, stripped once every nine years. The bare trunks are painted with the year, so the wood keeps its own calendar."
+  },
+  {
+   "n": "The Cork Hills",
+   "k": "hills",
+   "p": [
+    510,
+    752
+   ],
+   "r": 9,
+   "d": "Low wooded hills that catch the first of the rain. Pigs, charcoal and retired sergeants."
+  },
+  {
+   "n": "The Ditchlands",
+   "k": "plain",
+   "p": [
+    553,
+    777
+   ],
+   "r": 9,
+   "d": "The best wheat in the kingdom, cut by straight ditches. The same crews dig the ditches and the earthworks."
+  },
+  {
+   "n": "The Long Ride",
+   "k": "plain",
+   "p": [
+    570,
+    812
+   ],
+   "r": 13,
+   "d": "Thorn scrub and goat tracks. Distances are given in wells, and a wise rider asks which ones are full."
+  },
+  {
+   "n": "The Buckler",
+   "k": "range",
+   "p": [
+    581,
+    682
+   ],
+   "r": 10,
+   "d": "Brannoch's side of the Shieldback, steep and streaked with iron. Clouds stop here most afternoons."
+  },
+  {
+   "n": "The Rainfoot",
+   "k": "hills",
+   "p": [
+    594,
+    727
+   ],
+   "r": 8,
+   "d": "Green foothills under the mountains. Garrison horses are sent here to get fat and return unwilling."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Third Summer",
+   "k": "battlefield",
+   "p": [
+    602,
+    795
+   ],
+   "d": "Where House Brannagh finally stopped Veyr. Farmers still plough up buckles and hand them in at Haltwell."
+  },
+  {
+   "n": "The Hanging Well",
+   "k": "spring",
+   "p": [
+    553,
+    789
+   ],
+   "d": "The law on sharing water is carved round its rim. So is the penalty."
+  },
+  {
+   "n": "The Grandmothers' Fort",
+   "k": "wonder",
+   "p": [
+    541,
+    752
+   ],
+   "d": "A turf castle rebuilt each spring so that children can storm it. The grandmothers mark their tactics."
+  },
+  {
+   "n": "The Beadhouse",
+   "k": "wonder",
+   "p": [
+    536,
+    710
+   ],
+   "d": "When an officer dies, the cord of beads is hung here. The keepers put up new hooks last autumn."
+  },
+  {
+   "n": "The Pommel",
+   "k": "peak",
+   "p": [
+    601,
+    715
+   ],
+   "d": "A round summit with a beacon on top. On a clear day it can be seen from the capital, and is checked."
+  },
+  {
+   "n": "Drummers' Falls",
+   "k": "waterfall",
+   "p": [
+    611,
+    739
+   ],
+   "d": "Three short drops and a long one. The steady beat gives the falls their name."
+  },
+  {
+   "n": "Riders' Bridge",
+   "k": "bridge",
+   "p": [
+    556,
+    736
+   ],
+   "d": "The Calderon road's bridge over the Corkwater, built wide enough for three riders side by side."
+  },
+  {
+   "n": "The Scabbard",
+   "k": "gorge",
+   "p": [
+    617,
+    784
+   ],
+   "d": "A narrow cut where the Cassia leaves the hills. A sword is thrown in for every retired commander."
+  }
+ ],
+ "coast": [
+  {
+   "n": "The Breastwork",
+   "k": "cape",
+   "p": [
+    504,
+    732
+   ],
+   "d": "Sheer cliffs above the Sunken Sea. There is a fine view and nowhere to land a boat, though recruits are still made to look."
+  },
+  {
+   "n": "Sentry Bay",
+   "k": "bay",
+   "p": [
+    484,
+    744
+   ],
+   "d": "Open water under the cliffs. Ships wave as they pass, and sentries are forbidden to wave back."
+  }
+ ],
+ "roads": [
+  [
+   "Brannoch",
+   "Cork Muster"
+  ],
+  [
+   "Brannoch",
+   "Priorsmill"
+  ],
+  [
+   "Priorsmill",
+   "Threesummers"
+  ],
+  [
+   "Wardcross",
+   "The Beadhouse"
+  ],
+  [
+   "Gatehold",
+   "Deepwatch"
+  ],
+  [
+   "Threesummers",
+   "Old Vasharan"
+  ],
+  [
+   "Vesting",
+   "The Hanging Well"
+  ],
+  [
+   "The Hanging Well",
+   "Haltwell"
+  ],
+  [
+   "Haltwell",
+   "Fordkeep"
+  ],
+  [
+   "Gatehold",
+   "Threesummers"
+  ]
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "id": "aur",
+ "tagline": "Green fields over old fire, with the Southern Temple burning in the middle.",
+ "land": "Aurenne is in three parts. The heartland lies between the Sunken Sea and the southern ocean, wooded in the west and open round the temple. The Emberland, across a narrow sound, is black rock and forest under Mount Aurel, tied to Qareth by a neck of land. The third part is the middle and south of the contested strip.",
+ "climate": "Warm and damp, though the Ice Wall is close. Heat rising from the Underfire keeps frost off the fields and fills the winter with fog. Rain comes from the west and thins out towards Brannoch.",
+ "living": "Timber, fish and one real stretch of wheat beside the temple. Black soil under the Emberland grows vines and beans. The rest of the bread comes over the Narrows from Velmont, which Aurenne would rather not discuss.",
+ "capital": {
+  "d": "Seat of House Aurel. The Sovereign's processions start here and end at the temple."
+ },
+ "known": {
+  "Southern Temple": "Lit, and never out of House Aurel's hands. The Sovereign carries the first sheaf in here at harvest."
+ },
+ "ports": {
+  "aurp": {
+   "n": "Narrowhythe",
+   "d": "The Sunken Sea harbour, where Velmont's grain comes ashore."
+  },
+  "aurs": {
+   "n": "Midsummer Quay",
+   "d": "The southern fishing harbour. The Sovereign blesses the fleet here each midsummer."
+  },
+  "brap": {
+   "n": "Swordhaven",
+   "d": "On Aurenne's land, but it is Brannoch's only usable harbour. Aurenne reminds them of this."
+  },
+  "astr": {
+   "n": "Eastclaim",
+   "d": "The strip's landing on the mainland side, facing Velmont."
+  }
+ },
+ "towns": [
+  {
+   "n": "Firstsheaf",
+   "k": "town",
+   "p": [
+    517,
+    824
+   ],
+   "d": "The market of the temple wheatlands. The first sheaf of every harvest is cut here."
+  },
+  {
+   "n": "Plainsong",
+   "k": "town",
+   "p": [
+    452,
+    794
+   ],
+   "d": "Where nobles' children learn singing and spellcraft before they learn to ride."
+  },
+  {
+   "n": "Canticle",
+   "k": "town",
+   "p": [
+    398,
+    838
+   ],
+   "d": "Timber town on the Versicle. Its saws keep time with the temple bells."
+  },
+  {
+   "n": "Tithebarn",
+   "k": "village",
+   "p": [
+    476,
+    838
+   ],
+   "d": "Named for the great barn that held the Famine Tithe. It is still kept swept, and still empty."
+  },
+  {
+   "n": "Lauds",
+   "k": "village",
+   "p": [
+    426,
+    787
+   ],
+   "d": "A woodland village that rings the first bell of the day."
+  },
+  {
+   "n": "Vesper",
+   "k": "port",
+   "p": [
+    520,
+    871
+   ],
+   "d": "A small harbour in the south, known for smoked fish and evening fog."
+  },
+  {
+   "n": "Cinderhythe",
+   "k": "port",
+   "p": [
+    606,
+    879
+   ],
+   "d": "The landing for the Emberland, on a beach of black sand."
+  },
+  {
+   "n": "Penitence",
+   "k": "town",
+   "p": [
+    566,
+    915
+   ],
+   "d": "Lords who let a village starve once served their year here. Now it presses wine."
+  },
+  {
+   "n": "Blackmantle",
+   "k": "village",
+   "p": [
+    668,
+    902
+   ],
+   "d": "Farms on the ash slopes below Mount Aurel. The soil is worth the risk."
+  },
+  {
+   "n": "Far Vigil",
+   "k": "fort",
+   "p": [
+    745,
+    846
+   ],
+   "d": "The eastern watch, built to look for Veyrish sails and never pulled down."
+  },
+  {
+   "n": "Halfclaim",
+   "k": "fort",
+   "p": [
+    172,
+    757
+   ],
+   "d": "Faces Carrick across the disputed line. Both garrisons buy eggs from the same farm."
+  },
+  {
+   "n": "Oldcustom",
+   "k": "town",
+   "p": [
+    207,
+    780
+   ],
+   "d": "Chief town of the strip. Half its streets have a Serevani name and an Ordanic one."
+  },
+  {
+   "n": "Kettleside",
+   "k": "village",
+   "p": [
+    280,
+    862
+   ],
+   "d": "Fishing village beside the warm crater lake. Its nets never freeze."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Blessing",
+   "pts": [
+    [
+     543,
+     826
+    ],
+    [
+     528,
+     834
+    ],
+    [
+     506,
+     832
+    ],
+    [
+     486,
+     829
+    ],
+    [
+     466,
+     833
+    ],
+    [
+     450,
+     844
+    ],
+    [
+     440,
+     854
+    ],
+    [
+     433,
+     862
+    ]
+   ],
+   "d": "Rises in the temple wheatlands and is blessed at every bridge. It gives Aurenne its best soil."
+  },
+  {
+   "n": "Psalter",
+   "pts": [
+    [
+     474,
+     806
+    ],
+    [
+     462,
+     799
+    ],
+    [
+     446,
+     788
+    ],
+    [
+     440,
+     778
+    ],
+    [
+     433,
+     768
+    ],
+    [
+     427,
+     759
+    ]
+   ],
+   "d": "A short river to the Sunken Sea, lined with schools and orchards."
+  },
+  {
+   "n": "Versicle",
+   "pts": [
+    [
+     418,
+     831
+    ],
+    [
+     406,
+     837
+    ],
+    [
+     393,
+     845
+    ],
+    [
+     381,
+     851
+    ],
+    [
+     374,
+     860
+    ],
+    [
+     378,
+     878
+    ]
+   ],
+   "d": "Carries logs from the Sungrove to the southern ocean."
+  },
+  {
+   "n": "Cinder Rill",
+   "pts": [
+    [
+     640,
+     898
+    ],
+    [
+     622,
+     906
+    ],
+    [
+     602,
+     913
+    ],
+    [
+     584,
+     922
+    ],
+    [
+     570,
+     932
+    ],
+    [
+     560,
+     946
+    ]
+   ],
+   "d": "Runs grey with ash after every tremor on Mount Aurel."
+  },
+  {
+   "n": "Warmwater",
+   "pts": [
+    [
+     652,
+     885
+    ],
+    [
+     660,
+     878
+    ],
+    [
+     668,
+     871
+    ],
+    [
+     676,
+     866
+    ]
+   ],
+   "d": "A stream too hot to drink at its source and just right for bathing at its mouth."
+  },
+  {
+   "n": "Vigil Beck",
+   "pts": [
+    [
+     722,
+     836
+    ],
+    [
+     734,
+     844
+    ],
+    [
+     742,
+     853
+    ],
+    [
+     748,
+     863
+    ],
+    [
+     752,
+     873
+    ]
+   ],
+   "d": "The only sweet water in the far east of the kingdom."
+  },
+  {
+   "n": "Claimwater",
+   "pts": [
+    [
+     176,
+     768
+    ],
+    [
+     184,
+     778
+    ],
+    [
+     192,
+     787
+    ],
+    [
+     202,
+     797
+    ],
+    [
+     217,
+     807
+    ]
+   ],
+   "d": "Rises beside the disputed line, so Carrick complains whenever it is dammed."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Sungrove",
+   "k": "forest",
+   "p": [
+    404,
+    812
+   ],
+   "r": 15,
+   "d": "Warm oak and laurel that belongs to the crown. Felling a tree needs a prayer and a permit."
+  },
+  {
+   "n": "The Temple Wheat",
+   "k": "plain",
+   "p": [
+    492,
+    818
+   ],
+   "r": 12,
+   "d": "The kingdom's one great wheatland, spread round the Southern Temple. It came in thin two years ago."
+  },
+  {
+   "n": "The Warm Ground",
+   "k": "lava",
+   "p": [
+    508,
+    839
+   ],
+   "r": 9,
+   "d": "Bare, steaming earth south of the temple. Seed sprouts a month early at its edges."
+  },
+  {
+   "n": "The Emberland",
+   "k": "forest",
+   "p": [
+    548,
+    928
+   ],
+   "r": 14,
+   "d": "Forest over old lava, cut off from the heartland by the sound."
+  },
+  {
+   "n": "Aurel's Skirts",
+   "k": "lava",
+   "p": [
+    612,
+    893
+   ],
+   "r": 12,
+   "d": "Black fields of old flows. Each has the name of the ruler it interrupted."
+  },
+  {
+   "n": "The Farwood",
+   "k": "forest",
+   "p": [
+    768,
+    850
+   ],
+   "r": 14,
+   "d": "Damp forest at the end of the kingdom, where few priests bother to go."
+  },
+  {
+   "n": "The Claimwood",
+   "k": "forest",
+   "p": [
+    214,
+    792
+   ],
+   "r": 11,
+   "d": "The strip's best timber, counted by two sets of foresters."
+  },
+  {
+   "n": "The Thornlands",
+   "k": "plain",
+   "p": [
+    548,
+    848
+   ],
+   "r": 9,
+   "d": "Dry scrub along the Brannoch border. The rain gives out here."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Bishop's Bath",
+   "k": "spring",
+   "p": [
+    492,
+    845
+   ],
+   "d": "Hot pools where the Conclave's envoys are taken to improve their mood."
+  },
+  {
+   "n": "The Black Stair",
+   "k": "wonder",
+   "p": [
+    584,
+    902
+   ],
+   "d": "Six-sided columns of rock stepping into the hills. Pilgrims climb them on their knees."
+  },
+  {
+   "n": "The Broken Hall",
+   "k": "ruin",
+   "p": [
+    401,
+    789
+   ],
+   "d": "A roofless customs hall, left as it stood when Velmont rebelled. Schoolchildren are brought to see it."
+  },
+  {
+   "n": "Procession Bridge",
+   "k": "bridge",
+   "p": [
+    466,
+    834
+   ],
+   "d": "Seven arches over the Blessing, wide enough for the Sovereign's whole household."
+  },
+  {
+   "n": "The Hearthmouth",
+   "k": "cave",
+   "p": [
+    650,
+    896
+   ],
+   "d": "A lava tunnel that breathes warm air. The temple has sealed it twice."
+  },
+  {
+   "n": "The Drowned Chapel",
+   "k": "ruin",
+   "p": [
+    270,
+    838
+   ],
+   "d": "Half swallowed when the Kettle last stirred. Its bell is still heard before a tremor."
+  },
+  {
+   "n": "Vigil Light",
+   "k": "light",
+   "p": [
+    785,
+    844
+   ],
+   "d": "The easternmost flame in Serevan. Mirevale's smugglers find it very useful."
+  },
+  {
+   "n": "The Two Stones",
+   "k": "wonder",
+   "p": [
+    161,
+    764
+   ],
+   "d": "Two boundary stones forty paces apart, one from each kingdom."
+  },
+  {
+   "n": "The Emberneck",
+   "k": "pass",
+   "p": [
+    666,
+    858
+   ],
+   "d": "The only land between the Emberland and Qareth, a few kilometres wide. Each side has a customs hut."
+  },
+  {
+   "n": "Poet's Leap",
+   "k": "waterfall",
+   "p": [
+    602,
+    913
+   ],
+   "d": "The falls where an anonymous poet is supposed to have been identified."
+  }
+ ],
+ "coast": [
+  {
+   "n": "The Ember Sound",
+   "k": "strait",
+   "p": [
+    560,
+    880
+   ],
+   "d": "Shallow and warm, with fog on most mornings. It parts the heartland from the Emberland."
+  },
+  {
+   "n": "Black Sand Strand",
+   "k": "beach",
+   "p": [
+    690,
+    905
+   ],
+   "d": "A long dark beach that stays warm underfoot in winter."
+  },
+  {
+   "n": "The Last Cape",
+   "k": "cape",
+   "p": [
+    556,
+    946
+   ],
+   "d": "The southern end of the world's roads. Ice drifts past it, even in summer."
+  },
+  {
+   "n": "Vigil Bay",
+   "k": "bay",
+   "p": [
+    710,
+    863
+   ],
+   "d": "Good anchorage, and more used than anyone at Far Vigil admits."
+  }
+ ],
+ "roads": [
+  [
+   "Aurenne",
+   "Plainsong"
+  ],
+  [
+   "Plainsong",
+   "Lauds"
+  ],
+  [
+   "Aurenne",
+   "Canticle"
+  ],
+  [
+   "Aurenne",
+   "Tithebarn"
+  ],
+  [
+   "Tithebarn",
+   "Firstsheaf"
+  ],
+  [
+   "Firstsheaf",
+   "Southern Temple"
+  ],
+  [
+   "Firstsheaf",
+   "Vesper"
+  ],
+  [
+   "Midsummer Quay",
+   "Canticle"
+  ],
+  [
+   "Penitence",
+   "Cinderhythe"
+  ],
+  [
+   "Cinderhythe",
+   "Blackmantle"
+  ],
+  [
+   "Blackmantle",
+   "Far Vigil"
+  ],
+  [
+   "Halfclaim",
+   "Oldcustom"
+  ],
+  [
+   "Oldcustom",
+   "Eastclaim"
+  ],
+  [
+   "Eastclaim",
+   "Kettleside"
+  ]
+ ]
+}

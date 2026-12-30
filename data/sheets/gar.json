@@ -1,0 +1,712 @@
+{
+ "id": "gar",
+ "tagline": "Wet forest, long memories and a temple still burning above a bad shore.",
+ "land": "Forest covers the west from the sea to the capital, cut by the Hallen, which runs from the eastern heights to the Western Temple. East of Garrow the trees give way to open grass and the Crown Downs. Bare highlands close the north-east, broken by the Garrow Gap. The Iron river marks most of the north and the Orrin most of the south.",
+ "climate": "Rain arrives from the Cold Reach and stays. The western woods are wet all year and foggy in autumn. The downs are drier, with a wind that sheep tolerate better than people. Snow closes the high mines first and leaves them last.",
+ "living": "Venison, hides, furs and timber from the west, wool from the downs and iron from the north-east. Grain grows in cleared land in the north and on better soil in the south-east. It is never quite enough, so beef and cheese come up from Velmont at a price everyone in Garrow can quote.",
+ "capital": {
+  "d": "Seat of House Garrow, at the edge of the forest and the grass. The hall has one long table, and seats at it are counted."
+ },
+ "known": {
+  "Western Temple": "Lit, and visible from the hills by night. Village healers face it when they light their lamps at dusk.",
+  "The Garrow Gap": "The low way through the eastern heights. The wind has used it longest and gives way to nobody.",
+  "Cinder Ford": "A broad gravel crossing of the upper Iron river. Last summer's battle was lost here, and few now cross without stopping."
+ },
+ "ports": {
+  "wtp": {
+   "n": "Skerrow",
+   "d": "The temple's landing, behind miles of rocks. Local pilots know the way in and charge by how frightened you look."
+  }
+ },
+ "towns": [
+  {
+   "n": "Stonewade",
+   "k": "town",
+   "p": [
+    237,
+    457
+   ],
+   "d": "Market town on the Hallen, where the Cading joins it. Hides come in from the west and wool from the east."
+  },
+  {
+   "n": "Corrowmouth",
+   "k": "port",
+   "p": [
+    150,
+    431
+   ],
+   "d": "A small harbour for herring boats and timber. It has fewer rocks than Skerrow and mentions this often."
+  },
+  {
+   "n": "Hartsgarth",
+   "k": "village",
+   "p": [
+    192,
+    426
+   ],
+   "d": "Hunters' village on the Corrow. A stranger is given supper first and asked for a name afterwards."
+  },
+  {
+   "n": "Wennetmill",
+   "k": "village",
+   "p": [
+    212,
+    392
+   ],
+   "d": "Four mills on one small river, grinding the northern harvest. The millers are all cousins and do not speak."
+  },
+  {
+   "n": "Oxgarth",
+   "k": "town",
+   "p": [
+    250,
+    396
+   ],
+   "d": "Market for the grain clearings of the north. Every field here was forest once and is trying to be again."
+  },
+  {
+   "n": "Merestow",
+   "k": "port",
+   "p": [
+    277,
+    388
+   ],
+   "d": "Boats and smokehouses on the south shore of Cinder Mere. The eels taste faintly of iron."
+  },
+  {
+   "n": "Harrowdelf",
+   "k": "mine",
+   "p": [
+    338,
+    400
+   ],
+   "d": "The oldest iron mine in the kingdom. Its galleries are named after the men who got lost in them."
+  },
+  {
+   "n": "Blackadit",
+   "k": "mine",
+   "p": [
+    352,
+    431
+   ],
+   "d": "Iron pits high above the Pell. The road is snowed shut each winter, so miners go up in autumn with books."
+  },
+  {
+   "n": "Velsha",
+   "k": "village",
+   "p": [
+    322,
+    408
+   ],
+   "d": "A Bohgarian-speaking village of miners and charcoal sellers. It has two bakers and two opinions on bread."
+  },
+  {
+   "n": "Gapwatch",
+   "k": "fort",
+   "p": [
+    347,
+    413
+   ],
+   "d": "Guards the western mouth of the Garrow Gap. The garrison leans into the wind out of habit, even indoors."
+  },
+  {
+   "n": "Fleecestow",
+   "k": "town",
+   "p": [
+    304,
+    477
+   ],
+   "d": "Wool market below the Crown Downs. On fair days the sheep outnumber the people forty to one."
+  },
+  {
+   "n": "Corngarth",
+   "k": "town",
+   "p": [
+    325,
+    499
+   ],
+   "d": "Chief grain market of the south-east, on the Marl. Its barns are built better than its houses."
+  },
+  {
+   "n": "Hurstead",
+   "k": "village",
+   "p": [
+    252,
+    512
+   ],
+   "d": "Foresters and charcoal burners, a day from anyone. They count that as the chief attraction."
+  },
+  {
+   "n": "Lissenford",
+   "k": "town",
+   "p": [
+    223,
+    549
+   ],
+   "d": "Timber town where the Lissen meets the Orrin. Log rafts are broken up here and sold to Carrick."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Corrow",
+   "pts": [
+    [
+     226,
+     404
+    ],
+    [
+     212,
+     408
+    ],
+    [
+     198,
+     417
+    ],
+    [
+     184,
+     423
+    ],
+    [
+     170,
+     426
+    ],
+    [
+     158,
+     431
+    ],
+    [
+     147,
+     433
+    ]
+   ],
+   "d": "The main river of the western woods, brown with peat and full of trout."
+  },
+  {
+   "n": "Withen",
+   "pts": [
+    [
+     216,
+     438
+    ],
+    [
+     205,
+     445
+    ],
+    [
+     193,
+     448
+    ],
+    [
+     181,
+     454
+    ],
+    [
+     169,
+     455
+    ],
+    [
+     158,
+     460
+    ]
+   ],
+   "d": "Runs through willow and fallen trees. It has no bridge, because nobody has agreed where the path is."
+  },
+  {
+   "n": "Wennet",
+   "pts": [
+    [
+     205,
+     402
+    ],
+    [
+     210,
+     394
+    ],
+    [
+     216,
+     385
+    ],
+    [
+     219,
+     376
+    ],
+    [
+     221,
+     364
+    ]
+   ],
+   "d": "A quick mill stream running north to the Iron river."
+  },
+  {
+   "n": "Cading",
+   "pts": [
+    [
+     312,
+     465
+    ],
+    [
+     300,
+     462
+    ],
+    [
+     288,
+     463
+    ],
+    [
+     276,
+     458
+    ],
+    [
+     264,
+     460
+    ],
+    [
+     252,
+     455
+    ],
+    [
+     242,
+     454
+    ],
+    [
+     233,
+     452
+    ]
+   ],
+   "d": "Rises clear from the chalk and waters the capital, where it stops being clear."
+  },
+  {
+   "n": "Pell",
+   "pts": [
+    [
+     349,
+     421
+    ],
+    [
+     336,
+     425
+    ],
+    [
+     322,
+     423
+    ],
+    [
+     308,
+     424
+    ],
+    [
+     296,
+     419
+    ],
+    [
+     283,
+     416
+    ]
+   ],
+   "d": "Carries red mine water down to the Hallen. Horses refuse it and miners say it builds character."
+  },
+  {
+   "n": "Marl",
+   "pts": [
+    [
+     316,
+     474
+    ],
+    [
+     315,
+     484
+    ],
+    [
+     320,
+     493
+    ],
+    [
+     319,
+     504
+    ],
+    [
+     320,
+     510
+    ],
+    [
+     319,
+     516
+    ]
+   ],
+   "d": "A slow, pale river from the downs to the Orrin. It leaves its best soil on other people's fields."
+  },
+  {
+   "n": "Hollin",
+   "pts": [
+    [
+     346,
+     449
+    ],
+    [
+     341,
+     461
+    ],
+    [
+     342,
+     474
+    ],
+    [
+     338,
+     487
+    ],
+    [
+     341,
+     500
+    ],
+    [
+     337,
+     511
+    ],
+    [
+     334,
+     519
+    ]
+   ],
+   "d": "Follows a belt of holly and oak down the eastern border country."
+  },
+  {
+   "n": "Lissen",
+   "pts": [
+    [
+     227,
+     499
+    ],
+    [
+     229,
+     510
+    ],
+    [
+     223,
+     520
+    ],
+    [
+     227,
+     532
+    ],
+    [
+     225,
+     543
+    ],
+    [
+     228,
+     557
+    ]
+   ],
+   "d": "Floats timber from the Lampfells to the Orrin when the spring water is high."
+  },
+  {
+   "n": "Taperwater",
+   "pts": [
+    [
+     202,
+     505
+    ],
+    [
+     196,
+     511
+    ],
+    [
+     189,
+     515
+    ],
+    [
+     180,
+     520
+    ]
+   ],
+   "d": "A cold stream from the hills behind the temple. Pilgrims wash in it, briefly."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Hartwood",
+   "k": "forest",
+   "p": [
+    178,
+    440
+   ],
+   "r": 14,
+   "d": "The great deer forest of the west. Old trees are named, and it is rude to ask for one by number."
+  },
+  {
+   "n": "The Clearings",
+   "k": "plain",
+   "p": [
+    270,
+    401
+   ],
+   "r": 10,
+   "d": "Grain land won from the forest with axe and ox. The stumps were left to mark the boundaries."
+  },
+  {
+   "n": "The Lampfells",
+   "k": "hills",
+   "p": [
+    211,
+    501
+   ],
+   "r": 9,
+   "d": "High ground behind the Western Temple. On a clear night the temple's light shows on every western slope."
+  },
+  {
+   "n": "Sallow Moss",
+   "k": "marsh",
+   "p": [
+    213,
+    473
+   ],
+   "r": 6,
+   "d": "Wet ground where the Hallen backs up before its gorge. Good for wildfowl and bad for boots."
+  },
+  {
+   "n": "The Oathwood",
+   "k": "forest",
+   "p": [
+    276,
+    508
+   ],
+   "r": 13,
+   "d": "Oak forest between the Hallen and the Orrin. Bargains made under its trees are held to be binding."
+  },
+  {
+   "n": "The Horse Leas",
+   "k": "plain",
+   "p": [
+    305,
+    437
+   ],
+   "r": 11,
+   "d": "Open grass where the kingdom's horses are bred. Fences are few and arguments about foals are many."
+  },
+  {
+   "n": "The Delf Heights",
+   "k": "range",
+   "p": [
+    328,
+    392
+   ],
+   "r": 8,
+   "d": "Bare iron hills above the Hallen's source. The rust shows red after rain, which is most days."
+  },
+  {
+   "n": "The Marl Fields",
+   "k": "plain",
+   "p": [
+    328,
+    507
+   ],
+   "r": 8,
+   "d": "The best plough land in Garrow, pale and heavy. It sticks to everything, including visitors."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Lamp Knowe",
+   "k": "peak",
+   "p": [
+    213,
+    495
+   ],
+   "d": "The highest of the Lampfells. Children are carried up once to see the temple burning."
+  },
+  {
+   "n": "Carn Gethlin",
+   "k": "peak",
+   "p": [
+    329,
+    388
+   ],
+   "d": "A flat-topped hill of dark stone. Compasses are no use on it and shepherds not much better."
+  },
+  {
+   "n": "Winter Nine",
+   "k": "ruin",
+   "p": [
+    164,
+    448
+   ],
+   "d": "A Bohgarian fort from the old occupation, under trees. Children take turns at driving it out."
+  },
+  {
+   "n": "The Hand Stone",
+   "k": "wonder",
+   "p": [
+    262,
+    478
+   ],
+   "d": "A standing stone, shoulder high and worn smooth on one side by people swearing to it."
+  },
+  {
+   "n": "Antler Falls",
+   "k": "waterfall",
+   "p": [
+    205,
+    412
+   ],
+   "d": "The Corrow splits round a rock here and falls in two branching streams."
+  },
+  {
+   "n": "Skerrow Light",
+   "k": "light",
+   "p": [
+    180,
+    508
+   ],
+   "d": "A coal fire on a tower, kept south of the rocks so ships don't mistake the temple for a safe harbour."
+  },
+  {
+   "n": "Guestbridge",
+   "k": "bridge",
+   "p": [
+    260,
+    425
+   ],
+   "d": "Carries the north road over the Hallen. By custom the keeper feeds anyone who arrives after dark."
+  },
+  {
+   "n": "The Narrow Hall",
+   "k": "gorge",
+   "p": [
+    205,
+    485
+   ],
+   "d": "The Hallen runs between rock walls here, fast and loud. Rafts go through empty, with the crew walking."
+  },
+  {
+   "n": "Cading Head",
+   "k": "spring",
+   "p": [
+    314,
+    463
+   ],
+   "d": "A chalk spring that has never run dry. The first shearing of the year is washed in it."
+  },
+  {
+   "n": "The White Ram",
+   "k": "wonder",
+   "p": [
+    331,
+    457
+   ],
+   "d": "A ram cut into the turf, eighty paces long. It is scoured every seventh year and gains a little weight."
+  },
+  {
+   "n": "The Cold Larder",
+   "k": "cave",
+   "p": [
+    369,
+    429
+   ],
+   "d": "A cave with ice in it all summer. Miners keep butter here and, once, a tax collector."
+  }
+ ],
+ "coast": [
+  {
+   "n": "The Pilot's Teeth",
+   "k": "island",
+   "p": [
+    163,
+    487
+   ],
+   "d": "Black rocks across the temple approach, half of them under water at high tide. New ones are found by ship."
+  },
+  {
+   "n": "Withen Bay",
+   "k": "bay",
+   "p": [
+    150,
+    463
+   ],
+   "d": "A muddy bay full of driftwood and geese. It is sheltered from everything but the rain."
+  },
+  {
+   "n": "Harts Nose",
+   "k": "cape",
+   "p": [
+    146,
+    419
+   ],
+   "d": "A blunt wooded headland. Deer come down to lick salt off the stones."
+  },
+  {
+   "n": "Lantern Sound",
+   "k": "strait",
+   "p": [
+    174,
+    526
+   ],
+   "d": "The water between the temple shore and the nearest isles. The tide runs hard in both directions."
+  }
+ ],
+ "roads": [
+  [
+   "Garrow",
+   "Stonewade"
+  ],
+  [
+   "Stonewade",
+   "Hartsgarth"
+  ],
+  [
+   "Hartsgarth",
+   "Corrowmouth"
+  ],
+  [
+   "Garrow",
+   "Guestbridge"
+  ],
+  [
+   "Guestbridge",
+   "Oxgarth"
+  ],
+  [
+   "Oxgarth",
+   "Wennetmill"
+  ],
+  [
+   "Oxgarth",
+   "Merestow"
+  ],
+  [
+   "Garrow",
+   "Fleecestow"
+  ],
+  [
+   "Fleecestow",
+   "Corngarth"
+  ],
+  [
+   "Harrowdelf",
+   "Gapwatch"
+  ],
+  [
+   "Harrowdelf",
+   "Velsha"
+  ],
+  [
+   "Velsha",
+   "Merestow"
+  ],
+  [
+   "Gapwatch",
+   "Blackadit"
+  ],
+  [
+   "Garrow",
+   "Hurstead"
+  ],
+  [
+   "Hurstead",
+   "Lissenford"
+  ],
+  [
+   "Western Temple",
+   "Skerrow"
+  ]
+ ]
+}

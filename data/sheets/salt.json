@@ -1,0 +1,260 @@
+{
+ "id": "salt",
+ "tagline": "A small headland with its hand out, on the only way to the ocean.",
+ "land": "Saltgate is one crooked headland, about 10,000 square kilometres of it. Stony highlands run down the Velmont side to the Narrows, where the water is 14 km wide at its tightest. West and south of them the ground drops to warm woodland and a low shore. The city stands inland on the Tollwater, out of the wind and behind its own forest.",
+ "climate": "Mild and wet. Rain comes over the Strip Water from the west and the highlands catch most of it, so the Narrows side is drier. Warmth from the Underfire keeps snow off the low ground, and sea fog can hold ships at anchor for days.",
+ "living": "Fish, sea salt and other people's cargo. Every ship leaving the Sunken Sea pays here, at rates Aurenne invented and Saltgate improved. The highlands feed goats and little else, so bread and beef come down the road from Velmont. Most people speak Serevani at home and Vale speech when there is a price involved.",
+ "capital": {
+  "d": "A free port with its quays a barge ride downriver. It was Aurenne's customs post until it rose with Velmont, and it kept the ledgers."
+ },
+ "known": {},
+ "ports": {
+  "salp": {
+   "n": "Matins Quay",
+   "d": "The deep-water harbour at the mouth of the Tollwater. The customs desk opens at first bell and there is always a queue."
+  }
+ },
+ "towns": [
+  {
+   "n": "Lentenhythe",
+   "k": "port",
+   "p": [
+    285,
+    811
+   ],
+   "d": "The fishing harbour on the Strip Water. It lands herring all year and claims never to have tired of it."
+  },
+  {
+   "n": "Compline",
+   "k": "fort",
+   "p": [
+    338.5,
+    814
+   ],
+   "d": "The fort above the Narrows. Ships heave to beneath it, pay, and are wished a good evening at any hour."
+  },
+  {
+   "n": "Cartsend",
+   "k": "town",
+   "p": [
+    315,
+    807
+   ],
+   "d": "An upland market at a spring, where Velmont's drovers sell to the city's buyers. It speaks Vale and weighs everything twice."
+  },
+  {
+   "n": "Rogation",
+   "k": "village",
+   "p": [
+    280,
+    795
+   ],
+   "d": "Goat farmers on thin soil. They walk their boundaries every spring, praying for rain and checking the walls."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Tollwater",
+   "pts": [
+    [
+     297,
+     797
+    ],
+    [
+     301,
+     802
+    ],
+    [
+     300,
+     808
+    ],
+    [
+     303,
+     814
+    ],
+    [
+     305,
+     818
+    ],
+    [
+     310,
+     821
+    ],
+    [
+     315,
+     824
+    ]
+   ],
+   "d": "Comes off the highlands to the city, then carries its barges to the sea. Even the river pays its way."
+  },
+  {
+   "n": "Lenten Beck",
+   "pts": [
+    [
+     290,
+     796
+    ],
+    [
+     288,
+     801
+    ],
+    [
+     289,
+     806
+    ],
+    [
+     287,
+     810
+    ],
+    [
+     284,
+     813
+    ]
+   ],
+   "d": "A quick, cold stream down to the fishing harbour. It turns two small mills."
+  },
+  {
+   "n": "Shoulder Beck",
+   "pts": [
+    [
+     326,
+     809
+    ],
+    [
+     324,
+     812
+    ],
+    [
+     325,
+     815
+    ],
+    [
+     323,
+     818
+    ],
+    [
+     322,
+     821
+    ]
+   ],
+   "d": "A thin stream on the dry side of the highlands."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Bare Shoulder",
+   "k": "range",
+   "p": [
+    285,
+    790
+   ],
+   "r": 9,
+   "d": "Stony highland along the Velmont side. It holds goats, wind and very few reasons to stop."
+  },
+  {
+   "n": "Collect Wood",
+   "k": "forest",
+   "p": [
+    301,
+    825
+   ],
+   "r": 7,
+   "d": "Warm oak behind the southern shore, cut in turns for barges and barrels. Named for the prayer, officially."
+  },
+  {
+   "n": "The Penny Pans",
+   "k": "plain",
+   "p": [
+    317.5,
+    819.8
+   ],
+   "r": 4,
+   "d": "Shallow pools where seawater dries to salt behind low banks. A penny a sack, before the levy."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Last Office Light",
+   "k": "light",
+   "p": [
+    305,
+    832
+   ],
+   "d": "The lamp at the southern tip, and the last one a ship sees before the ocean. Upkeep is on the bill."
+  },
+  {
+   "n": "The Old Tariff",
+   "k": "wonder",
+   "p": [
+    332,
+    809.3
+   ],
+   "d": "Aurenne's customs rates, cut in letters as tall as a man on a cliff over the water. Saltgate has only altered the numbers."
+  },
+  {
+   "n": "The Bursar",
+   "k": "peak",
+   "p": [
+    277,
+    786
+   ],
+   "d": "A bald grey summit with a view of the whole Strip Water. Watchers here count sails before the sails count them."
+  },
+  {
+   "n": "Smugglers' Cave",
+   "k": "cave",
+   "p": [
+    266.8,
+    789.5
+   ],
+   "d": "A sea cave that fills at high tide, long used to hide cargo from the toll."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Patience Bay",
+   "k": "bay",
+   "p": [
+    327,
+    824
+   ],
+   "d": "Sheltered water where ships wait for clearance. Boats row out to sell them supper."
+  },
+  {
+   "n": "Tollman's Point",
+   "k": "cape",
+   "p": [
+    339,
+    819
+   ],
+   "d": "The blunt point at the tightest part of the Narrows."
+  },
+  {
+   "n": "Shriving Sands",
+   "k": "beach",
+   "p": [
+    291,
+    821
+   ],
+   "d": "A long western beach heaped with driftwood. Wreckage found here is taxed."
+  }
+ ],
+ "roads": [
+  [
+   "Saltgate",
+   "Lentenhythe"
+  ],
+  [
+   "Saltgate",
+   "Cartsend"
+  ],
+  [
+   "Cartsend",
+   "Compline"
+  ],
+  [
+   "Lentenhythe",
+   "Rogation"
+  ]
+ ]
+}

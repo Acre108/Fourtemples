@@ -1,0 +1,50 @@
+# Canon decisions
+
+Rulings by the project owner. These outrank every other source.
+
+| # | Date | Decision |
+|---|---|---|
+| 1 | 2026-12-30 | **Scale:** 1 map unit = 2.5 km (option D, "Vast"). The land is about 2,200 km north to south. Distant realms should barely interact: Garrow and Oriel manage light negotiation at most. |
+| 2 | 2026-12-30 | **Conquest pace:** if the war grinds on, Avastria should need about three years to conquer Garrow. |
+| 3 | 2026-12-30 | **Western Temple:** Garrow holds it. Avastria wants it. |
+| 4 | 2026-12-30 | **Lit temples at the main game's start:** two, the Southern and the Western. |
+| 5 | 2026-12-30 | **Main game opens in spring, Year One.** |
+| 6 | 2026-12-30 | **Southern playtest** is set in an earlier period, during the Iron Revolution, when the third temple is silenced. Its three lit temples and autumn opening are correct for that period. |
+| 7 | 2026-12-30 | **Western strip** (across the water west of Saltgate): contested between Carrick and Aurenne. Three provinces: Carrick holds the northern one (Carrick Far Southwest, West table), Aurenne the other two (Aurenne Northwest and Aurenne West). |
+| 8 | 2026-12-30 | **Hallowmere's roundness is deliberate**, but its edges are rougher and follow natural borders. |
+| 9 | 2026-12-30 | **Capitals may move** at this stage. |
+| 10 | 2026-12-30 | **The outer sea is inhospitable and cold.** That is a reason the western isles are unclaimed. |
+| 11 | 2026-12-30 | **All nations have access to fleets by default**, but these are mostly land-based cultures. |
+| 12 | 2026-12-30 | **Cinder Ford** is on the upper Iron river, at (243,361). |
+| 13 | 2026-12-30 | **Languages** broadly follow the states, with some drift into neighbouring states to cause tension. |
+| 14 | 2026-12-30 | **One northern language.** Avastria renamed Bohgarian "Avastrian"; it did not replace it. |
+| 15 | 2026-12-30 | **Strip yields:** the resource amounts for the three strip provinces are accepted, including 6 food and 5 wood in Carrick Far Southwest. |
+| 16 | 2026-12-30 | **Landing at the Western Temple:** possible, but the approach is rocky. A landing that goes badly may leave the army unsupported. |
+| 17 | 2026-12-30 | **Army speeds:** 20 km a day on high roads, 17 on roads, 12 on tracks, 60 by sea plus 10 days gathering and loading ships. |
+| 18 | 2026-12-30 | **Focus:** this project is a geographically interesting and sound map. Detailed army movement is out of scope. |
+| 19 | 2026-12-30 | **Why the south is warm:** fire under the ground. |
+| 20 | 2026-12-30 | **The Glass Sea stays almost perfectly round.** It needs a cause; see the proposal below. |
+| 21 | 2026-12-30 | **Veyrish hill forts:** Arvandar, which was bought, and Dezh Sorashk, which held out, are confirmed. |
+| 22 | 2026-12-30 | **Names** are grounded fantasy with nods to local history or geography, in the style of the language each place speaks. No joke names. |
+
+## Proposed in map version 2, awaiting confirmation
+
+- Language names, histories, tensions and the language of each province (data/languages.json).
+- The Fifth Temple shaped Hallowmere's round heart.
+- Qareth's capital moves to the harbour (757,762) and Oriel's to the Eastern Temple. The capital bonus (3 iron, 3 wood) moves with them. Other capital sites are placeholders.
+- Working names: the Northern Pass, the Holt Pass, the Pilgrim Pass, the Harbour Gate, the Ashpeak Pass, the Garrow Gap, the Outer Cold.
+- All new rivers, hills, the Saltgate headland and the Mirevale channel (see tools/build-map-v2.js for coordinates).
+- Every road, sea lane, harbour and toll point, and the wagon and courier speeds (data/routes.json).
+- Outer sea lanes close in winter.
+- Trade routes marked "proposed" or "route proposed" in data/routes.json. Those marked "briefing" come from the briefings, but their exact line on the map is still a proposal.
+- The big landforms and shared names in data/landforms.json: glaciers, Qareth's desert, western hills, the southern volcanic belt, and names for rivers, lakes and ranges. The Glass Sea is fresh water, because a river drains it.
+- Country sheets in data/sheets: every town, small river, landmark and harbour name.
+- Brannoch meets the Sunken Sea only at cliffs, so its one harbour (Swordhaven) stands on Aurenne's southern coast.
+- The Emberland (Aurenne's southern part) is joined to Qareth by a narrow neck of land, the Emberneck.
+- Channels cut to free three isles from the Avastrian coast, harbours for Saltgate (Matins Quay) and Ironford (Slagstaithe), and high ground closing the gap beside the Ashpeak Pass.
+- Ashford, the old seat of House Ashby, is placed in eastern Carrick at (311,610). The briefings name the Ashford lands but not where they are. No strong view either way, so it stays.
+- Why the Glass Sea is round: a star fell there before the first kingdoms. Glass from the impact still washes up on its shores, which gives the sea its name.
+
+## Open
+
+- None on geography at present.

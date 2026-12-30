@@ -1,0 +1,656 @@
+{
+ "id": "ori",
+ "tagline": "Wide grass, slow water and a temple that has never said a word.",
+ "land": "Oriel is one great plain, tilted gently east. The Selath crosses it from Dunmere to the sea and collects nearly every stream on the way. There is woodland in the north and north-west, and low downs in the south that pass for hills. East of the capital the ground sinks into fens, and beyond them a flat headland pokes into the eastern sea. The north-west corner touches the Glass Sea.",
+ "climate": "Mild, with long skies and little shelter. Most of the rain has fallen by the time the west wind arrives, so the grass lives on rivers and dew. The fens make their own weather, which is fog.",
+ "living": "Cattle, butter and cheese from the Order's herds, sold as far as Saffrane. The coast and the Glass Sea give fish, the fens give reeds and eels, and the north-west gives timber. The Order pays no tax to the crown, and spends the difference on hospitals, bridges and the Witchfinder.",
+ "capital": {
+  "d": "City of the Silent Temple and seat of the Prince-Abbot. Its bells have wooden clappers, and its markets trade by hand signs until noon."
+ },
+ "known": {
+  "Eastern Temple": "Dark in every record there is. Monks sweep the steps in felt slippers, and nobody has ever been asked to sing."
+ },
+ "ports": {
+  "orip": {
+   "n": "Khamoravesh",
+   "d": "The chief harbour, at the end of the causeway through the fens. Cargo is called ashore with flags, and outgoing passengers are looked at twice."
+  }
+ },
+ "towns": [
+  {
+   "n": "Vehanissar",
+   "k": "town",
+   "p": [
+    749,
+    528
+   ],
+   "d": "Cattle market where the Perivane meets the Selath. Bids are made by hand until noon, so nobody scratches an ear."
+  },
+  {
+   "n": "Thessavarand",
+   "k": "town",
+   "p": [
+    829,
+    560
+   ],
+   "d": "Barges change crews here for the pull up the Ishmerath to the capital. Its butter hall is larger than its church."
+  },
+  {
+   "n": "Ormezareth",
+   "k": "fort",
+   "p": [
+    651,
+    513
+   ],
+   "d": "The western gatehouse, by the Glasswater. Witchfinders sent home by Dunmere are given soup here and a form to sign."
+  },
+  {
+   "n": "Lirazandeh",
+   "k": "port",
+   "p": [
+    690,
+    486
+   ],
+   "d": "Fishing and timber port on the Glass Sea. The water is so clear that the boats seem to hang in the air."
+  },
+  {
+   "n": "Chubar",
+   "k": "village",
+   "p": [
+    694,
+    526
+   ],
+   "d": "Darethi-speaking woodcutters, who number every tree they fell. The name comes from the word for timber."
+  },
+  {
+   "n": "Hazarimeneh",
+   "k": "village",
+   "p": [
+    768,
+    477
+   ],
+   "d": "Charcoal burners and beekeepers at the edge of the northern wood. They consider the capital noisy."
+  },
+  {
+   "n": "Samarveneth",
+   "k": "town",
+   "p": [
+    706,
+    562
+   ],
+   "d": "The cheese town of the south-west. Wheels ripen for a year in the dark, and visitors are asked not to wake them."
+  },
+  {
+   "n": "Melikhadora",
+   "k": "town",
+   "p": [
+    790,
+    581
+   ],
+   "d": "The market for the southern herds, on the Zaremand. Qareth's traders come to buy hides and leave feeling watched."
+  },
+  {
+   "n": "Yasmarineth",
+   "k": "shrine",
+   "p": [
+    848,
+    516
+   ],
+   "d": "The Order's largest hospital and orphan house. The care is excellent, and the lessons on magic are short."
+  },
+  {
+   "n": "Peroushavar",
+   "k": "village",
+   "p": [
+    858,
+    572
+   ],
+   "d": "Reed cutters on the last dry bank of the Selath. The houses stand on stilts, and so do some of the residents."
+  },
+  {
+   "n": "Nazarindeh",
+   "k": "port",
+   "p": [
+    885,
+    571
+   ],
+   "d": "The river port at the mouth of the Selath. The channel moves each spring and the pilots charge for the news."
+  },
+  {
+   "n": "Eelhythe",
+   "k": "port",
+   "p": [
+    927,
+    553
+   ],
+   "d": "Mirevaler fishing village on the headland. Witchfinders get no answers here."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Ishmerath",
+   "pts": [
+    [
+     776,
+     468
+    ],
+    [
+     784,
+     479
+    ],
+    [
+     795,
+     489
+    ],
+    [
+     801,
+     501
+    ],
+    [
+     805,
+     513
+    ],
+    [
+     809,
+     525
+    ],
+    [
+     815,
+     538
+    ],
+    [
+     819,
+     549
+    ],
+    [
+     822,
+     564
+    ]
+   ],
+   "d": "Runs from the northern wood past the temple and through the capital. Its mill wheels are packed with wool to stop them creaking."
+  },
+  {
+   "n": "Perivane",
+   "pts": [
+    [
+     750,
+     474
+    ],
+    [
+     743,
+     485
+    ],
+    [
+     741,
+     497
+    ],
+    [
+     736,
+     508
+    ],
+    [
+     741,
+     518
+    ],
+    [
+     747,
+     526
+    ]
+   ],
+   "d": "A brown woodland river, used to float logs down to the Selath."
+  },
+  {
+   "n": "Khamora",
+   "pts": [
+    [
+     842,
+     497
+    ],
+    [
+     854,
+     503
+    ],
+    [
+     865,
+     512
+    ],
+    [
+     878,
+     519
+    ],
+    [
+     888,
+     529
+    ],
+    [
+     898,
+     535
+    ],
+    [
+     905,
+     541
+    ]
+   ],
+   "d": "Rises in springs in the Vakhfaneh and wanders through the fens. The harbour stands where it gives up."
+  },
+  {
+   "n": "Zaremand",
+   "pts": [
+    [
+     742,
+     588
+    ],
+    [
+     756,
+     581
+    ],
+    [
+     770,
+     583
+    ],
+    [
+     785,
+     577
+    ],
+    [
+     800,
+     576
+    ],
+    [
+     815,
+     570
+    ],
+    [
+     829,
+     565
+    ]
+   ],
+   "d": "The river of the southern pastures. Cattle have trodden its banks so flat that it floods politely, a hand deep."
+  },
+  {
+   "n": "Dorovane",
+   "pts": [
+    [
+     716,
+     588
+    ],
+    [
+     707,
+     580
+    ],
+    [
+     704,
+     570
+    ],
+    [
+     710,
+     559
+    ],
+    [
+     713,
+     551
+    ],
+    [
+     719,
+     544
+    ]
+   ],
+   "d": "Runs off the Khamideh Hills through dairy country. It is white below Samarveneth on washing days."
+  },
+  {
+   "n": "Damarneth",
+   "pts": [
+    [
+     806,
+     589
+    ],
+    [
+     820,
+     584
+    ],
+    [
+     834,
+     586
+    ],
+    [
+     848,
+     581
+    ],
+    [
+     862,
+     585
+    ],
+    [
+     872,
+     583
+    ],
+    [
+     882,
+     584
+    ]
+   ],
+   "d": "A slow southern stream that turns into fen long before it reaches the sea."
+  },
+  {
+   "n": "Lirazand",
+   "pts": [
+    [
+     716,
+     508
+    ],
+    [
+     708,
+     502
+    ],
+    [
+     703,
+     495
+    ],
+    [
+     695,
+     491
+    ],
+    [
+     688,
+     484
+    ]
+   ],
+   "d": "Short, cold and clear. It is one of the few streams in Oriel that does not go to the Selath."
+  },
+  {
+   "n": "Crook Lode",
+   "pts": [
+    [
+     935,
+     527
+    ],
+    [
+     929,
+     533
+    ],
+    [
+     930,
+     540
+    ],
+    [
+     924,
+     547
+    ],
+    [
+     921,
+     554
+    ]
+   ],
+   "d": "A tidal creek on the headland with many bends. Smugglers use it."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Wordless Wood",
+   "k": "forest",
+   "p": [
+    679,
+    511
+   ],
+   "r": 13,
+   "d": "Oriel's main timber. Felling stops at dusk, because the monks say trees should fall in company."
+  },
+  {
+   "n": "Perivanesh",
+   "k": "forest",
+   "p": [
+    760,
+    462
+   ],
+   "r": 12,
+   "d": "Oak and lime along the northern border. Its honey is sold to Saffrane, which is told it is a gift."
+  },
+  {
+   "n": "The Vakhfaneh",
+   "k": "plain",
+   "p": [
+    874,
+    501
+   ],
+   "r": 12,
+   "d": "Prime pasture given to the Order by a pious crown, free of tax for ever. The name means the endowment."
+  },
+  {
+   "n": "The Seven Murmurs",
+   "k": "marsh",
+   "p": [
+    884,
+    543
+   ],
+   "r": 14,
+   "d": "The great eastern fen, named for its seven channels. There are safe paths, marked with posts that lean the wrong way."
+  },
+  {
+   "n": "The Eel Commons",
+   "k": "marsh",
+   "p": [
+    922,
+    533
+   ],
+   "r": 10,
+   "d": "Salt marsh on the headland, shared by Mirevaler families who settle disputes by weighing the catch."
+  },
+  {
+   "n": "The Khamideh Hills",
+   "k": "hills",
+   "p": [
+    730,
+    590
+   ],
+   "r": 10,
+   "d": "Low chalk downs, and the highest ground in the south. The name means the bowed hills."
+  },
+  {
+   "n": "The Abbot's Pastures",
+   "k": "plain",
+   "p": [
+    768,
+    562
+   ],
+   "r": 14,
+   "d": "The Order's best herds graze here. The cows wear wooden bells."
+  },
+  {
+   "n": "Vashumareh",
+   "k": "plain",
+   "p": [
+    772,
+    514
+   ],
+   "r": 11,
+   "d": "Open grass west of the capital. Lawyers rent huts here to clients who need a week of silence."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Waiting Seats",
+   "k": "wonder",
+   "p": [
+    797,
+    493
+   ],
+   "d": "Hundreds of stone seats facing the temple, worn hollow by pilgrims from before the Order gave up on waiting."
+  },
+  {
+   "n": "Selath Falls",
+   "k": "waterfall",
+   "p": [
+    707,
+    535
+   ],
+   "d": "A low step in the Selath, and the loudest thing in Oriel."
+  },
+  {
+   "n": "Felt Bridge",
+   "k": "bridge",
+   "p": [
+    784,
+    543
+   ],
+   "d": "A long timber bridge over the Selath, laid with felt. The Order mends it and carters must wrap their wheels."
+  },
+  {
+   "n": "Divanesh",
+   "k": "ruin",
+   "p": [
+    832,
+    491
+   ],
+   "d": "Built for the crown's tax collectors, and abandoned when the Order was freed from tax. Swallows have it now."
+  },
+  {
+   "n": "The Sunk Colonnade",
+   "k": "ruin",
+   "p": [
+    868,
+    552
+   ],
+   "d": "A grand Veyrish avenue that the fen is swallowing. Forty columns still show, each with its own heron."
+  },
+  {
+   "n": "The Shuttered Light",
+   "k": "light",
+   "p": [
+    903,
+    507
+   ],
+   "d": "A lighthouse with felted shutters and no horn. In fog the keeper waves a lantern and hopes."
+  },
+  {
+   "n": "Khamushan Spring",
+   "k": "spring",
+   "p": [
+    711,
+    516
+   ],
+   "d": "A clear spring with an empty niche above it. The name means the silent ones, and pilgrims leave flowers."
+  },
+  {
+   "n": "The Forty Mounds",
+   "k": "wonder",
+   "p": [
+    683,
+    577
+   ],
+   "d": "Forty grass mounds in a ring. Nobody knows who made them."
+  },
+  {
+   "n": "The Echoless Cave",
+   "k": "cave",
+   "p": [
+    748,
+    573
+   ],
+   "d": "A chalk cave that gives back no echo. Novices of the Order are brought here once."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Meharan Bay",
+   "k": "bay",
+   "p": [
+    910,
+    562
+   ],
+   "d": "Sheltered, shallow and often fogbound. The name means misty."
+  },
+  {
+   "n": "Cape Khamoran",
+   "k": "cape",
+   "p": [
+    944,
+    523
+   ],
+   "d": "The eastern tip of Oriel. Mirevale's boats pass close at night."
+  },
+  {
+   "n": "The Pane",
+   "k": "beach",
+   "p": [
+    668,
+    483
+   ],
+   "d": "White pebbles mixed with dark glass, left by the star that made the Glass Sea. On still days you can see ten fathoms down."
+  },
+  {
+   "n": "The Brown Water",
+   "k": "bay",
+   "p": [
+    897,
+    577
+   ],
+   "d": "Silt from the Selath stains the sea here. Gulls and pilots gather over the bars."
+  }
+ ],
+ "roads": [
+  [
+   "Oriel",
+   "Eastern Temple"
+  ],
+  [
+   "Oriel",
+   "Thessavarand"
+  ],
+  [
+   "Oriel",
+   "Felt Bridge"
+  ],
+  [
+   "Felt Bridge",
+   "Vehanissar"
+  ],
+  [
+   "Vehanissar",
+   "Chubar"
+  ],
+  [
+   "Chubar",
+   "Ormezareth"
+  ],
+  [
+   "Chubar",
+   "Lirazandeh"
+  ],
+  [
+   "Vehanissar",
+   "Samarveneth"
+  ],
+  [
+   "Felt Bridge",
+   "Melikhadora"
+  ],
+  [
+   "Melikhadora",
+   "Thessavarand"
+  ],
+  [
+   "Eastern Temple",
+   "Hazarimeneh"
+  ],
+  [
+   "Oriel",
+   "Yasmarineth"
+  ],
+  [
+   "Yasmarineth",
+   "Khamoravesh"
+  ],
+  [
+   "Thessavarand",
+   "Peroushavar"
+  ],
+  [
+   "Peroushavar",
+   "Nazarindeh"
+  ],
+  [
+   "Khamoravesh",
+   "Eelhythe"
+  ]
+ ]
+}

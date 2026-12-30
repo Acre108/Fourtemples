@@ -1,0 +1,1030 @@
+{
+ "id": "ava",
+ "tagline": "The biggest country in the world, renamed in places and frozen in most of the others.",
+ "land": "Avastria runs from an ice coast in the north to the Kingswall in the south. Between them lie bare tundra, a belt of dark forest, cold heath and one long strip of good grain land under the mountains. The Belka drains the middle northwards, the Strela the east and the Vetra the west. The Ordanic coast and the Veyrish hills, both taken last year, are milder and not used to the paperwork.",
+ "climate": "Wet snow comes off the western sea and settles in the forests. The east is drier and the wind there has nothing to stop it. The north coast is iced in for most of the year. The grain belt gets about four months without frost, and everybody in it is busy for all of them.",
+ "living": "Timber in the west, ore along the Kingswall, fish and seal on the coasts, and rye and barley from the grain belt. Not much of the country can feed itself, so grain is counted at every stop on its way to somewhere colder. Merit now decides who does the counting. The roads are good, because the Mage Kings needed them for the Draw.",
+ "capital": {
+  "d": "Once the seat of the Mage Kings, now of the revolutionary council. The Stolna runs through it, past a long row of plinths with nobody on them."
+ },
+ "known": {
+  "Northern Temple": "Silent since the revolution. The doors are guarded, the floor is swept and the lamps hold no oil.",
+  "West March camp": "Headquarters of the Marshal of the West March, in the forest above Ironford. The huts are getting stone chimneys, which the locals have noticed.",
+  "East March camp": "Headquarters of the Marshal of the East March, set among the Veyrish hills. Pay day is on time and very public.",
+  "The Northern Pass": "The high road's way through the Kingswall to Kessmark. Snow gangs keep it open and paint their tally on the rock."
+ },
+ "ports": {
+  "avap": {
+   "n": "Ustrela",
+   "d": "The eastern harbour, at the mouth of the Strela. Icebound in winter, when the crews are lent to the sawmills and complain."
+  }
+ },
+ "towns": [
+  {
+   "n": "Narodin",
+   "k": "town",
+   "p": [
+    636,
+    238
+   ],
+   "d": "Royal Korolin until the council renamed it for the people. Older residents still use the old name."
+  },
+  {
+   "n": "Zhelezar",
+   "k": "mine",
+   "p": [
+    664,
+    195
+   ],
+   "d": "Iron pits upstream of the capital, much enlarged since the revolution. The name comes from the ore."
+  },
+  {
+   "n": "Mlynarka",
+   "k": "town",
+   "p": [
+    571,
+    229
+   ],
+   "d": "Forty windmills on the open grain belt. The millers can tell the weather a day ahead by the creaking."
+  },
+  {
+   "n": "Brodenka",
+   "k": "town",
+   "p": [
+    519,
+    218
+   ],
+   "d": "Market at the Rzhana ford, where grain carts meet the road from the Northern Pass. Everything is weighed here, including the carters."
+  },
+  {
+   "n": "Svechna",
+   "k": "shrine",
+   "p": [
+    484,
+    180
+   ],
+   "d": "Made candles for temple pilgrims for centuries. Now it makes them for government offices, which burn far more."
+  },
+  {
+   "n": "Sigovo",
+   "k": "port",
+   "p": [
+    454,
+    194
+   ],
+   "d": "Lake Belo's fishing town. Its smoked whitefish keeps all winter, and so does the smell."
+  },
+  {
+   "n": "Medenka",
+   "k": "mine",
+   "p": [
+    408,
+    244
+   ],
+   "d": "Copper town under the Kingswall. Green roofs, green gutters and, on wash day, green shirts."
+  },
+  {
+   "n": "Olovets",
+   "k": "mine",
+   "p": [
+    312,
+    306
+   ],
+   "d": "Tin diggings high above the Olovna. The miners live underground in the cold months because it is warmer."
+  },
+  {
+   "n": "Pilnya",
+   "k": "port",
+   "p": [
+    237,
+    221
+   ],
+   "d": "Sawmill harbour at the mouth of the Smolka. The beach is sawdust to the depth of a man's knee."
+  },
+  {
+   "n": "Splavna",
+   "k": "port",
+   "p": [
+    165,
+    285
+   ],
+   "d": "Where the Vetra's log rafts are broken up. The best raftsmen can cross the river on loose timber, and like to be watched."
+  },
+  {
+   "n": "Trivoda",
+   "k": "town",
+   "p": [
+    270,
+    289
+   ],
+   "d": "The name promises three rivers and there are two. Loggers come in for the nine bathhouses and are shown the library."
+  },
+  {
+   "n": "Keddowbridge",
+   "k": "town",
+   "p": [
+    205,
+    314
+   ],
+   "d": "Chief town of the Ordanic coast. The new street names are on the walls and the old ones are in use."
+  },
+  {
+   "n": "Lednik Quay",
+   "k": "port",
+   "p": [
+    341,
+    141
+   ],
+   "d": "Cod and halibut landed on the ice coast. The quay is rebuilt from fresh ice each autumn, and saves on timber."
+  },
+  {
+   "n": "Tyulenka",
+   "k": "port",
+   "p": [
+    424,
+    82
+   ],
+   "d": "Seal hunters' harbour at the Belka's mouth. The sun stays down for weeks in winter, so the clock is rung by hand."
+  },
+  {
+   "n": "Seldyanka",
+   "k": "port",
+   "p": [
+    789,
+    203
+   ],
+   "d": "Herring port of the north-east. When the shoals come in, the school and the committee both close."
+  },
+  {
+   "n": "Vesovo",
+   "k": "town",
+   "p": [
+    714,
+    280
+   ],
+   "d": "Grain town with a Darethi quarter of clerks and scale-makers. It is named for the public scales."
+  },
+  {
+   "n": "Kanisar",
+   "k": "mine",
+   "p": [
+    801,
+    278
+   ],
+   "d": "A Veyrish silver mine, worked by torchlight in galleries tall enough for processions. Output is up. Processions are down."
+  },
+  {
+   "n": "Arvandar",
+   "k": "fort",
+   "p": [
+    781,
+    325
+   ],
+   "d": "A hill fort that opened its gates last autumn for five months' back pay. The table it was counted out on is kept in the yard."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Stolna",
+   "pts": [
+    [
+     650,
+     184
+    ],
+    [
+     657,
+     194
+    ],
+    [
+     667,
+     201
+    ],
+    [
+     679,
+     205
+    ],
+    [
+     691,
+     211
+    ],
+    [
+     705,
+     219
+    ],
+    [
+     719,
+     231
+    ],
+    [
+     735,
+     240
+    ],
+    [
+     748,
+     248
+    ]
+   ],
+   "d": "The capital's river, and its road to the sea by way of the Strela. Its embankments were built by the Draw."
+  },
+  {
+   "n": "Rzhana",
+   "pts": [
+    [
+     596,
+     246
+    ],
+    [
+     583,
+     236
+    ],
+    [
+     566,
+     231
+    ],
+    [
+     549,
+     226
+    ],
+    [
+     533,
+     219
+    ],
+    [
+     516,
+     213
+    ],
+    [
+     497,
+     209
+    ],
+    [
+     474,
+     202
+    ],
+    [
+     452,
+     190
+    ]
+   ],
+   "d": "The rye river. It crosses the grain belt from the Kingswall to Lake Belo, turning mills all the way."
+  },
+  {
+   "n": "Rozhana",
+   "pts": [
+    [
+     610,
+     262
+    ],
+    [
+     619,
+     250
+    ],
+    [
+     633,
+     242
+    ],
+    [
+     649,
+     241
+    ],
+    [
+     666,
+     245
+    ],
+    [
+     684,
+     249
+    ],
+    [
+     703,
+     257
+    ]
+   ],
+   "d": "Rises in the Kingswall and wanders east through barley to the Strela. It floods each spring, politely, and leaves good soil."
+  },
+  {
+   "n": "Mezha",
+   "pts": [
+    [
+     701,
+     313
+    ],
+    [
+     709,
+     304
+    ],
+    [
+     711,
+     293
+    ],
+    [
+     720,
+     281
+    ],
+    [
+     719,
+     268
+    ],
+    [
+     723,
+     254
+    ]
+   ],
+   "d": "The name means boundary. It has been the edge of an estate, a province and a language, and has not moved."
+  },
+  {
+   "n": "Ardeshan",
+   "pts": [
+    [
+     759,
+     318
+    ],
+    [
+     769,
+     311
+    ],
+    [
+     783,
+     308
+    ],
+    [
+     797,
+     299
+    ],
+    [
+     811,
+     295
+    ],
+    [
+     823,
+     287
+    ],
+    [
+     834,
+     285
+    ]
+   ],
+   "d": "The East March's own river, out of the hills to the eastern sea. Its Veyrish bridges are older than its roads."
+  },
+  {
+   "n": "Seldra",
+   "pts": [
+    [
+     727,
+     196
+    ],
+    [
+     739,
+     192
+    ],
+    [
+     752,
+     196
+    ],
+    [
+     765,
+     195
+    ],
+    [
+     777,
+     201
+    ],
+    [
+     790,
+     204
+    ]
+   ],
+   "d": "Meltwater river of the north-east. In June it is half a mile wide. By August children walk over it."
+  },
+  {
+   "n": "Zimnitsa",
+   "pts": [
+    [
+     366,
+     219
+    ],
+    [
+     378,
+     211
+    ],
+    [
+     391,
+     208
+    ],
+    [
+     403,
+     198
+    ],
+    [
+     415,
+     192
+    ],
+    [
+     429,
+     184
+    ]
+   ],
+   "d": "Slow and black, out of the Komarna bogs into Lake Belo. The first river to freeze and the last to admit it is spring."
+  },
+  {
+   "n": "Olenya",
+   "pts": [
+    [
+     492,
+     151
+    ],
+    [
+     479,
+     147
+    ],
+    [
+     467,
+     139
+    ],
+    [
+     455,
+     138
+    ],
+    [
+     445,
+     130
+    ],
+    [
+     436,
+     125
+    ]
+   ],
+   "d": "Reindeer swim it twice a year on their way to and from the coast. Hunters keep the same calendar."
+  },
+  {
+   "n": "Morozna",
+   "pts": [
+    [
+     562,
+     167
+    ],
+    [
+     557,
+     153
+    ],
+    [
+     548,
+     141
+    ],
+    [
+     550,
+     126
+    ],
+    [
+     542,
+     112
+    ],
+    [
+     543,
+     97
+    ],
+    [
+     536,
+     85
+    ],
+    [
+     533,
+     73
+    ]
+   ],
+   "d": "Runs from the last trees to the ice coast. For seven months it is the best road in the north."
+  },
+  {
+   "n": "Tikhona",
+   "pts": [
+    [
+     398,
+     172
+    ],
+    [
+     388,
+     162
+    ],
+    [
+     377,
+     159
+    ],
+    [
+     365,
+     150
+    ],
+    [
+     353,
+     147
+    ],
+    [
+     338,
+     139
+    ]
+   ],
+   "d": "A quiet river over flat tundra. Its course is marked with poles, because under snow it looks like everything else."
+  },
+  {
+   "n": "Smolka",
+   "pts": [
+    [
+     322,
+     230
+    ],
+    [
+     309,
+     222
+    ],
+    [
+     294,
+     223
+    ],
+    [
+     279,
+     216
+    ],
+    [
+     264,
+     221
+    ],
+    [
+     250,
+     218
+    ],
+    [
+     234,
+     220
+    ]
+   ],
+   "d": "The pitch river, brown with pine tar and packed with logs from the thaw to the first frost."
+  },
+  {
+   "n": "Olovna",
+   "pts": [
+    [
+     309,
+     311
+    ],
+    [
+     301,
+     306
+    ],
+    [
+     293,
+     307
+    ],
+    [
+     285,
+     300
+    ],
+    [
+     277,
+     299
+    ],
+    [
+     273,
+     293
+    ]
+   ],
+   "d": "Comes off the Kingswall past the tin diggings. Trout avoid it below Olovets and so should you."
+  },
+  {
+   "n": "Keddow",
+   "pts": [
+    [
+     234,
+     326
+    ],
+    [
+     224,
+     319
+    ],
+    [
+     213,
+     319
+    ],
+    [
+     202,
+     312
+    ],
+    [
+     189,
+     314
+    ],
+    [
+     179,
+     308
+    ],
+    [
+     166,
+     309
+    ]
+   ],
+   "d": "An Ordanic salmon river. The map office renamed it last autumn and the salmon have not been told."
+  }
+ ],
+ "areas": [
+  {
+   "n": "Chorna Forest",
+   "k": "forest",
+   "p": [
+    292,
+    196
+   ],
+   "r": 18,
+   "d": "Black spruce for a fortnight's walk in any direction. Foresters blaze the trees at head height, for winter head height."
+  },
+  {
+   "n": "The Medvezha",
+   "k": "forest",
+   "p": [
+    234,
+    256
+   ],
+   "r": 15,
+   "d": "Deep forest that no felling crew has got far into. It is named for its bears."
+  },
+  {
+   "n": "The Silent Firs",
+   "k": "forest",
+   "p": [
+    544,
+    179
+   ],
+   "r": 14,
+   "d": "The forest east of the Northern Temple. Pilgrims used to walk through without speaking. There are fewer pilgrims, but nobody has started talking."
+  },
+  {
+   "n": "Rathwen Wood",
+   "k": "forest",
+   "p": [
+    203,
+    346
+   ],
+   "r": 12,
+   "d": "Oak and beech, the mildest corner of the country. Ordanic families hold old rights to its acorns and mention them often."
+  },
+  {
+   "n": "The Polyana",
+   "k": "plain",
+   "p": [
+    604,
+    217
+   ],
+   "r": 18,
+   "d": "Rye and barley to the horizon on black soil. This is the best grain land in the north."
+  },
+  {
+   "n": "The Kolodna",
+   "k": "plain",
+   "p": [
+    725,
+    302
+   ],
+   "r": 14,
+   "d": "The south-eastern wheat country, dry and windy behind the mountains. It is named for the wells Darethi settlers dug."
+  },
+  {
+   "n": "Narodny Heath",
+   "k": "moor",
+   "p": [
+    737,
+    221
+   ],
+   "r": 11,
+   "d": "The Crown Heath until two years ago. The new name means the people's heath."
+  },
+  {
+   "n": "The Komarna",
+   "k": "marsh",
+   "p": [
+    378,
+    204
+   ],
+   "r": 9,
+   "d": "Bog, cranberries and mosquitoes. Pickers go in smoke-blackened and come out bitten anyway."
+  },
+  {
+   "n": "The Belina",
+   "k": "ice",
+   "p": [
+    383,
+    108
+   ],
+   "r": 17,
+   "d": "Level tundra under snow for most of the year. Herders cross it by lines of stakes."
+  },
+  {
+   "n": "The Sledgelands",
+   "k": "ice",
+   "p": [
+    507,
+    103
+   ],
+   "r": 17,
+   "d": "Hunting country of fox, hare and reindeer. Dog teams have right of way over everything, marshals included."
+  },
+  {
+   "n": "The Kosa",
+   "k": "ice",
+   "p": [
+    139,
+    236
+   ],
+   "r": 13,
+   "d": "The name means scythe. A curved arm of frozen ground that shelters the western forests and gets no thanks for it."
+  },
+  {
+   "n": "The Sarvand Hills",
+   "k": "hills",
+   "p": [
+    768,
+    267
+   ],
+   "r": 12,
+   "d": "Dry Veyrish hills of heather, terraces and small stone villages. Every one has a view, and an opinion of the new tenants."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Golova",
+   "k": "peak",
+   "p": [
+    545,
+    250
+   ],
+   "d": "King's Head until the revolution. Local people now just say Golova, the head."
+  },
+  {
+   "n": "Krivy Zub",
+   "k": "peak",
+   "p": [
+    365,
+    267
+   ],
+   "d": "A leaning spike of the Kingswall. The name means crooked tooth."
+  },
+  {
+   "n": "Parna Falls",
+   "k": "waterfall",
+   "p": [
+    435,
+    146
+   ],
+   "d": "The Belka drops off the forest shelf here and steams in the frost. It can be seen a day away."
+  },
+  {
+   "n": "The Strela Gate",
+   "k": "gorge",
+   "p": [
+    655,
+    268
+   ],
+   "d": "The Strela leaves the mountains through a cut so narrow that the sun reaches the water only at noon."
+  },
+  {
+   "n": "The Unfrozen Well",
+   "k": "spring",
+   "p": [
+    604,
+    196
+   ],
+   "d": "It has never iced over. Herders water their reindeer here all winter, and scholars have been sent for twice."
+  },
+  {
+   "n": "Zerno Cave",
+   "k": "cave",
+   "p": [
+    661,
+    291
+   ],
+   "d": "A dry cave where villagers have hidden grain from every government so far."
+  },
+  {
+   "n": "Letny Palace",
+   "k": "ruin",
+   "p": [
+    421,
+    196
+   ],
+   "d": "The Mage Kings' summer house by the lake, half burned. Open on rest days as an example of something."
+  },
+  {
+   "n": "Strela Bridge",
+   "k": "bridge",
+   "p": [
+    725,
+    253.8
+   ],
+   "d": "The third bridge on this spot. The two before it were named after kings."
+  },
+  {
+   "n": "The Antler Heap",
+   "k": "wonder",
+   "p": [
+    477,
+    121
+   ],
+   "d": "Every hunter adds a pair of shed antlers on the way north. It is now the tallest thing on the tundra."
+  },
+  {
+   "n": "Kosa Light",
+   "k": "light",
+   "p": [
+    106,
+    299
+   ],
+   "d": "Marks the tip of the Kosa for ships feeling their way in from the Outer Cold. The keeper gets post twice a year."
+  },
+  {
+   "n": "The Turning Post",
+   "k": "wonder",
+   "p": [
+    658,
+    173
+   ],
+   "d": "Where the commissars thrown out by the Commune stopped to empty the snow from their boots. Someone put up a marker."
+  },
+  {
+   "n": "The Nemy Stones",
+   "k": "wonder",
+   "p": [
+    217,
+    335
+   ],
+   "d": "Sixteen standing stones, older than any kingdom. The name means the silent ones."
+  },
+  {
+   "n": "Dezh Sorashk",
+   "k": "ruin",
+   "p": [
+    748,
+    336
+   ],
+   "d": "The hill fort that would not be bought. It held for a week last autumn, and the gatehouse has not been repaired."
+  },
+  {
+   "n": "The Ice Library",
+   "k": "cave",
+   "p": [
+    579,
+    107
+   ],
+   "d": "A cave in clear old ice, with leaves, feathers and one very surprised hare shelved in layers."
+  }
+ ],
+ "coast": [
+  {
+   "n": "The Sickle Gulf",
+   "k": "bay",
+   "p": [
+    152,
+    280
+   ],
+   "d": "Sheltered water behind the Kosa. Log rafts wait here for a tide, and seals wait on the log rafts."
+  },
+  {
+   "n": "Tyulen Bay",
+   "k": "bay",
+   "p": [
+    414,
+    76
+   ],
+   "d": "Open for about ten weeks. The seals leave when the hunters arrive, and come back to watch them go."
+  },
+  {
+   "n": "Lake Slepo",
+   "k": "lagoon",
+   "p": [
+    428,
+    99
+   ],
+   "d": "A round tundra lake on the Belka, white with ice for most of the year. Slepo means blind."
+  },
+  {
+   "n": "Cape Krayny",
+   "k": "cape",
+   "p": [
+    825,
+    198
+   ],
+   "d": "The far north-eastern corner. Its lookout has reported nothing for thirty years, and is proud of it."
+  },
+  {
+   "n": "Rukavitsa",
+   "k": "lagoon",
+   "p": [
+    797,
+    188
+   ],
+   "d": "Quiet water behind the north-eastern spit, where herring boats sit out the gales. It is named for its mitten shape."
+  },
+  {
+   "n": "Amberwrack Strand",
+   "k": "beach",
+   "p": [
+    833,
+    262
+   ],
+   "d": "Veyrish women comb it for amber after storms. The council has asked for a tenth and been shown some pebbles."
+  }
+ ],
+ "roads": [
+  [
+   "Avastria",
+   "Zhelezar"
+  ],
+  [
+   "Avastria",
+   "Narodin"
+  ],
+  [
+   "Narodin",
+   "Mlynarka"
+  ],
+  [
+   "Mlynarka",
+   "Brodenka"
+  ],
+  [
+   "Brodenka",
+   "Northern Temple"
+  ],
+  [
+   "Northern Temple",
+   "Svechna"
+  ],
+  [
+   "Svechna",
+   "Sigovo"
+  ],
+  [
+   "Sigovo",
+   "Letny Palace"
+  ],
+  [
+   "Medenka",
+   "Letny Palace"
+  ],
+  [
+   "Medenka",
+   "Olovets"
+  ],
+  [
+   "Olovets",
+   "Trivoda"
+  ],
+  [
+   "Trivoda",
+   "Splavna"
+  ],
+  [
+   "Trivoda",
+   "Pilnya"
+  ],
+  [
+   "Keddowbridge",
+   "West March camp"
+  ],
+  [
+   "Keddowbridge",
+   "Trivoda"
+  ],
+  [
+   "Tyulenka",
+   "Parna Falls"
+  ],
+  [
+   "Parna Falls",
+   "Svechna"
+  ],
+  [
+   "Avastria",
+   "Seldyanka"
+  ],
+  [
+   "Strela Bridge",
+   "Vesovo"
+  ],
+  [
+   "Vesovo",
+   "Zerno Cave"
+  ],
+  [
+   "East March camp",
+   "Kanisar"
+  ],
+  [
+   "East March camp",
+   "Arvandar"
+  ],
+  [
+   "Arvandar",
+   "Dezh Sorashk"
+  ],
+  [
+   "Ustrela",
+   "Kanisar"
+  ]
+ ]
+}

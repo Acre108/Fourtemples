@@ -1,0 +1,433 @@
+{
+ "id": "kess",
+ "tagline": "Heath, sheep and long meetings, two years after the governor was locked up.",
+ "land": "Most of Free Kessmark lies between two rivers, the Zelna in the west and the Kessen in the east, with the Kingswall closing off the north. Heath covers the upper two thirds. Below it the land drops to open grass and the country's only real grain, then rises again towards the ice. There is no coast. The two rivers meet at the south-east corner and leave together.",
+ "climate": "Cold and windy, with long winters on the heath. Rain comes in from the west and falls heaviest on the Kingswall, so the streams run full in spring and thin by harvest. The southern grass gets a month more growing weather than the north, and mentions it often.",
+ "living": "Wool first, then mutton, then whatever the mines under the Kingswall bring up. Most of the wool goes north through the pass to Avastria, the largest customer. The southern mills cannot feed everyone, so food comes in from Velmont by the long road through Dunmere. Some places took new names after the rising. The old signposts were used for fencing.",
+ "capital": {
+  "d": "The Assembly sits in a wool hall here and runs late. Speakers stand on a bale, and a heavy session can be judged by how flat it is."
+ },
+ "known": {},
+ "ports": {},
+ "towns": [
+  {
+   "n": "Tridni",
+   "k": "town",
+   "p": [
+    513,
+    284
+   ],
+   "d": "Halfway market on the high road. The name means Three Days, the time between the rising and the first Avastrian column."
+  },
+  {
+   "n": "Zelbrod",
+   "k": "town",
+   "p": [
+    464,
+    335
+   ],
+   "d": "The Zelna crossing on the road to Holt. Its inn has two dining rooms, and the landlord never asks why you want the other one."
+  },
+  {
+   "n": "Smetka",
+   "k": "town",
+   "p": [
+    550,
+    334
+   ],
+   "d": "Market town above the Kessen crossing, full of clerks lent by Dunmere. It has the tidiest books in the republic and is a little smug."
+  },
+  {
+   "n": "Zernova",
+   "k": "town",
+   "p": [
+    494,
+    352
+   ],
+   "d": "Mills and grain market where the Mlinka nears the Zelna. Northern wool comes down, southern flour goes up."
+  },
+  {
+   "n": "Rudnova",
+   "k": "mine",
+   "p": [
+    481,
+    268
+   ],
+   "d": "Iron pits at the foot of the Kingswall. The miners send one speaker to the Assembly, chosen for volume."
+  },
+  {
+   "n": "Glasna",
+   "k": "village",
+   "p": [
+    475,
+    301
+   ],
+   "d": "Means Outspoken, a name chosen after the rising. It has held four meetings about changing it back."
+  },
+  {
+   "n": "Pashmar",
+   "k": "village",
+   "p": [
+    542,
+    279
+   ],
+   "d": "A Darethi-speaking wool station in the north-east. The name means wool town."
+  },
+  {
+   "n": "Briskov",
+   "k": "village",
+   "p": [
+    529,
+    319
+   ],
+   "d": "Estate village of the Brisk family, who joined the rising early. The villagers say they joined it the day before."
+  },
+  {
+   "n": "Poklon",
+   "k": "shrine",
+   "p": [
+    490,
+    377
+   ],
+   "d": "A hill shrine on the way south. The names on the Draw Board are read before every service, however long it takes."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Runitsa",
+   "pts": [
+    [
+     499,
+     259
+    ],
+    [
+     500,
+     272
+    ],
+    [
+     503,
+     286
+    ],
+    [
+     504,
+     300
+    ],
+    [
+     506,
+     314
+    ],
+    [
+     509,
+     328
+    ],
+    [
+     513,
+     344
+    ],
+    [
+     519,
+     359
+    ]
+   ],
+   "d": "The fleece river. It comes down beside the high road, and every washing pool between the pass and the capital has an owner."
+  },
+  {
+   "n": "Rudenka",
+   "pts": [
+    [
+     484,
+     261
+    ],
+    [
+     478,
+     271
+    ],
+    [
+     475,
+     283
+    ],
+    [
+     471,
+     297
+    ],
+    [
+     467,
+     310
+    ],
+    [
+     462,
+     324
+    ]
+   ],
+   "d": "Runs rust red below the Rudnova pits. Sheep that drink from it can be picked out at market."
+  },
+  {
+   "n": "Vresna",
+   "pts": [
+    [
+     531,
+     262
+    ],
+    [
+     534,
+     274
+    ],
+    [
+     538,
+     286
+    ],
+    [
+     546,
+     296
+    ],
+    [
+     556,
+     303
+    ],
+    [
+     565.5,
+     308
+    ]
+   ],
+   "d": "Falls off the Kingswall and crosses the heath to the Kessen, as brown as strong tea all the way."
+  },
+  {
+   "n": "Mokrina",
+   "pts": [
+    [
+     527,
+     306
+    ],
+    [
+     533,
+     314
+    ],
+    [
+     536,
+     325
+    ],
+    [
+     538,
+     336
+    ],
+    [
+     542.6,
+     348.9
+    ]
+   ],
+   "d": "Seeps out of the Tryasina and takes its time reaching the Kessen."
+  },
+  {
+   "n": "Mlinka",
+   "pts": [
+    [
+     487,
+     315
+    ],
+    [
+     485,
+     326
+    ],
+    [
+     487,
+     337
+    ],
+    [
+     490,
+     347
+    ],
+    [
+     498,
+     358
+    ]
+   ],
+   "d": "The mill river, with eleven wheels on it. The millers meet monthly to argue about who is holding back the water."
+  },
+  {
+   "n": "Sturna",
+   "pts": [
+    [
+     486,
+     384
+    ],
+    [
+     484,
+     376
+    ],
+    [
+     483,
+     368
+    ],
+    [
+     487,
+     360
+    ]
+   ],
+   "d": "Cold and quick in spring, when the snow comes off the southern hills. In August it can be stepped over."
+  }
+ ],
+ "areas": [
+  {
+   "n": "Vresina",
+   "k": "moor",
+   "p": [
+    488,
+    288
+   ],
+   "r": 13,
+   "d": "Heather to the horizon, with stone sheepfolds a day's walk apart. In late summer the whole of it turns purple and hums with bees."
+  },
+  {
+   "n": "The Commons",
+   "k": "moor",
+   "p": [
+    545,
+    312
+   ],
+   "r": 10,
+   "d": "Fenced for the crown's deer until the rising. The fences heated a good many kitchens that winter, and now anyone may graze here."
+  },
+  {
+   "n": "Ravnitsa",
+   "k": "plain",
+   "p": [
+    480,
+    345
+   ],
+   "r": 11,
+   "d": "The country's one good stretch of barley and rye, tucked inside the bend of the Zelna."
+  },
+  {
+   "n": "The Tryasina",
+   "k": "marsh",
+   "p": [
+    524,
+    303
+   ],
+   "r": 6,
+   "d": "A wet hollow in the heath, dangerous to travellers who leave the path. The name means quaking bog."
+  },
+  {
+   "n": "Yuzhna Hills",
+   "k": "hills",
+   "p": [
+    468,
+    376
+   ],
+   "r": 7,
+   "d": "Summer grazing at the southern end of the republic. Shepherds go up in May and hear the election results in June."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Old Baba",
+   "k": "peak",
+   "p": [
+    460,
+    258
+   ],
+   "d": "A round-shouldered peak that keeps its snow late. When Baba takes off her shawl, it is safe to shear."
+  },
+  {
+   "n": "The Draw House",
+   "k": "ruin",
+   "p": [
+    513,
+    264
+   ],
+   "d": "Workers taken in the Draw spent their last night in Kessmark here, below the pass. The roof has since been pulled down."
+  },
+  {
+   "n": "Skrivna",
+   "k": "cave",
+   "p": [
+    523,
+    260
+   ],
+   "d": "Families hid their children here when the Draw came round. Heights and names are scratched beside the entrance."
+  },
+  {
+   "n": "Kositsa Falls",
+   "k": "waterfall",
+   "p": [
+    534,
+    272
+   ],
+   "d": "The Vresna drops off the Kingswall in three strands that cross like a plait."
+  },
+  {
+   "n": "The Veche Stone",
+   "k": "wonder",
+   "p": [
+    492,
+    301
+   ],
+   "d": "A flat boulder where the heath villages met long before there was an Assembly. Whoever stands on it may speak."
+  },
+  {
+   "n": "Studena",
+   "k": "spring",
+   "p": [
+    488,
+    314
+   ],
+   "d": "Source of the Mlinka, painfully cold all year. Shepherds settle bets by who can keep a hand in it longest."
+  },
+  {
+   "n": "Zelna Bridge",
+   "k": "bridge",
+   "p": [
+    492,
+    359
+   ],
+   "d": "Built over the Zelna by Avastrian engineers, as a gift to the new republic."
+  }
+ ],
+ "coast": [],
+ "roads": [
+  [
+   "Kessmark",
+   "Tridni"
+  ],
+  [
+   "Tridni",
+   "The Draw House"
+  ],
+  [
+   "Tridni",
+   "Rudnova"
+  ],
+  [
+   "Rudnova",
+   "Glasna"
+  ],
+  [
+   "Glasna",
+   "Zelbrod"
+  ],
+  [
+   "Kessmark",
+   "Zernova"
+  ],
+  [
+   "Zernova",
+   "Zelna Bridge"
+  ],
+  [
+   "Zelna Bridge",
+   "Poklon"
+  ],
+  [
+   "Kessmark",
+   "Briskov"
+  ],
+  [
+   "Briskov",
+   "Smetka"
+  ],
+  [
+   "Tridni",
+   "Pashmar"
+  ]
+ ]
+}

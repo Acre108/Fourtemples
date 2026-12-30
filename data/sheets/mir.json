@@ -1,0 +1,419 @@
+{
+ "id": "mir",
+ "tagline": "Half land, half water, and it depends when you ask.",
+ "land": "One long reed fen, a thin eastern strand, a smaller isle to the north and a few crumbs beyond it. Nothing stands much higher than a tall man on a table. Creeks drain the middle of the fen to the sea, and the tide pushes them back twice a day. Mudbanks shift every winter, so maps are sold with a date on them. Qareth holds dry ground at both ends of the fen.",
+ "climate": "Mild and wet underfoot. The Shieldback takes most of the rain, so the fen lives on sea fog and what little gets past. Warm water from the Underfire coast keeps the southern creeks open all year. The northern isles get the wind, and drifting ice in a bad winter.",
+ "living": "Eels first, then fish, wildfowl and a tough barley that puts up with salt. Reeds make the roofs, the floors and much of the ground. The real money is in tolls, pilots and cargoes nobody has described too closely. Timber, iron and stone all come in by boat, and the boat is usually worth more than the house.",
+ "capital": {
+  "d": "A stilt-city where House Corvane's doge sits. The streets are boats, and the short ones are planks pulled up at dusk."
+ },
+ "known": {},
+ "ports": {
+  "mirp": {
+   "n": "Pilotsgate",
+   "d": "The toll harbour on the salt channels, where ships for Qareth take on a pilot."
+  }
+ },
+ "towns": [
+  {
+   "n": "Elevenbridge",
+   "k": "town",
+   "p": [
+    882,
+    658
+   ],
+   "d": "A creek market under eleven low bridges."
+  },
+  {
+   "n": "Tidemill",
+   "k": "town",
+   "p": [
+    912,
+    660
+   ],
+   "d": "Tide mills grind the fen's barley here. The bread is flat and salty."
+  },
+  {
+   "n": "Fowlholm",
+   "k": "village",
+   "p": [
+    875,
+    727
+   ],
+   "d": "A wildfowlers' village, busiest in winter when the geese come in."
+  },
+  {
+   "n": "Smokehythe",
+   "k": "town",
+   "p": [
+    842,
+    754
+   ],
+   "d": "The great eel market, with forty smokehouses."
+  },
+  {
+   "n": "Ropewick",
+   "k": "port",
+   "p": [
+    832,
+    740
+   ],
+   "d": "Ropewalks and chandlers. It sold Qareth the ropes to pull its fleet off the mud after the Salt War."
+  },
+  {
+   "n": "Darkhythe",
+   "k": "port",
+   "p": [
+    852,
+    775
+   ],
+   "d": "A southern landing that shows no lamps. Its boats steer home by Aurenne's Vigil Light."
+  },
+  {
+   "n": "Strandwick",
+   "k": "port",
+   "p": [
+    944,
+    616
+   ],
+   "d": "Fishing port on the eastern strand. By custom, boats are lent freely and always returned."
+  },
+  {
+   "n": "Outerhythe",
+   "k": "port",
+   "p": [
+    955,
+    557
+   ],
+   "d": "Pilots bound for the outer sea leave from here."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Corvane Lode",
+   "pts": [
+    [
+     891,
+     645
+    ],
+    [
+     886,
+     652
+    ],
+    [
+     883,
+     661
+    ],
+    [
+     887,
+     670
+    ],
+    [
+     893,
+     676
+    ],
+    [
+     902,
+     682
+    ],
+    [
+     911,
+     686
+    ],
+    [
+     922,
+     691
+    ]
+   ],
+   "d": "The capital's creek, named for the ruling house. It runs out on the ebb and back in on the flood."
+  },
+  {
+   "n": "Barley Lode",
+   "pts": [
+    [
+     902,
+     645
+    ],
+    [
+     905,
+     652
+    ],
+    [
+     912,
+     656
+    ],
+    [
+     920,
+     657
+    ],
+    [
+     926,
+     661
+    ],
+    [
+     933,
+     664
+    ]
+   ],
+   "d": "A barley creek. Loaded barges go down on one tide and come home empty on the next."
+  },
+  {
+   "n": "Elver",
+   "pts": [
+    [
+     884,
+     701
+    ],
+    [
+     876,
+     704
+    ],
+    [
+     870,
+     711
+    ],
+    [
+     860,
+     712
+    ],
+    [
+     852,
+     718
+    ],
+    [
+     842,
+     720
+    ]
+   ],
+   "d": "Young eels come up it each spring in such numbers that children scoop them out with hats."
+  },
+  {
+   "n": "Long Lode",
+   "pts": [
+    [
+     895,
+     703
+    ],
+    [
+     898,
+     711
+    ],
+    [
+     892,
+     718
+    ],
+    [
+     894,
+     725
+    ],
+    [
+     888,
+     730
+    ],
+    [
+     883,
+     737
+    ]
+   ],
+   "d": "A winding creek that takes two tides to travel."
+  },
+  {
+   "n": "Tazireh",
+   "pts": [
+    [
+     858,
+     734
+    ],
+    [
+     851,
+     740
+    ],
+    [
+     850,
+     748
+    ],
+    [
+     846,
+     755
+    ],
+    [
+     852,
+     761
+    ],
+    [
+     857,
+     763
+    ],
+    [
+     865,
+     767
+    ]
+   ],
+   "d": "A grand Veyrish name for a brown creek. Its eels fetch the best price at Smokehythe."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Quakefen",
+   "k": "marsh",
+   "p": [
+    899,
+    638
+   ],
+   "r": 9,
+   "d": "A skin of moss and roots over deep water. Walk gently."
+  },
+  {
+   "n": "The Salt Barley",
+   "k": "plain",
+   "p": [
+    909,
+    671
+   ],
+   "r": 9,
+   "d": "The republic's bread, grown on banks of dredged mud. The fields are measured again after every storm."
+  },
+  {
+   "n": "The Feather Fen",
+   "k": "marsh",
+   "p": [
+    897,
+    719
+   ],
+   "r": 12,
+   "d": "Winter home of most of the world's geese. The hunting is good and the noise is terrible."
+  },
+  {
+   "n": "The Long Reed",
+   "k": "marsh",
+   "p": [
+    935,
+    636
+   ],
+   "r": 9,
+   "d": "The best thatching reed in the east. A cut channel vanishes again within a month."
+  },
+  {
+   "n": "Ishtaveh Reeds",
+   "k": "marsh",
+   "p": [
+    834,
+    763
+   ],
+   "r": 8,
+   "d": "Named after a Veyrish lord who bought it unseen. Bills for his rent still arrive now and then."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Summer Fleet",
+   "k": "battlefield",
+   "p": [
+    859,
+    703
+   ],
+   "d": "Ribs of Qareth's ships in the mud, thirty-five years on. Herons nest in the best cabins."
+  },
+  {
+   "n": "Elver Bridge",
+   "k": "bridge",
+   "p": [
+    864,
+    712
+   ],
+   "d": "The only bridge in Mirevale never pulled up at night."
+  },
+  {
+   "n": "The Greystone",
+   "k": "wonder",
+   "p": [
+    900,
+    695
+   ],
+   "d": "One grey boulder, dropped by ice long ago. There is no other rock in the fen."
+  },
+  {
+   "n": "The Floating Holm",
+   "k": "wonder",
+   "p": [
+    861,
+    751
+   ],
+   "d": "A floating reed island with three houses on it. It moves with the wind."
+  },
+  {
+   "n": "The Barge Light",
+   "k": "light",
+   "p": [
+    896,
+    732
+   ],
+   "d": "A lighthouse on a barge. It is moved whenever the channels shift."
+  },
+  {
+   "n": "Sweetwell",
+   "k": "spring",
+   "p": [
+    948,
+    572
+   ],
+   "d": "The only fresh spring on the northern isle. Every outbound ship fills its barrels here."
+  }
+ ],
+ "coast": [
+  {
+   "n": "The Salt Channels",
+   "k": "strait",
+   "p": [
+    847,
+    704
+   ],
+   "d": "The toll water. The peace with Qareth was signed on a sandbank here, which has since washed away."
+  },
+  {
+   "n": "Elbow Bay",
+   "k": "bay",
+   "p": [
+    884,
+    743
+   ],
+   "d": "The one quiet anchorage on the ocean side, with a floor of soft mud that is slow to let go."
+  },
+  {
+   "n": "The Race",
+   "k": "strait",
+   "p": [
+    946,
+    591
+   ],
+   "d": "The whole tide squeezes through this gap. Ships cross at slack water."
+  },
+  {
+   "n": "The Pilots' Holms",
+   "k": "island",
+   "p": [
+    929,
+    506
+   ],
+   "d": "Scraps of reed and dune in the far north. Pilots winter goats here."
+  }
+ ],
+ "roads": [
+  [
+   "Mirevale",
+   "Elevenbridge"
+  ],
+  [
+   "Mirevale",
+   "Tidemill"
+  ],
+  [
+   "Fowlholm",
+   "Elver Bridge"
+  ],
+  [
+   "Smokehythe",
+   "Ropewick"
+  ]
+ ]
+}

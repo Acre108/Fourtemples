@@ -1,0 +1,272 @@
+{
+ "id": "ash",
+ "tagline": "One grey mountain, one good road, and a price for using it.",
+ "land": "A knot of high ground between Dareth and Veyr, broken by one green valley that runs south to the Glass Sea. Heath covers the northern slopes and grass the western ones. The name comes from the rock, a soft pale stone that crumbles to grey powder. On windy days the summits seem to smoke. There has never been a fire under them, though visitors keep asking.",
+ "climate": "Cold winters, short bright summers and wind at every hour. Rain from the west falls on the Dareth side, so the eastern slopes are drier and browner. Snow lies beside the pass road well into spring, and the lake shore is the only place that expects a mild week.",
+ "living": "Iron from the hills, sheep on the heath and tolls from everybody. The valley and the western grass grow barley and hay, though never quite enough. The rest comes over the lake or down the pass, and pays to do so. Most families are Veyrish by speech. The Darethi minority keeps a good share of the account books.",
+ "capital": {
+  "d": "The prince's seat, where the pass road meets the valley. Every inn has a stable, a strongroom and a printed list of charges."
+ },
+ "known": {
+  "The Ashpeak Pass": "The way through the range, open to anyone who pays. The toll board is repainted each spring and the prices only go up."
+ },
+ "towns": [
+  {
+   "n": "Orsalath",
+   "k": "port",
+   "p": [
+    704,
+    401
+   ],
+   "d": "The lake harbour at the foot of the valley. It ships iron out, brings grain in and weighs both twice."
+  },
+  {
+   "n": "Tamarveh",
+   "k": "town",
+   "p": [
+    686,
+    389
+   ],
+   "d": "Market town where hill wool meets lowland barley. Prices are called in Veyrish and argued in Darethi."
+  },
+  {
+   "n": "Vashkand",
+   "k": "village",
+   "p": [
+    719,
+    363
+   ],
+   "d": "Halfway village below the pass. Drovers rest their animals here before the last stretch."
+  },
+  {
+   "n": "Kohzarad",
+   "k": "mine",
+   "p": [
+    741,
+    377
+   ],
+   "d": "The best iron in the principality. The older workings below it are flooded."
+  },
+  {
+   "n": "Khorineth",
+   "k": "village",
+   "p": [
+    755,
+    378
+   ],
+   "d": "Shepherds and muleteers on the dry eastern grass. They know paths over the hills and will describe them for a fee."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Soraveh",
+   "pts": [
+    [
+     714,
+     367
+    ],
+    [
+     715,
+     372
+    ],
+    [
+     719,
+     377
+    ],
+    [
+     719,
+     383
+    ],
+    [
+     715,
+     389
+    ],
+    [
+     709,
+     395
+    ],
+    [
+     706,
+     399
+    ],
+    [
+     704,
+     404
+    ]
+   ],
+   "d": "Runs from the high snow past the capital to the lake. Grey with rock dust in spring, clear by midsummer."
+  },
+  {
+   "n": "Galevar",
+   "pts": [
+    [
+     706,
+     375
+    ],
+    [
+     701,
+     377
+    ],
+    [
+     695,
+     380
+    ],
+    [
+     690,
+     385
+    ],
+    [
+     684,
+     391
+    ],
+    [
+     683,
+     398
+    ],
+    [
+     686,
+     405
+    ]
+   ],
+   "d": "Waters the western pastures. The name is Veyrish for herd water."
+  },
+  {
+   "n": "Barfane",
+   "pts": [
+    [
+     737,
+     384
+    ],
+    [
+     732,
+     390
+    ],
+    [
+     731,
+     397
+    ],
+    [
+     732,
+     403
+    ],
+    [
+     734,
+     409
+    ]
+   ],
+   "d": "A snowmelt stream that joins the Ash Beck. The name means snow water, and it is dry by harvest."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Pale Shoulders",
+   "k": "range",
+   "p": [
+    742,
+    386
+   ],
+   "r": 10,
+   "d": "Bare ridges of crumbling grey stone. Walkers come home looking like millers."
+  },
+  {
+   "n": "The Prince's Hay",
+   "k": "valley",
+   "p": [
+    719,
+    395
+   ],
+   "r": 7,
+   "d": "The one broad valley, mown twice a year to feed other people's mules at a fair profit."
+  },
+  {
+   "n": "Vasheth Heath",
+   "k": "moor",
+   "p": [
+    705,
+    368
+   ],
+   "r": 9,
+   "d": "Cold, open sheep country below the pass. The walls are for shelter, since nobody can agree on the boundaries."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Old Khorin",
+   "k": "peak",
+   "p": [
+    733,
+    364
+   ],
+   "d": "The highest summit, trailing grey dust in any wind. Strangers take it for smoke, but there is no fire under it."
+  },
+  {
+   "n": "The Sealed House",
+   "k": "wonder",
+   "p": [
+    748,
+    393
+   ],
+   "d": "A stone hut where letters from the Veyrish crown are kept, all still sealed. The roof is in good repair."
+  },
+  {
+   "n": "Soraveh Bridge",
+   "k": "bridge",
+   "p": [
+    715,
+    389
+   ],
+   "d": "Two arches over the Soraveh, older than the principality. The toll keeper lives beside it."
+  },
+  {
+   "n": "Yakhdaneh",
+   "k": "cave",
+   "p": [
+    701,
+    385
+   ],
+   "d": "A deep cave with ice in it all year, where Tamarveh stores its mutton. The name means ice store."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Orsalath Water",
+   "k": "bay",
+   "p": [
+    699,
+    410
+   ],
+   "d": "The northern bay of the Glass Sea. On a still day you can read the names on sunken barges."
+  },
+  {
+   "n": "Powder Strand",
+   "k": "beach",
+   "p": [
+    712,
+    403
+   ],
+   "d": "A beach of fine grey rock dust washed down from the hills. It gets into everything, including the bread."
+  }
+ ],
+ "roads": [
+  [
+   "Ashpeak",
+   "Orsalath"
+  ],
+  [
+   "Tamarveh",
+   "Soraveh Bridge"
+  ],
+  [
+   "Soraveh Bridge",
+   "Ashpeak"
+  ],
+  [
+   "Ashpeak",
+   "Kohzarad"
+  ],
+  [
+   "Kohzarad",
+   "Khorineth"
+  ]
+ ]
+}

@@ -1,0 +1,668 @@
+{
+ "id": "isle",
+ "tagline": "Cold, wet and nobody's. Everyone has named them, and no one has stayed.",
+ "land": "Scattered islands all round the outer ocean, with nothing beyond them but the Ice Wall. The western isles are the largest: dark pine in the north, wind-bent oak in the south. The northern isles are bare tundra and old ice. The southern isles stand on the Underfire, so they are green and steaming while ice drifts past the beaches.",
+ "climate": "A cold current runs off the Ice Wall and brings ice, fog and storms in every season. Rain comes in from the west, so camps keep to the eastern shores. The southern isles are the exception: the ground is warm, though the sea is not.",
+ "living": "A little summer fishing, seals, whales, eggs and driftwood. There is timber in the west that would cost more to fetch than to grow. Crews come in late spring and leave before the autumn gales. Those still here in winter are hermits, castaways or bad at dates.",
+ "capital": {
+  "d": "There is none. No crown, council or customs office has ever sat here."
+ },
+ "known": {
+  "The Smoker": "A fire mountain standing in the sea. Its cloud shows for two days' sail, and snow never settles on it."
+ },
+ "ports": {},
+ "towns": [
+  {
+   "n": "Whalegarth",
+   "k": "village",
+   "p": [
+    66,
+    367
+   ],
+   "d": "Whaling huts and iron boiling pots on the outer shore."
+  },
+  {
+   "n": "Summernets",
+   "k": "village",
+   "p": [
+    103,
+    485
+   ],
+   "d": "Ordanic fishing camp on the sheltered side of the island. The huts lose their roofs each winter and get them back in May."
+  },
+  {
+   "n": "Wreckgarth",
+   "k": "village",
+   "p": [
+    70,
+    598
+   ],
+   "d": "Eleven castaways from four wrecks, with a turnip patch. Two of them have refused rescue."
+  },
+  {
+   "n": "One Candle",
+   "k": "village",
+   "p": [
+    165,
+    531
+   ],
+   "d": "A hermit's hut facing the Western Temple across the sound. Passing boats leave wax."
+  },
+  {
+   "n": "Tulenka",
+   "k": "village",
+   "p": [
+    270,
+    172
+   ],
+   "d": "Bohgarian sealers' camp of turf huts. The stove is left laid for whoever comes next."
+  },
+  {
+   "n": "Anvareh",
+   "k": "village",
+   "p": [
+    858,
+    296
+   ],
+   "d": "Egg gatherers' huts, and one Veyrish clerk sent to count the gannets. No one has told him to stop."
+  },
+  {
+   "n": "Steamhythe",
+   "k": "village",
+   "p": [
+    418,
+    896
+   ],
+   "d": "Where southern crews put in to thaw and dry out over the steam vents."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Hethrin Beck",
+   "pts": [
+    [
+     80,
+     456
+    ],
+    [
+     86,
+     461
+    ],
+    [
+     93,
+     465
+    ],
+    [
+     99,
+     467
+    ],
+    [
+     106,
+     469
+    ]
+   ],
+   "d": "Drains a small dark lake in the pines. Ships fill their water casks at its mouth."
+  },
+  {
+   "n": "Skarrow Water",
+   "pts": [
+    [
+     79,
+     508
+    ],
+    [
+     72,
+     506
+    ],
+    [
+     65,
+     505
+    ],
+    [
+     56,
+     502
+    ]
+   ],
+   "d": "A short, steep river off the wet side of the Skarrow Hills. It floods often."
+  },
+  {
+   "n": "Gwethen",
+   "pts": [
+    [
+     82,
+     526
+    ],
+    [
+     86,
+     540
+    ],
+    [
+     85,
+     554
+    ],
+    [
+     91,
+     568
+    ],
+    [
+     96,
+     582
+    ],
+    [
+     101,
+     595
+    ],
+    [
+     109,
+     604
+    ],
+    [
+     120,
+     611
+    ]
+   ],
+   "d": "The longest river in the isles. Its upper course has never been mapped."
+  },
+  {
+   "n": "Tannet",
+   "pts": [
+    [
+     73,
+     568
+    ],
+    [
+     78,
+     577
+    ],
+    [
+     86,
+     585
+    ],
+    [
+     97,
+     590
+    ]
+   ],
+   "d": "Brown, slow and full of trout."
+  },
+  {
+   "n": "Gorrin Water",
+   "pts": [
+    [
+     84,
+     369
+    ],
+    [
+     93,
+     374
+    ],
+    [
+     101,
+     381
+    ],
+    [
+     109,
+     388
+    ],
+    [
+     117,
+     393
+    ],
+    [
+     127,
+     398
+    ]
+   ],
+   "d": "Black peat water. Whalers say it makes the best tea in the ocean, having little to compare."
+  },
+  {
+   "n": "Stara Voda",
+   "pts": [
+    [
+     247,
+     149
+    ],
+    [
+     249,
+     159
+    ],
+    [
+     255,
+     168
+    ],
+    [
+     254,
+     178
+    ],
+    [
+     255,
+     192
+    ]
+   ],
+   "d": "Bohgarian for old water, and it is: melt from ice older than any kingdom."
+  },
+  {
+   "n": "Snuffer Beck",
+   "pts": [
+    [
+     160,
+     513
+    ],
+    [
+     159,
+     523
+    ],
+    [
+     152,
+     531
+    ],
+    [
+     143,
+     537
+    ],
+    [
+     133,
+     541
+    ],
+    [
+     122,
+     543
+    ]
+   ],
+   "d": "Runs west through the oaks, away from the temple. Pilgrims have read a good deal into that."
+  },
+  {
+   "n": "Lent Water",
+   "pts": [
+    [
+     425,
+     901
+    ],
+    [
+     422,
+     909
+    ],
+    [
+     416,
+     917
+    ],
+    [
+     410,
+     925
+    ],
+    [
+     404,
+     938
+    ]
+   ],
+   "d": "Warm in its upper pools and bitter with minerals at the mouth. Good for the skin, bad for soup."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Blackpines",
+   "k": "forest",
+   "p": [
+    77,
+    430
+   ],
+   "r": 15,
+   "d": "Straight black pine, enough for every navy in the world and too far away to fetch."
+  },
+  {
+   "n": "The Skarrow Hills",
+   "k": "hills",
+   "p": [
+    82,
+    512
+   ],
+   "r": 13,
+   "d": "A long hump of rounded hills that takes the rain off the ocean. The island's longest river starts on its southern side."
+  },
+  {
+   "n": "The Leaning Wood",
+   "k": "forest",
+   "p": [
+    99,
+    562
+   ],
+   "r": 13,
+   "d": "Oak and beech bent eastwards by the wind. Lost sailors can find their way by the trunks."
+  },
+  {
+   "n": "Gorrin Moss",
+   "k": "moor",
+   "p": [
+    106,
+    377
+   ],
+   "r": 9,
+   "d": "Heather, moss and drizzle between stunted pines. Good for grouse."
+  },
+  {
+   "n": "Moroshka Bogs",
+   "k": "moor",
+   "p": [
+    134,
+    323
+   ],
+   "r": 9,
+   "d": "Orange with cloudberries for two weeks in August, and full of flies for ten."
+  },
+  {
+   "n": "The Old Winter",
+   "k": "ice",
+   "p": [
+    247,
+    139
+   ],
+   "r": 8,
+   "d": "A dome of ice that has not melted within anyone's memory. It creaks at night."
+  },
+  {
+   "n": "The Goose Flats",
+   "k": "marsh",
+   "p": [
+    833,
+    225
+   ],
+   "r": 9,
+   "d": "Frozen bog that thaws into pools each June, when most of the world's geese arrive at once."
+  },
+  {
+   "n": "The New Ground",
+   "k": "lava",
+   "p": [
+    361,
+    895
+   ],
+   "r": 6,
+   "d": "Black rock still too hot for boots. The island is larger every time a chart is drawn."
+  },
+  {
+   "n": "The Laurel Hollows",
+   "k": "forest",
+   "p": [
+    428,
+    911
+   ],
+   "r": 7,
+   "d": "Laurel and fig in hollows where warm air collects. Ice is often in sight through the leaves."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Standing Wreck",
+   "k": "ruin",
+   "p": [
+    59,
+    552
+   ],
+   "d": "A three-masted wreck, upright on the rocks with her sails furled. No kingdom admits to missing a ship."
+  },
+  {
+   "n": "Skarrow Force",
+   "k": "waterfall",
+   "p": [
+    59,
+    503
+   ],
+   "d": "Falls straight from the hills to the beach. In a west wind the water blows back up."
+  },
+  {
+   "n": "The Whispering Cut",
+   "k": "gorge",
+   "p": [
+    87,
+    545
+   ],
+   "d": "A narrow gorge known for its strange, late echo."
+  },
+  {
+   "n": "The Seal Choir",
+   "k": "cave",
+   "p": [
+    117,
+    314
+   ],
+   "d": "A sea cave where grey seals sing at low tide. Crews have steered for it, thinking it was a church."
+  },
+  {
+   "n": "The Letter Barrel",
+   "k": "wonder",
+   "p": [
+    123,
+    654
+   ],
+   "d": "A tarred barrel on a post. Leave your letters, and take any that are going your way."
+  },
+  {
+   "n": "The Buried Herd",
+   "k": "wonder",
+   "p": [
+    259,
+    158
+   ],
+   "d": "Tusks as long as a rowing boat stick out of the thawing river bank. Nobody has met the animal."
+  },
+  {
+   "n": "The Stranded Fleet",
+   "k": "wonder",
+   "p": [
+    444,
+    60
+   ],
+   "d": "Icebergs run aground here in a long white line. From a distance they look like sails."
+  },
+  {
+   "n": "The Rykova Beach",
+   "k": "wonder",
+   "p": [
+    828,
+    212
+   ],
+   "d": "Two thousand walruses on one beach. The name comes from their roaring."
+  },
+  {
+   "n": "The White Gallery",
+   "k": "wonder",
+   "p": [
+    855,
+    287
+   ],
+   "d": "Cliffs packed with gannets, ledge above ledge. The clerk's count stands at forty thousand and six."
+  },
+  {
+   "n": "The Old Tortoises",
+   "k": "wonder",
+   "p": [
+    317,
+    899
+   ],
+   "d": "Giant tortoises asleep on warm turf. One has a date cut in its shell that is older than Velmont."
+  },
+  {
+   "n": "The Twin Wrecks",
+   "k": "ruin",
+   "p": [
+    193,
+    816
+   ],
+   "d": "Two wrecks side by side on one reef. The second had come to help the first."
+  },
+  {
+   "n": "The Galley Kettle",
+   "k": "spring",
+   "p": [
+    390,
+    921
+   ],
+   "d": "A boiling pool that will cook a ham in an hour. Ships' cooks queue here in order of seniority."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Hethrin",
+   "k": "island",
+   "p": [
+    37,
+    470
+   ],
+   "d": "The largest of the isles, bigger than several kingdoms. No crown has ever settled it."
+  },
+  {
+   "n": "Gorrin",
+   "k": "island",
+   "p": [
+    50,
+    354
+   ],
+   "d": "Wet, dark and first in line for the weather. Whales pass close along its outer shore."
+  },
+  {
+   "n": "Moroshka",
+   "k": "island",
+   "p": [
+    98,
+    325
+   ],
+   "d": "Pine and bog off the northern coast, named in Bohgarian for its berries."
+  },
+  {
+   "n": "The Unlit Isle",
+   "k": "island",
+   "p": [
+    152,
+    543
+   ],
+   "d": "Oak woods across the sound from the Western Temple. By custom, crews put out their lamps when they land."
+  },
+  {
+   "n": "Gaverholm",
+   "k": "island",
+   "p": [
+    136,
+    510
+   ],
+   "d": "Sailors left goats here in case of shipwreck. The goats have done well."
+  },
+  {
+   "n": "The Carrow Islets",
+   "k": "island",
+   "p": [
+    143,
+    566
+   ],
+   "d": "Three wooded islets among shifting shoals. Charts rarely agree about them."
+  },
+  {
+   "n": "Aldersholm",
+   "k": "island",
+   "p": [
+    110,
+    660
+   ],
+   "d": "A low, wooded island named by a Vale captain for its alders."
+  },
+  {
+   "n": "Zabyta",
+   "k": "island",
+   "p": [
+    221,
+    175
+   ],
+   "d": "Tundra round a dome of old ice. The name means forgotten, and most charts prove it."
+  },
+  {
+   "n": "The Oskoly",
+   "k": "island",
+   "p": [
+    306,
+    119
+   ],
+   "d": "A scatter of bare islets with shoals between them. The name means shards."
+  },
+  {
+   "n": "Krayna",
+   "k": "island",
+   "p": [
+    451,
+    57
+   ],
+   "d": "The last island before the Ice Wall. On a clear day, which is rare, the Wall fills the north."
+  },
+  {
+   "n": "Golodna",
+   "k": "island",
+   "p": [
+    836,
+    234
+   ],
+   "d": "The hungry island, in Bohgarian. Heath in the south, frozen bog in the north, geese on both."
+  },
+  {
+   "n": "Selvaresh",
+   "k": "island",
+   "p": [
+    866,
+    306
+   ],
+   "d": "Pine above and cliffs below. An old Veyrish poem calls it a garden. The poet had not been."
+  },
+  {
+   "n": "Reefsey",
+   "k": "island",
+   "p": [
+    198,
+    824
+   ],
+   "d": "Warm woods behind a bad reef, first charted by a Mirevaler pilot."
+  },
+  {
+   "n": "Low Sunday",
+   "k": "island",
+   "p": [
+    312,
+    896
+   ],
+   "d": "A quiet green island named by a Serevani crew who meant to stay for one service."
+  },
+  {
+   "n": "Shrovetide",
+   "k": "island",
+   "p": [
+    400,
+    924
+   ],
+   "d": "The kindest of the isles, with hot pools, laurel and black sand. The sea round it will still kill you."
+  },
+  {
+   "n": "Cape Pendarrow",
+   "k": "cape",
+   "p": [
+    53,
+    368
+   ],
+   "d": "The western end of the known world. Most captains turn back here."
+  },
+  {
+   "n": "Gorrin Sound",
+   "k": "strait",
+   "p": [
+    84,
+    395
+   ],
+   "d": "The gap between Gorrin and Hethrin. Drift ice jams it until June."
+  },
+  {
+   "n": "Long Wait Bay",
+   "k": "bay",
+   "p": [
+    113,
+    456
+   ],
+   "d": "The best shelter in the western isles. Ships sit out the fog here, sometimes for weeks."
+  }
+ ],
+ "roads": []
+}

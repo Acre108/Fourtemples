@@ -1,0 +1,563 @@
+{
+ "id": "car",
+ "tagline": "Wheat, wet woods and long memories between the Orrin and the Wethern.",
+ "land": "Carrick is the country between two rivers. The Orrin marks it off from Garrow and the Wethern from Velmont, with the Levy Hills standing between them. Cool forest covers the north, warm oakwood the south-west, and the best wheat grows on open ground below the hills. Across the water, Carrick also holds the northern province of the contested strip, which is nearly all trees.",
+ "climate": "Rain comes in off the sea and most of it falls on the western woods. The south-west is mild enough for walnuts. East of the Levy Hills it is drier, with clear autumns that suit the harvest and cold springs that do not.",
+ "living": "Wheat first, since it feeds Ordan's army, then venison, hides and horses from the hills and woods. The strip sends timber. Arms and remedies come by road from Porthaven, and beef from Velmont, usually paid for. Every spring the marches meet for the Count, which is part muster, part fair and part courtroom.",
+ "capital": {
+  "d": "Seat of House Carrick. Any family that has sent a soldier may knock at the High Marcher's door, and this year many have."
+ },
+ "ports": {
+  "carp": {
+   "n": "Merrack",
+   "d": "Carrick's main harbour, at the mouth of the Gwennel. Grain goes out, and strip timber comes in wet."
+  },
+  "cstr": {
+   "n": "Farhold",
+   "d": "The landing for the strip. The harbourmaster speaks Ordanic, the porters speak Serevani, and the cargo waits."
+  }
+ },
+ "towns": [
+  {
+   "n": "Ashford",
+   "k": "town",
+   "p": [
+    311,
+    610
+   ],
+   "d": "Old seat of House Ashby on the Wethern. Locals still give directions from where the throne used to be."
+  },
+  {
+   "n": "Drovestone",
+   "k": "town",
+   "p": [
+    229,
+    625
+   ],
+   "d": "Where the high road from Velmont crosses the Wethern. Cattle are counted here, and their brands are looked at closely."
+  },
+  {
+   "n": "Hollinford",
+   "k": "town",
+   "p": [
+    202,
+    558
+   ],
+   "d": "The Orrin crossing on the road to Garrow. Its inns are full of levies going north."
+  },
+  {
+   "n": "Tallywick",
+   "k": "town",
+   "p": [
+    260,
+    597
+   ],
+   "d": "Keeps the rolls of the Count: every family, every soldier, every unsettled lawsuit."
+  },
+  {
+   "n": "Millgarth",
+   "k": "town",
+   "p": [
+    181,
+    651
+   ],
+   "d": "Nine watermills on the Gwennel grind the south-west's wheat. The millers agree on nothing but the toll."
+  },
+  {
+   "n": "Meremarket",
+   "k": "town",
+   "p": [
+    317,
+    581
+   ],
+   "d": "A grain market by the Long Mere, founded by Vale traders."
+  },
+  {
+   "n": "Hartrow",
+   "k": "village",
+   "p": [
+    178,
+    580
+   ],
+   "d": "Hunters and tanners at the edge of the Marchwood. You will smell it before you see it."
+  },
+  {
+   "n": "Axeholt",
+   "k": "village",
+   "p": [
+    289,
+    556
+   ],
+   "d": "Woodcutters in the eastern forest. They supply spear shafts by the cartload."
+  },
+  {
+   "n": "Wethermouth",
+   "k": "port",
+   "p": [
+    191,
+    699
+   ],
+   "d": "Fishing harbour where the Wethern meets the sea. Barges unload here, because the river mouth is all sandbars."
+  },
+  {
+   "n": "Evenpsalm",
+   "k": "village",
+   "p": [
+    131,
+    708
+   ],
+   "d": "The strip's largest village. It prays in Serevani, pays its taxes in Ordanic and grumbles in both."
+  },
+  {
+   "n": "Hardstane",
+   "k": "fort",
+   "p": [
+    153,
+    742
+   ],
+   "d": "Carrick's fort on the disputed line, facing Halfclaim. The garrison insists that the shared egg farm is on its side."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Caddow",
+   "pts": [
+    [
+     240,
+     588
+    ],
+    [
+     226,
+     592
+    ],
+    [
+     212,
+     591
+    ],
+    [
+     200,
+     598
+    ],
+    [
+     186,
+     600
+    ],
+    [
+     172,
+     605
+    ],
+    [
+     160,
+     606
+    ],
+    [
+     146,
+     611
+    ]
+   ],
+   "d": "Named for its jackdaws. It runs brown and quick from the edge of the Countfields, past Carrick's walls, to the western sea."
+  },
+  {
+   "n": "Gwennel",
+   "pts": [
+    [
+     208,
+     624
+    ],
+    [
+     201,
+     634
+    ],
+    [
+     192,
+     642
+    ],
+    [
+     182,
+     647
+    ],
+    [
+     171,
+     651
+    ],
+    [
+     160,
+     650
+    ],
+    [
+     145,
+     650
+    ]
+   ],
+   "d": "The mill river of the south-west. Swallows nest under every one of its wheels."
+  },
+  {
+   "n": "Musterburn",
+   "pts": [
+    [
+     288,
+     592
+    ],
+    [
+     280,
+     585
+    ],
+    [
+     270,
+     579
+    ],
+    [
+     261,
+     571
+    ],
+    [
+     250,
+     566
+    ],
+    [
+     243,
+     559
+    ]
+   ],
+   "d": "Falls from the Levy Hills to the Orrin. Hill lads follow it down to join the army."
+  },
+  {
+   "n": "Rushlight Beck",
+   "pts": [
+    [
+     266,
+     597
+    ],
+    [
+     258,
+     604
+    ],
+    [
+     248,
+     608
+    ],
+    [
+     240,
+     614
+    ],
+    [
+     235,
+     625
+    ]
+   ],
+   "d": "Drains the Countfields into the Wethern. Not to be drunk from in fair week."
+  },
+  {
+   "n": "Sallow Burn",
+   "pts": [
+    [
+     326,
+     531
+    ],
+    [
+     323,
+     538
+    ],
+    [
+     325,
+     545
+    ],
+    [
+     321,
+     551
+    ],
+    [
+     319,
+     556
+    ]
+   ],
+   "d": "A willow-lined stream that feeds the Long Mere from the north. Its osiers become most of Carrick's baskets."
+  },
+  {
+   "n": "Little Hob",
+   "pts": [
+    [
+     200,
+     664
+    ],
+    [
+     193,
+     670
+    ],
+    [
+     184,
+     673
+    ],
+    [
+     175,
+     679
+    ],
+    [
+     162,
+     683
+    ]
+   ],
+   "d": "A short, bad-tempered stream that moves its own footbridge every winter."
+  },
+  {
+   "n": "Dithern",
+   "pts": [
+    [
+     142,
+     744
+    ],
+    [
+     136,
+     735
+    ],
+    [
+     131,
+     725
+    ],
+    [
+     125,
+     716
+    ],
+    [
+     122,
+     706
+    ],
+    [
+     120,
+     693
+    ]
+   ],
+   "d": "The only river in Carrick's part of the strip. It wanders so much that logs arrive late and in the wrong order."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Marchwood",
+   "k": "forest",
+   "p": [
+    226,
+    575
+   ],
+   "r": 14,
+   "d": "Cool, deep forest south of the Orrin. The marcher lords hunt here together, which settles some quarrels and starts others."
+  },
+  {
+   "n": "The Walnut Shaws",
+   "k": "forest",
+   "p": [
+    178,
+    627
+   ],
+   "r": 13,
+   "d": "Warm, open woodland with wheat in the clearings. Pigs do well here, and so do wasps."
+  },
+  {
+   "n": "The Countfields",
+   "k": "plain",
+   "p": [
+    247,
+    601
+   ],
+   "r": 8,
+   "d": "Common land where the marches gather each spring for races, betrothals and lawsuits. Nobody may plough it."
+  },
+  {
+   "n": "The Horse Tops",
+   "k": "hills",
+   "p": [
+    302,
+    592
+   ],
+   "r": 9,
+   "d": "Short turf and long views at the north end of the Levy Hills. The marches' ponies run half wild here."
+  },
+  {
+   "n": "The Axewoods",
+   "k": "forest",
+   "p": [
+    294,
+    545
+   ],
+   "r": 11,
+   "d": "Straight ash and tall pine between the Orrin and the Long Mere, cut in strips and replanted by law."
+  },
+  {
+   "n": "Heron Leas",
+   "k": "marsh",
+   "p": [
+    219,
+    640
+   ],
+   "r": 6,
+   "d": "Water meadows along the Wethern, flooded each winter. They make the best hay in Carrick and the worst roads."
+  },
+  {
+   "n": "The Levywood",
+   "k": "forest",
+   "p": [
+    134,
+    721
+   ],
+   "r": 11,
+   "d": "Carrick's share of the strip's timber. Part of each year's cut goes to the crown."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Musterhead",
+   "k": "peak",
+   "p": [
+    285,
+    603
+   ],
+   "d": "The highest of the Levy Hills, where the marches once gathered before a war."
+  },
+  {
+   "n": "The Sapling Rows",
+   "k": "wonder",
+   "p": [
+    211,
+    603
+   ],
+   "d": "One young ash for each Carrick soldier lost at Cinder Ford. The rows are knee high and already take an hour to walk."
+  },
+  {
+   "n": "Drovers' Cave",
+   "k": "cave",
+   "p": [
+    273,
+    610
+   ],
+   "d": "A dry cave above the Wethern, big enough to hide sixty cattle. Border raiders used it for that."
+  },
+  {
+   "n": "Musterburn Force",
+   "k": "waterfall",
+   "p": [
+    271,
+    579
+   ],
+   "d": "Three drops on the Musterburn, with a steep path beside them."
+  },
+  {
+   "n": "Nine Winters Tower",
+   "k": "ruin",
+   "p": [
+    236,
+    564
+   ],
+   "d": "A burnt watchtower above the Orrin, blamed on the Bohgarians of three centuries ago. Children storm it every summer."
+  },
+  {
+   "n": "The Red Well",
+   "k": "spring",
+   "p": [
+    165,
+    595
+   ],
+   "d": "An iron spring that stains everything it touches. Old soldiers bathe in it for their joints and come out orange."
+  },
+  {
+   "n": "Stormhead Light",
+   "k": "light",
+   "p": [
+    105,
+    702
+   ],
+   "d": "A lighthouse at the strip's western corner. Storms have put it out often."
+  },
+  {
+   "n": "The Third Stone",
+   "k": "wonder",
+   "p": [
+    143,
+    756
+   ],
+   "d": "Carrick's surveyors found this older boundary stone well inside their own line. They have asked for it not to be mentioned."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Merrack Roads",
+   "k": "bay",
+   "p": [
+    139,
+    637
+   ],
+   "d": "The anchorage off Merrack, sheltered by the isles to the west. Ships wait here for the tide and for paperwork."
+  },
+  {
+   "n": "Greychin",
+   "k": "cape",
+   "p": [
+    148,
+    618
+   ],
+   "d": "A blunt stone headland with a beard of weed. Gulls own it."
+  },
+  {
+   "n": "Racing Strand",
+   "k": "beach",
+   "p": [
+    168,
+    687
+   ],
+   "d": "Firm sand at low tide, used for training horses. Bets are settled before the water comes back."
+  },
+  {
+   "n": "Hymnal Bay",
+   "k": "bay",
+   "p": [
+    121,
+    689
+   ],
+   "d": "A small bay on the strip's north shore. Serevani fishing crews sing to keep in time, and to annoy the customs boat."
+  }
+ ],
+ "roads": [
+  [
+   "Carrick",
+   "Hartrow"
+  ],
+  [
+   "Carrick",
+   "Tallywick"
+  ],
+  [
+   "Tallywick",
+   "Meremarket"
+  ],
+  [
+   "Meremarket",
+   "Ashford"
+  ],
+  [
+   "Tallywick",
+   "Drovestone"
+  ],
+  [
+   "Meremarket",
+   "Axeholt"
+  ],
+  [
+   "Merrack",
+   "Millgarth"
+  ],
+  [
+   "Millgarth",
+   "Wethermouth"
+  ],
+  [
+   "Farhold",
+   "Evenpsalm"
+  ],
+  [
+   "Evenpsalm",
+   "Stormhead Light"
+  ],
+  [
+   "Farhold",
+   "Hardstane"
+  ]
+ ]
+}

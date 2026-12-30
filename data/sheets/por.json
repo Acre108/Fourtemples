@@ -1,0 +1,467 @@
+{
+ "id": "por",
+ "tagline": "One road, one gate, and a bill for the soup.",
+ "land": "Porthaven climbs from a short stretch of the Sunken Sea to the foot of the ice. Highlands full of ore stand along the eastern side, with the Pilgrim Pass cut into their northern end. West of them lies a wide, thirsty plain. Beyond that the Wethern runs out of the Mirror through forest, and good grass reaches up to one narrow corner with Garrow.",
+ "climate": "The north and west get the rain, and snowmelt keeps the Wethern cold all year. The middle is dry, with hot summers and streams that give up by August. Snow can close the road below the pass, and the inns do well out of it.",
+ "living": "Tolls, beds, mules and guides come first. The plain grows barley where the wells allow, the Wethern turns the mills, and the eastern hills give up iron. Winter stores for Hallowmere go up the pass road and pilgrims come down it, and both stop for supper. Everything is itemised.",
+ "capital": {
+  "d": "Seat of the doge of House Lisle. The city is mostly stairs, half of it is inns, and the Warden of the Pass decides who waits."
+ },
+ "known": {
+  "The Pilgrim Pass": "The only cart road up to Hallowmere. The Warden's people count everyone through, in both directions."
+ },
+ "ports": {},
+ "towns": [
+  {
+   "n": "Stairfoot",
+   "k": "port",
+   "p": [
+    422,
+    662
+   ],
+   "d": "The fishing quay below the capital, where the porters start their climb."
+  },
+  {
+   "n": "Guidesmeet",
+   "k": "town",
+   "p": [
+    432,
+    601
+   ],
+   "d": "The Garrow road meets the pass road here, and travellers hire their guides for the climb."
+  },
+  {
+   "n": "Layburden",
+   "k": "shrine",
+   "p": [
+    443,
+    588
+   ],
+   "d": "Pilgrims leave here whatever they cannot carry up. The keepers speak Summit speech."
+  },
+  {
+   "n": "Candleshaft",
+   "k": "mine",
+   "p": [
+    453,
+    594
+   ],
+   "d": "The republic's chief iron mine. A shift lasts as long as one candle."
+  },
+  {
+   "n": "Deepwell",
+   "k": "town",
+   "p": [
+    393,
+    619
+   ],
+   "d": "Barley market of the dry plain, built round the deepest well in the country."
+  },
+  {
+   "n": "Five Mills",
+   "k": "town",
+   "p": [
+    377,
+    573
+   ],
+   "d": "Grinds the western harvest on the Wethern. There are four mills, and nobody will say what happened."
+  },
+  {
+   "n": "Wethern Cross",
+   "k": "town",
+   "p": [
+    398,
+    556
+   ],
+   "d": "An inn town at the Wethern crossing, built on both banks."
+  },
+  {
+   "n": "Garrowend",
+   "k": "village",
+   "p": [
+    366,
+    534
+   ],
+   "d": "The last inns before Garrow. The landlords watch the road north from upstairs."
+  },
+  {
+   "n": "Maenwick",
+   "k": "village",
+   "p": [
+    381,
+    545
+   ],
+   "d": "Ordanic farmers with oats, sheep and a standing stone. They bargain in Vale speech and swear in their own."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Stairwater",
+   "pts": [
+    [
+     437,
+     589
+    ],
+    [
+     430,
+     598
+    ],
+    [
+     426,
+     609
+    ],
+    [
+     427,
+     621
+    ],
+    [
+     422,
+     633
+    ],
+    [
+     419,
+     645
+    ],
+    [
+     422,
+     654
+    ],
+    [
+     428,
+     658
+    ]
+   ],
+   "d": "Falls from the pass country to the sea beside the capital. The pass road keeps it company most of the way."
+  },
+  {
+   "n": "Rustwater",
+   "pts": [
+    [
+     454,
+     627
+    ],
+    [
+     447,
+     622
+    ],
+    [
+     439,
+     625
+    ],
+    [
+     431,
+     631
+    ],
+    [
+     422,
+     635
+    ]
+   ],
+   "d": "Runs orange from the iron hills. Shirts washed in it are sold as a local fashion."
+  },
+  {
+   "n": "Penance Beck",
+   "pts": [
+    [
+     431,
+     570
+    ],
+    [
+     423,
+     573
+    ],
+    [
+     413,
+     570
+    ],
+    [
+     403,
+     568
+    ],
+    [
+     396,
+     565
+    ],
+    [
+     389,
+     564
+    ]
+   ],
+   "d": "Snowmelt from under the ice, cold enough to stop a pilgrim swearing. It joins the Wethern below the bridge."
+  },
+  {
+   "n": "Lateborne",
+   "pts": [
+    [
+     404,
+     601
+    ],
+    [
+     396,
+     595
+    ],
+    [
+     389,
+     587
+    ],
+    [
+     381,
+     581
+    ],
+    [
+     372,
+     577
+    ],
+    [
+     363,
+     575
+    ]
+   ],
+   "d": "Runs from the first snowmelt until about midsummer. Farmers downstream plan weddings around it."
+  },
+  {
+   "n": "Dellan",
+   "pts": [
+    [
+     389,
+     551
+    ],
+    [
+     384,
+     540
+    ],
+    [
+     376,
+     536
+    ],
+    [
+     371,
+     530
+    ],
+    [
+     362,
+     526.5
+    ]
+   ],
+   "d": "A small trout stream with an Ordanic name. It carries the northern grasslands' water to the Orrin."
+  },
+  {
+   "n": "Drybourne",
+   "pts": [
+    [
+     407,
+     617
+    ],
+    [
+     403,
+     627
+    ],
+    [
+     405,
+     639
+    ],
+    [
+     408,
+     651
+    ],
+    [
+     412,
+     660
+    ],
+    [
+     421,
+     667
+    ]
+   ],
+   "d": "A stony bed for most of the year, and a river for a week after a storm."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Hethwood",
+   "k": "forest",
+   "p": [
+    360,
+    558
+   ],
+   "r": 11,
+   "d": "Oak and pine north of the Wethern. It supplies the capital's inns with beds, tables and firewood."
+  },
+  {
+   "n": "The Thirsty Acres",
+   "k": "plain",
+   "p": [
+    376,
+    603
+   ],
+   "r": 13,
+   "d": "Barley country with more sky than water. Every field has a well, and every well has a lock."
+  },
+  {
+   "n": "The Upper Stairs",
+   "k": "range",
+   "p": [
+    447,
+    595
+   ],
+   "r": 9,
+   "d": "Steep ore-bearing hills beside the pass road, cut into ledges by goats and miners."
+  },
+  {
+   "n": "The Mule Pastures",
+   "k": "plain",
+   "p": [
+    362,
+    542
+   ],
+   "r": 8,
+   "d": "Good green pasture where the rain still reaches. Mules for the pass are bred here."
+  },
+  {
+   "n": "The Quiet Miles",
+   "k": "plain",
+   "p": [
+    391,
+    633
+   ],
+   "r": 10,
+   "d": "Dry scrub with no inns at all. Porthaveners find it upsetting."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Wethern Tollbridge",
+   "k": "bridge",
+   "p": [
+    395,
+    561
+   ],
+   "d": "Charges by the foot, the hoof and the wheel."
+  },
+  {
+   "n": "The Bellgate",
+   "k": "gorge",
+   "p": [
+    436,
+    594
+   ],
+   "d": "Rock walls one cart apart. A bell at each end says whose turn it is."
+  },
+  {
+   "n": "Pilgrims' Falls",
+   "k": "waterfall",
+   "p": [
+    423,
+    573
+   ],
+   "d": "Pilgrims throw in a coin for luck before the climb."
+  },
+  {
+   "n": "The Warden's Chair",
+   "k": "peak",
+   "p": [
+    453,
+    583
+   ],
+   "d": "A flat-topped mountain above the pass. If there is cloud on the seat, nobody starts the climb."
+  },
+  {
+   "n": "The Idle Seam",
+   "k": "cave",
+   "p": [
+    446,
+    634
+   ],
+   "d": "An iron working abandoned over a wage dispute. The tools are still where they were put down."
+  },
+  {
+   "n": "Winter Hearths",
+   "k": "ruin",
+   "p": [
+    415,
+    590
+   ],
+   "d": "Rows of cold hearths, said to be from the winter Aurenne's army spent waiting for somebody to find the key."
+  },
+  {
+   "n": "Carters' Spring",
+   "k": "spring",
+   "p": [
+    405,
+    600
+   ],
+   "d": "A clear spring in dry country, free to all by old custom."
+  },
+  {
+   "n": "The Penny Light",
+   "k": "light",
+   "p": [
+    416,
+    667
+   ],
+   "d": "Each ship pays a penny for its oil. On foggy nights the keeper has been known to raise it."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Porters' Bay",
+   "k": "bay",
+   "p": [
+    432,
+    666
+   ],
+   "d": "The capital's small, sheltered roadstead. Ships from the ocean have already paid Saltgate, and arrive cross."
+  },
+  {
+   "n": "Mulewash Strand",
+   "k": "beach",
+   "p": [
+    410,
+    670
+   ],
+   "d": "Muleteers bring their animals here at the end of the season. Bathe upwind."
+  }
+ ],
+ "roads": [
+  [
+   "Porthaven",
+   "Stairfoot"
+  ],
+  [
+   "Stairfoot",
+   "The Penny Light"
+  ],
+  [
+   "Guidesmeet",
+   "Layburden"
+  ],
+  [
+   "Layburden",
+   "Candleshaft"
+  ],
+  [
+   "Porthaven",
+   "Deepwell"
+  ],
+  [
+   "Deepwell",
+   "Guidesmeet"
+  ],
+  [
+   "Deepwell",
+   "Five Mills"
+  ],
+  [
+   "Five Mills",
+   "Wethern Cross"
+  ],
+  [
+   "Wethern Cross",
+   "Maenwick"
+  ],
+  [
+   "Maenwick",
+   "Garrowend"
+  ]
+ ]
+}

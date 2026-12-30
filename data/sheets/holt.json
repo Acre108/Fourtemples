@@ -1,0 +1,571 @@
+{
+ "id": "holt",
+ "tagline": "A hunting estate with a royal court in it, and not enough mutton to go round.",
+ "land": "The Kingswall closes the north and the bare Rudna Heights close the west. Between them and the Zelna lies one broad basin: heath under the mountains, then open grass, then plough land in the south-east. Nearly all of it drains east to the Zelna. Only the western mines send their water the other way, into Cinder Mere.",
+ "climate": "Cold and windy. The western heights take most of the rain, so the grass beyond them is thinner than it looks. Snow lies on the heath well into spring and blocks the Holt Pass for longer. The south-east has the longest summer, which is still short.",
+ "living": "Sheep and shaggy cattle on the heath and grass, iron and a little copper from the west, and barley and rye in the south-east. It was enough for shepherds, miners and a hunting party. It does not stretch to a government, so carts of food and arms come through the Garrow Gap.",
+ "capital": {
+  "d": "A royal hunting lodge with a court packed into it. One chair at every formal dinner is left empty for the dead king."
+ },
+ "known": {
+  "The Holt Pass": "A steep track over the Kingswall. The court calls it the short way home. The shepherds call it shut, and are right until late spring."
+ },
+ "ports": {},
+ "towns": [
+  {
+   "n": "Rudovar",
+   "k": "mine",
+   "p": [
+    299,
+    340
+   ],
+   "d": "The main iron mine, high above the Rudna. Its iron goes everywhere in Holt except the court's dinner table."
+  },
+  {
+   "n": "Mednik",
+   "k": "mine",
+   "p": [
+    320,
+    364
+   ],
+   "d": "An old copper working, busy again since the court arrived and ordered bronze knives for every guest."
+  },
+  {
+   "n": "Ozerka",
+   "k": "port",
+   "p": [
+    291,
+    363
+   ],
+   "d": "Ore boats and eel traps on the north shore of Cinder Mere. Half the village swears in Ordanic."
+  },
+  {
+   "n": "Podstena",
+   "k": "fort",
+   "p": [
+    347,
+    305
+   ],
+   "d": "The name means under the wall. Its garrison watches the pass, clears the snow and loses gloves."
+  },
+  {
+   "n": "Runovo",
+   "k": "town",
+   "p": [
+    366,
+    324
+   ],
+   "d": "Wool and cattle market on the Olsha, where the heath flocks meet the grass herds. Prices are shouted, then denied."
+  },
+  {
+   "n": "Vereska",
+   "k": "village",
+   "p": [
+    401,
+    304
+   ],
+   "d": "Heather thatch, heather beer and heather honey. Visitors are advised to like heather."
+  },
+  {
+   "n": "Brodna",
+   "k": "town",
+   "p": [
+    457,
+    335
+   ],
+   "d": "A crossing town on the Zelna, facing Zelbrod. Families have cousins on both banks and post on neither."
+  },
+  {
+   "n": "Mukovets",
+   "k": "town",
+   "p": [
+    410,
+    351
+   ],
+   "d": "Millers' town where the Repna joins the Stavna. The wheels now turn all night to keep the court in bread."
+  },
+  {
+   "n": "Kolosna",
+   "k": "town",
+   "p": [
+    441,
+    373
+   ],
+   "d": "Grain market of the south-east. The barns have new locks, and the farmers have the spare keys."
+  },
+  {
+   "n": "Vorotna",
+   "k": "village",
+   "p": [
+    369,
+    397
+   ],
+   "d": "First stop inside Holt for carts from the Garrow Gap. Everybody here can guess a load's weight by its creak."
+  },
+  {
+   "n": "Posledna",
+   "k": "village",
+   "p": [
+    394,
+    410
+   ],
+   "d": "The last village before Hallowmere's mountains. It keeps goats, bees and a guest bed for lost pilgrims."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Stavna",
+   "pts": [
+    [
+     328,
+     337
+    ],
+    [
+     342,
+     342
+    ],
+    [
+     357,
+     340
+    ],
+    [
+     374,
+     344
+    ],
+    [
+     393,
+     351
+    ],
+    [
+     411,
+     347
+    ],
+    [
+     430,
+     353
+    ],
+    [
+     447,
+     350
+    ],
+    [
+     463,
+     351
+    ]
+   ],
+   "d": "The river of Holt, from the western heights to the Zelna. Slow, shallow and good to cattle."
+  },
+  {
+   "n": "Olsha",
+   "pts": [
+    [
+     356,
+     296
+    ],
+    [
+     354,
+     305
+    ],
+    [
+     359,
+     314
+    ],
+    [
+     364,
+     323
+    ],
+    [
+     365,
+     332
+    ],
+    [
+     370,
+     338
+    ],
+    [
+     374,
+     344
+    ]
+   ],
+   "d": "Comes off the Kingswall white with snowmelt and reaches the capital brown with sheep."
+  },
+  {
+   "n": "Ledna",
+   "pts": [
+    [
+     384,
+     287
+    ],
+    [
+     390,
+     297
+    ],
+    [
+     401,
+     301
+    ],
+    [
+     411,
+     309
+    ],
+    [
+     424,
+     308
+    ],
+    [
+     433,
+     311
+    ],
+    [
+     442,
+     308.5
+    ]
+   ],
+   "d": "Crosses the high heath to the Zelna. It freezes hard enough to drive a cart along, as far as the bend."
+  },
+  {
+   "n": "Repna",
+   "pts": [
+    [
+     362,
+     401
+    ],
+    [
+     373,
+     395
+    ],
+    [
+     384,
+     393
+    ],
+    [
+     391,
+     382
+    ],
+    [
+     401,
+     374
+    ],
+    [
+     403,
+     362
+    ],
+    [
+     411,
+     347
+    ]
+   ],
+   "d": "Named for the turnips grown along it. Poets at court have asked for another name."
+  },
+  {
+   "n": "Zhitna",
+   "pts": [
+    [
+     420,
+     406
+    ],
+    [
+     427,
+     397
+    ],
+    [
+     426,
+     387
+    ],
+    [
+     435,
+     378
+    ],
+    [
+     442,
+     369
+    ],
+    [
+     441,
+     360
+    ],
+    [
+     447,
+     350
+    ]
+   ],
+   "d": "Waters the best rye in Holt. Every field on it has been measured twice since the court came."
+  },
+  {
+   "n": "Rudna",
+   "pts": [
+    [
+     309,
+     333
+    ],
+    [
+     303,
+     341
+    ],
+    [
+     304,
+     349
+    ],
+    [
+     296,
+     355
+    ],
+    [
+     293,
+     361
+    ],
+    [
+     288,
+     368
+    ]
+   ],
+   "d": "A short red river from the iron mines to Cinder Mere. Washing done in it comes out pink."
+  },
+  {
+   "n": "Medna",
+   "pts": [
+    [
+     329,
+     365
+    ],
+    [
+     320,
+     368
+    ],
+    [
+     313,
+     366
+    ],
+    [
+     305,
+     371
+    ],
+    [
+     294,
+     374
+    ]
+   ],
+   "d": "Runs green past the copper pits. Nothing lives in it, and the anglers have stopped arguing the point."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Rudna Heights",
+   "k": "range",
+   "p": [
+    281,
+    352
+   ],
+   "r": 10,
+   "d": "Bare iron hills north of Cinder Mere, full of old shafts. Miners walk here with a stick and tap first."
+  },
+  {
+   "n": "Cairnmoor",
+   "k": "hills",
+   "p": [
+    316,
+    328
+   ],
+   "r": 8,
+   "d": "Upland the Ordanic shepherds named first. Every flock has its own cairn, and moving a stone is theft."
+  },
+  {
+   "n": "The King's Chase",
+   "k": "moor",
+   "p": [
+    398,
+    317
+   ],
+   "r": 13,
+   "d": "The old royal hunting heath. The deer were thinned by sport and then, much faster, by dinner."
+  },
+  {
+   "n": "The High Veresk",
+   "k": "moor",
+   "p": [
+    418,
+    287
+   ],
+   "r": 11,
+   "d": "Heather and wind below the Kingswall. Shepherds live here in summer and talk about it all winter."
+  },
+  {
+   "n": "The Ovchina",
+   "k": "plain",
+   "p": [
+    347,
+    358
+   ],
+   "r": 12,
+   "d": "The name means sheepskin. Pale, close-cropped grass, with stone folds a day's walk apart."
+  },
+  {
+   "n": "Zlata Niva",
+   "k": "plain",
+   "p": [
+    424,
+    366
+   ],
+   "r": 10,
+   "d": "The golden field: Holt's one broad stretch of grain. It is gold for about three weeks."
+  },
+  {
+   "n": "The Kamena Ridge",
+   "k": "range",
+   "p": [
+    350,
+    388
+   ],
+   "r": 8,
+   "d": "Stony heights along the Garrow border. Goats cross as they like and are taxed by whoever sees them."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Stary Korol",
+   "k": "peak",
+   "p": [
+    395,
+    272
+   ],
+   "d": "The Old King, a white peak in the Kingswall. By custom the court bows to it, weather permitting."
+  },
+  {
+   "n": "Carn Orrach",
+   "k": "peak",
+   "p": [
+    269,
+    345
+   ],
+   "d": "The western miners' landmark. It has an Ordanic name, a Bohgarian name and one good path."
+  },
+  {
+   "n": "Nevesta Falls",
+   "k": "waterfall",
+   "p": [
+    358,
+    313
+   ],
+   "d": "The Olsha drops like a bride's veil here. In a hard winter the veil freezes and boys climb it."
+  },
+  {
+   "n": "Stavna Bridge",
+   "k": "bridge",
+   "p": [
+    388,
+    349
+   ],
+   "d": "One cart wide. Two lords once met in the middle, and neither would back up."
+  },
+  {
+   "n": "The Counting Yard",
+   "k": "ruin",
+   "p": [
+    431,
+    341
+   ],
+   "d": "A walled yard where the yearly Draw was gathered and counted. Nobody grazes sheep in it."
+  },
+  {
+   "n": "Seven Candles",
+   "k": "spring",
+   "p": [
+    385,
+    368
+   ],
+   "d": "A still, cold pool where noble children are tested for magic at seven. Most remember only the cold."
+  },
+  {
+   "n": "Koleno",
+   "k": "gorge",
+   "p": [
+    439,
+    303
+   ],
+   "d": "The Zelna bends like a knee here between black banks. Rafts that miss the turn are sold as firewood."
+  },
+  {
+   "n": "Medved Cave",
+   "k": "cave",
+   "p": [
+    327,
+    379
+   ],
+   "d": "A deep dry cave in the ridge. Miners store cheese at the front, and bears winter at the back."
+  },
+  {
+   "n": "The Bronze Stag",
+   "k": "wonder",
+   "p": [
+    332,
+    347
+   ],
+   "d": "A life-sized stag at the edge of the old hunting ground. Its antlers are polished by hopeful hunters."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Rzhava Bay",
+   "k": "bay",
+   "p": [
+    284,
+    369
+   ],
+   "d": "The rusty bay, where the Rudna stains Cinder Mere red for half a mile."
+  }
+ ],
+ "roads": [
+  [
+   "Holt of Varn",
+   "Runovo"
+  ],
+  [
+   "Runovo",
+   "Podstena"
+  ],
+  [
+   "Runovo",
+   "Vereska"
+  ],
+  [
+   "Holt of Varn",
+   "Rudovar"
+  ],
+  [
+   "Rudovar",
+   "Ozerka"
+  ],
+  [
+   "Rudovar",
+   "Mednik"
+  ],
+  [
+   "Holt of Varn",
+   "Mukovets"
+  ],
+  [
+   "Mukovets",
+   "Kolosna"
+  ],
+  [
+   "Mukovets",
+   "Brodna"
+  ],
+  [
+   "Holt of Varn",
+   "Vorotna"
+  ],
+  [
+   "Vorotna",
+   "Posledna"
+  ],
+  [
+   "Holt of Varn",
+   "Stavna Bridge"
+  ],
+  [
+   "Stavna Bridge",
+   "Seven Candles"
+  ]
+ ]
+}

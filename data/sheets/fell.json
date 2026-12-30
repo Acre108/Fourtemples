@@ -1,0 +1,405 @@
+{
+ "id": "fell",
+ "tagline": "A cold shore of hunters and fishers who sent the commissars home on foot.",
+ "land": "The Commune is a blunt shoulder of tundra on the northern ocean, with Avastria on every landward side. The ground is highest in the west, in the Kamenka Fells, so the rivers run north and east to the sea. The south is heath, where a little barley ripens in a good year. Everything north of the capital is bare ground, frozen a spade's depth down all year round.",
+ "climate": "Winter lasts seven months, and the harbours freeze for most of it. Snow comes on the west wind and catches on the Kamenka Fells. Summer is short, wet underfoot and full of midges. The heath thaws a month before the coast does.",
+ "living": "Cod, seal, furs and reindeer. The heath grows some oats and barley, but most bread is bought with fish and pelts and must last until the thaw. That is why seizing the grain went down so badly. Households keep their own nets and knives. The boats, sledges and grain stores belong to everyone, which mostly means arguing about whose turn it is.",
+ "capital": {
+  "d": "A log town at the crossing of the Ledva. The Commune meets in the old commissars' office, which had the best stove."
+ },
+ "ports": {
+  "fellp": {
+   "n": "Ledogavan",
+   "d": "The main harbour, at the mouth of the Ledva. Boats are hauled ashore before the ice comes, and the crews mend nets until spring."
+  }
+ },
+ "towns": [
+  {
+   "n": "Treskova",
+   "k": "port",
+   "p": [
+    632,
+    70
+   ],
+   "d": "The cod town of the north shore. Fish dry on racks along every street, and visitors stop noticing by the third day."
+  },
+  {
+   "n": "Morzhova",
+   "k": "port",
+   "p": [
+    661,
+    83
+   ],
+   "d": "A sealing harbour where the Studna meets the sea. Walrus have the better half of the beach."
+  },
+  {
+   "n": "Sobolna",
+   "k": "town",
+   "p": [
+    597,
+    110
+   ],
+   "d": "Fur market on the upper Vydrka, below the hills. Trappers come in at midwinter, when the pelts are thickest."
+  },
+  {
+   "n": "Ovsenka",
+   "k": "town",
+   "p": [
+    629,
+    150
+   ],
+   "d": "The Commune's only real farm town, with the only mill. It grinds oats, barley and, in bad years, bark."
+  },
+  {
+   "n": "Zimovna",
+   "k": "village",
+   "p": [
+    656,
+    136
+   ],
+   "d": "Winter quarters for the reindeer herders. In summer it is two old men and a great many dogs."
+  },
+  {
+   "n": "Olenets Yard",
+   "k": "village",
+   "p": [
+    661,
+    118
+   ],
+   "d": "Reindeer are counted here each autumn, once by the owner and once by somebody who doesn't like them."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Ledva",
+   "pts": [
+    [
+     599,
+     141
+    ],
+    [
+     607,
+     139
+    ],
+    [
+     614,
+     136
+    ],
+    [
+     622,
+     128
+    ],
+    [
+     630,
+     120
+    ],
+    [
+     637,
+     113
+    ],
+    [
+     649,
+     109
+    ],
+    [
+     662,
+     110
+    ],
+    [
+     676,
+     106
+    ],
+    [
+     689,
+     107
+    ]
+   ],
+   "d": "The Commune's main river. It is a road for sledges in winter, a road for boats in summer, and neither in the thaw."
+  },
+  {
+   "n": "Vydrka",
+   "pts": [
+    [
+     592,
+     119
+    ],
+    [
+     599,
+     112
+    ],
+    [
+     605,
+     102
+    ],
+    [
+     609,
+     92
+    ],
+    [
+     617,
+     84
+    ],
+    [
+     625,
+     78
+    ],
+    [
+     634,
+     71
+    ]
+   ],
+   "d": "Named for its otters, which are now more often seen as hats."
+  },
+  {
+   "n": "Studna",
+   "pts": [
+    [
+     629,
+     98
+    ],
+    [
+     639,
+     99
+    ],
+    [
+     646,
+     93
+    ],
+    [
+     652,
+     90
+    ],
+    [
+     657,
+     86
+    ],
+    [
+     663,
+     82
+    ]
+   ],
+   "d": "A short river out of the Mokrina bogs, brown as tea and very cold."
+  },
+  {
+   "n": "Rosomka",
+   "pts": [
+    [
+     620,
+     154
+    ],
+    [
+     630,
+     152
+    ],
+    [
+     640,
+     151
+    ],
+    [
+     646,
+     146
+    ],
+    [
+     654,
+     139
+    ],
+    [
+     663,
+     131
+    ],
+    [
+     674,
+     126
+    ],
+    [
+     688.8,
+     118.8
+    ]
+   ],
+   "d": "Runs from the heath to the eastern shore. Salmon climb it in late summer, and the bears know the date."
+  },
+  {
+   "n": "Mshina",
+   "pts": [
+    [
+     595,
+     126
+    ],
+    [
+     603,
+     128
+    ],
+    [
+     612,
+     128
+    ],
+    [
+     622,
+     128
+    ]
+   ],
+   "d": "A mossy stream from the Kamenka Fells to the Ledva."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Kamenka Fells",
+   "k": "hills",
+   "p": [
+    594,
+    122
+   ],
+   "r": 10,
+   "d": "Low, bald hills of broken stone. They catch the snow first and keep it longest."
+  },
+  {
+   "n": "Vereska Heath",
+   "k": "moor",
+   "p": [
+    645,
+    156
+   ],
+   "r": 12,
+   "d": "Heather, oat strips and sheep walls. It is the mildest land in the Commune, though nobody from outside has guessed so."
+  },
+  {
+   "n": "The Mokrina",
+   "k": "marsh",
+   "p": [
+    628,
+    95
+   ],
+   "r": 9,
+   "d": "Flat bog that opens each summer when the top of the ground thaws. Cross it in winter or go round."
+  },
+  {
+   "n": "The Long White",
+   "k": "plain",
+   "p": [
+    670,
+    97
+   ],
+   "r": 10,
+   "d": "Open tundra where the reindeer spend the summer. Hunters mark the way with cairns, set close enough to find in a blizzard."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Meat Cellars",
+   "k": "cave",
+   "p": [
+    605,
+    119
+   ],
+   "d": "Caves in the frozen hillside, used as the Commune's larder. Some of the joints at the back are older than anyone's grandmother."
+  },
+  {
+   "n": "The Whale Gate",
+   "k": "wonder",
+   "p": [
+    617,
+    69
+   ],
+   "d": "Nine pairs of whale jaws set upright in a line. Couples walk through it to marry, and back again if they change their minds."
+  },
+  {
+   "n": "The Grain House",
+   "k": "ruin",
+   "p": [
+    622,
+    137
+   ],
+   "d": "The emptied store where the seized grain was held. The receipts are still nailed to the doorpost."
+  },
+  {
+   "n": "Ledva Steps",
+   "k": "waterfall",
+   "p": [
+    650,
+    109
+   ],
+   "d": "Three low falls that freeze into a blue staircase. Boats are carried round them, and sledges are not always."
+  },
+  {
+   "n": "Vorvan Light",
+   "k": "light",
+   "p": [
+    687,
+    97
+   ],
+   "d": "A stone tower north of Ledogavan. It burns seal oil, which is what the name means."
+  },
+  {
+   "n": "The Levy Post",
+   "k": "wonder",
+   "p": [
+    650,
+    147
+   ],
+   "d": "A tall post where workers were gathered for the Draw. Each family cut a notch for every person taken."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Cape Dovolno",
+   "k": "cape",
+   "p": [
+    604,
+    67
+   ],
+   "d": "The north-western corner of the Commune. The name means 'that's enough', and most travellers agree."
+  },
+  {
+   "n": "Morzhova Bay",
+   "k": "bay",
+   "p": [
+    668,
+    79
+   ],
+   "d": "Sheltered from the west wind and the first water to clear in spring. The walrus arrive before the boats do."
+  },
+  {
+   "n": "The Driftwood Strand",
+   "k": "beach",
+   "p": [
+    688,
+    114
+   ],
+   "d": "Timber from distant rivers washes up here. In a land without trees, it is shared out by lot."
+  }
+ ],
+ "roads": [
+  [
+   "The Fell Commune",
+   "Sobolna"
+  ],
+  [
+   "The Fell Commune",
+   "Ovsenka"
+  ],
+  [
+   "Ovsenka",
+   "Zimovna"
+  ],
+  [
+   "Zimovna",
+   "Olenets Yard"
+  ],
+  [
+   "Olenets Yard",
+   "Ledogavan"
+  ],
+  [
+   "Sobolna",
+   "Treskova"
+  ],
+  [
+   "The Fell Commune",
+   "Morzhova"
+  ],
+  [
+   "Ledogavan",
+   "Vorvan Light"
+  ]
+ ]
+}

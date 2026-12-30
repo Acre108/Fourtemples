@@ -1,0 +1,804 @@
+{
+ "id": "qar",
+ "tagline": "A crowded harbour, one green river and the only desert in the world.",
+ "land": "Qareth lies behind the Shieldback, which keeps the rain. The middle is the Dry Sea, sand and stone round a salt pan. The Tarsin curves past it to the north and keeps a strip of country green all the way to the eastern fens. The capital stands on its own bay in the south-east. Qareth also holds a wooded headland across that bay and a stretch of marsh over the channel, which answers its letters slowly.",
+ "climate": "Hot, dry and windy. The Shieldback takes the western rain, so most streams come off its slopes in spring and fail by midsummer. Sea fog waters the southern grass. The eastern fens are wet all year, but that water comes down the Tarsin or in with the tide.",
+ "living": "Trade, loans and other people's cargo. The hills give iron and silver, the White Floor gives salt, and the north has sheep and horses. Boats work the bay and hunters work the fens. There are gardens along the Tarsin but no wheat worth the name, so bread is bought abroad and everyone knows the price. Towns stand on the river, the coast or a well.",
+ "capital": {
+  "d": "Harbour, bank and seat of the doge. The fountains are superb, and each is named after somebody who needed forgiving."
+ },
+ "ports": {},
+ "towns": [
+  {
+   "n": "Khoravand",
+   "k": "town",
+   "p": [
+    758,
+    657
+   ],
+   "d": "Where the roads from Oriel and Dunmere meet. It has forty inns, and will tell you which nine are honest for a fee."
+  },
+  {
+   "n": "Ardashun",
+   "k": "town",
+   "p": [
+    735,
+    627
+   ],
+   "d": "Garden town on the Tarsin, selling apricots and melons to the Dunmere wagons. Water rights here are left in wills."
+  },
+  {
+   "n": "Mozdar",
+   "k": "town",
+   "p": [
+    671,
+    603
+   ],
+   "d": "Built by Darethi paymasters at the upper Tarsin crossing, and named for the wages. Half the town speaks Darethi."
+  },
+  {
+   "n": "Sherivane",
+   "k": "town",
+   "p": [
+    803,
+    658
+   ],
+   "d": "Horse and wool market where the Golnavar meets the Tarsin. Bargaining over a good mare can last three meals."
+  },
+  {
+   "n": "Anastavar",
+   "k": "port",
+   "p": [
+    836,
+    687
+   ],
+   "d": "River port at the mouth of the Tarsin. The quay has been moved four times to keep up with the mud."
+  },
+  {
+   "n": "Neyeshan",
+   "k": "village",
+   "p": [
+    833,
+    703
+   ],
+   "d": "Fen village on stilts. The name means among the reeds."
+  },
+  {
+   "n": "Gomrukan",
+   "k": "port",
+   "p": [
+    866,
+    640
+   ],
+   "d": "Qareth's customs post across the channel. Nearly everyone around it is Mirevaler."
+  },
+  {
+   "n": "Duckholm",
+   "k": "village",
+   "p": [
+    908,
+    607
+   ],
+   "d": "A Mirevaler wildfowlers' village."
+  },
+  {
+   "n": "Namakhar",
+   "k": "mine",
+   "p": [
+    716,
+    705
+   ],
+   "d": "Cuts salt from the edge of the White Floor in blocks the size of a loaf. Water comes in by camel and is dearer than the salt."
+  },
+  {
+   "n": "Abeshuran",
+   "k": "village",
+   "p": [
+    688,
+    664
+   ],
+   "d": "Three wells in the Dry Sea. One is sweet, one is salt, and strangers are told which is which after they pay."
+  },
+  {
+   "n": "Ahanvar",
+   "k": "mine",
+   "p": [
+    634,
+    690
+   ],
+   "d": "Iron mine on the Calderon road. The miners' chapel sings in Serevani, and the wages are argued in Veyrish."
+  },
+  {
+   "n": "Mahrezane",
+   "k": "town",
+   "p": [
+    669,
+    757
+   ],
+   "d": "First Qarethi town on the road from Brannoch, above Shield Lake. Rich families summer here and complain of the cold."
+  },
+  {
+   "n": "Zervanah",
+   "k": "mine",
+   "p": [
+    667,
+    790
+   ],
+   "d": "Silver mine in the southern heights. Miners are searched on the way out, politely, by somebody new each week."
+  },
+  {
+   "n": "Harvesthome",
+   "k": "town",
+   "p": [
+    624,
+    821
+   ],
+   "d": "Serevani market town by the lower Tamber. Its harvest fair draws both sides of the river."
+  },
+  {
+   "n": "Dervanah",
+   "k": "village",
+   "p": [
+    665,
+    838
+   ],
+   "d": "The Qarethi end of the Emberneck. Vines and black beans come up from the south and are taxed by the basket."
+  },
+  {
+   "n": "Chrysovane",
+   "k": "port",
+   "p": [
+    747,
+    785
+   ],
+   "d": "Fishing harbour that feeds the capital. The first boat home sets the price, so nobody rows slowly."
+  },
+  {
+   "n": "Tanaveh",
+   "k": "port",
+   "p": [
+    791,
+    767
+   ],
+   "d": "Boatbuilders and rope makers on the far side of the bay. The name comes from the word for rope."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Tamurane",
+   "pts": [
+    [
+     588,
+     655
+    ],
+    [
+     602,
+     649
+    ],
+    [
+     615,
+     643
+    ],
+    [
+     629,
+     640
+    ],
+    [
+     643,
+     630
+    ],
+    [
+     659,
+     625
+    ],
+    [
+     673,
+     620
+    ]
+   ],
+   "d": "The one steady stream on the dry side of the northern Shieldback. Shepherds follow it down to the Tarsin each autumn."
+  },
+  {
+   "n": "Shomareh",
+   "pts": [
+    [
+     714,
+     604
+    ],
+    [
+     712,
+     611
+    ],
+    [
+     706,
+     617
+    ],
+    [
+     704,
+     626
+    ]
+   ],
+   "d": "A short stream with old Darethi measuring posts along it. The name means counted."
+  },
+  {
+   "n": "Golnavar",
+   "pts": [
+    [
+     789,
+     605
+    ],
+    [
+     794,
+     616
+    ],
+    [
+     791,
+     628
+    ],
+    [
+     796,
+     640
+    ],
+    [
+     794,
+     650
+    ],
+    [
+     801,
+     662
+    ]
+   ],
+   "d": "Waters the northern pastures. Its banks are pink with wild pomegranate in spring, and the horses are kept off it."
+  },
+  {
+   "n": "Ormizene",
+   "pts": [
+    [
+     815,
+     609
+    ],
+    [
+     824,
+     617
+    ],
+    [
+     835,
+     620
+    ],
+    [
+     843,
+     627
+    ],
+    [
+     852,
+     629
+    ]
+   ],
+   "d": "Runs from the high grass to the eastern channel. Good trout above the reeds, good eels below them."
+  },
+  {
+   "n": "Arameh",
+   "pts": [
+    [
+     916,
+     602
+    ],
+    [
+     904,
+     614
+    ],
+    [
+     893,
+     618
+    ],
+    [
+     886,
+     627
+    ],
+    [
+     877,
+     625
+    ],
+    [
+     867,
+     629
+    ]
+   ],
+   "d": "A fen river with almost no current. The name means calm."
+  },
+  {
+   "n": "Nemazarine",
+   "pts": [
+    [
+     772,
+     698
+    ],
+    [
+     784,
+     704
+    ],
+    [
+     796,
+     703
+    ],
+    [
+     808,
+     712
+    ],
+    [
+     822,
+     713
+    ],
+    [
+     832,
+     719
+    ],
+    [
+     838,
+     718
+    ]
+   ],
+   "d": "Rises from springs at the desert's edge and gives up its shape in the fen. The water is thought to be centuries old."
+  },
+  {
+   "n": "Pherezine",
+   "pts": [
+    [
+     663,
+     773
+    ],
+    [
+     676,
+     768
+    ],
+    [
+     690,
+     763
+    ],
+    [
+     704,
+     766
+    ],
+    [
+     719,
+     762
+    ],
+    [
+     734,
+     767
+    ],
+    [
+     748,
+     766
+    ],
+    [
+     761,
+     767
+    ]
+   ],
+   "d": "The capital's river. By the time it reaches the harbour it has been through eleven fountains."
+  },
+  {
+   "n": "Khoshkane",
+   "pts": [
+    [
+     673,
+     782
+    ],
+    [
+     688,
+     784
+    ],
+    [
+     702,
+     779
+    ],
+    [
+     717,
+     784
+    ],
+    [
+     733,
+     779
+    ],
+    [
+     745,
+     781
+    ],
+    [
+     756,
+     779
+    ]
+   ],
+   "d": "Dry ten months in twelve. In the other two it takes away whatever was built in its bed."
+  },
+  {
+   "n": "Argyrene",
+   "pts": [
+    [
+     666,
+     801
+    ],
+    [
+     676,
+     809
+    ],
+    [
+     688,
+     811
+    ],
+    [
+     696,
+     819
+    ],
+    [
+     707,
+     821
+    ]
+   ],
+   "d": "Runs grey from the silver workings to the sea. People still pan the mouth of it on rest days."
+  },
+  {
+   "n": "Advent Brook",
+   "pts": [
+    [
+     653,
+     805
+    ],
+    [
+     643,
+     803
+    ],
+    [
+     634,
+     809
+    ],
+    [
+     624,
+     809
+    ],
+    [
+     614,
+     813
+    ]
+   ],
+   "d": "A thin stream to the Tamber. Serevani farmers named it for the season when it begins to run."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Golden Sleeve",
+   "k": "valley",
+   "p": [
+    778,
+    643
+   ],
+   "r": 9,
+   "d": "The orchard country of the Tarsin, a few fields wide. You can stand in shade and throw a stone into thorn scrub."
+  },
+  {
+   "n": "The Peacock Pastures",
+   "k": "plain",
+   "p": [
+    815,
+    636
+   ],
+   "r": 13,
+   "d": "Open grazing north of the river. The peacocks were an imperial gift, and have done well for themselves."
+  },
+  {
+   "n": "The Tent Country",
+   "k": "plain",
+   "p": [
+    642,
+    652
+   ],
+   "r": 13,
+   "d": "Sheep, felt tents and long distances. Families move with the water and give directions by whose uncle camps there."
+  },
+  {
+   "n": "The Dead Tarsin",
+   "k": "valley",
+   "p": [
+    702,
+    641
+   ],
+   "r": 8,
+   "d": "The river's old bed, running south to the White Floor. A great flood finds it again about once in thirty years."
+  },
+  {
+   "n": "The Combed Sands",
+   "k": "sand",
+   "p": [
+    714,
+    725
+   ],
+   "r": 11,
+   "d": "Dunes in long straight rows, all lined up with the west wind. Guides steer by counting them."
+  },
+  {
+   "n": "The Rainless Side",
+   "k": "range",
+   "p": [
+    583,
+    653
+   ],
+   "r": 7,
+   "d": "The eastern face of the Shieldback. Clouds pile up behind the crest all winter and never come over."
+  },
+  {
+   "n": "The Zervan Heights",
+   "k": "range",
+   "p": [
+    654,
+    814
+   ],
+   "r": 11,
+   "d": "Bare hills veined with silver, cut off from the main range by Shield Lake. Goats do most of the prospecting."
+  },
+  {
+   "n": "The Fog Pasture",
+   "k": "plain",
+   "p": [
+    724,
+    756
+   ],
+   "r": 10,
+   "d": "A belt of grass behind the capital, watered by sea fog. Its cattle are damp until noon and dusty after it."
+  },
+  {
+   "n": "The Incense Scrub",
+   "k": "plain",
+   "p": [
+    716,
+    792
+   ],
+   "r": 12,
+   "d": "Thorn country that bleeds a sweet gum. Temples burn it by the cartload and seldom ask what it cost."
+  },
+  {
+   "n": "The Unsounded Fen",
+   "k": "marsh",
+   "p": [
+    820,
+    724
+   ],
+   "r": 9,
+   "d": "Reeds, mud and unmarked water. Qareth's charts of it are handsome and out of date."
+  },
+  {
+   "n": "The Duckwater Levels",
+   "k": "marsh",
+   "p": [
+    897,
+    628
+   ],
+   "r": 13,
+   "d": "Wide marsh over the channel, full of geese and good hiding places. Rents are paid in feathers, when paid."
+  },
+  {
+   "n": "The Mast Lots",
+   "k": "forest",
+   "p": [
+    813,
+    778
+   ],
+   "r": 8,
+   "d": "The republic's only real timber, sold by the tree at auction. Shipwrights bid with their hats on so as not to nod."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Crownless Bridge",
+   "k": "bridge",
+   "p": [
+    768,
+    648
+   ],
+   "d": "Carries the Oriel road over the Tarsin. The twelve bronze emperors on its piers were sold the year the crown ran short."
+  },
+  {
+   "n": "The Charter Stone",
+   "k": "wonder",
+   "p": [
+    774,
+    618
+   ],
+   "d": "A copy of the charter carved by the Oriel road. Its key clause has been worn smooth."
+  },
+  {
+   "n": "Shahrvesht",
+   "k": "ruin",
+   "p": [
+    711,
+    676
+   ],
+   "d": "A river city whose river left. The quays are still there, with sand up to the mooring rings."
+  },
+  {
+   "n": "The Glass Field",
+   "k": "wonder",
+   "p": [
+    746,
+    676
+   ],
+   "d": "Where the mages' guild holds its examinations. The sand has melted in places, and marks are deducted for that."
+  },
+  {
+   "n": "The Listening Shafts",
+   "k": "wonder",
+   "p": [
+    645,
+    713
+   ],
+   "d": "Wells in a dead straight line over a tunnel that brings hill water to the road. Keepers check it by ear."
+  },
+  {
+   "n": "Takhteshar",
+   "k": "peak",
+   "p": [
+    594,
+    688
+   ],
+   "d": "A flat-topped mountain called a throne by everyone who has only seen it from below."
+  },
+  {
+   "n": "Bahareh Falls",
+   "k": "waterfall",
+   "p": [
+    677,
+    768
+   ],
+   "d": "Spectacular in spring and dry by summer. The name means spring."
+  },
+  {
+   "n": "The Argyrene Gorge",
+   "k": "gorge",
+   "p": [
+    690,
+    813
+   ],
+   "d": "The Argyrene goes in through a very narrow slot. Silver convoys used to dread it."
+  },
+  {
+   "n": "The Empress's Eye",
+   "k": "spring",
+   "p": [
+    772,
+    698
+   ],
+   "d": "A round blue pool at the edge of the sand, always full. Caravans water here before the last stretch to the coast."
+  },
+  {
+   "n": "The Grounded Fleet",
+   "k": "ruin",
+   "p": [
+    823,
+    733
+   ],
+   "d": "Ribs of the ships that spent the Salt War on the mud. Herons nest in the admiral's cabin."
+  },
+  {
+   "n": "The Widow's Light",
+   "k": "light",
+   "p": [
+    786,
+    750
+   ],
+   "d": "Lighthouse at the head of the bay, paid for by a doge's widow."
+  },
+  {
+   "n": "The Raft Post",
+   "k": "wonder",
+   "p": [
+    860,
+    667
+   ],
+   "d": "A border post on a raft, moored between Qareth and Mirevale."
+  }
+ ],
+ "coast": [
+  {
+   "n": "The Bay of Qareth",
+   "k": "bay",
+   "p": [
+    778,
+    797
+   ],
+   "d": "The capital's anchorage, deep on the west side. Ships wait here for a berth or a pilot."
+  },
+  {
+   "n": "The Anastavar Sound",
+   "k": "strait",
+   "p": [
+    882,
+    592
+   ],
+   "d": "The tidal sound between Qareth and its far shore. Crossing takes a morning."
+  },
+  {
+   "n": "Cape Zarrine",
+   "k": "cape",
+   "p": [
+    731,
+    805
+   ],
+   "d": "A headland of yellow rock south of the capital. The name means golden."
+  },
+  {
+   "n": "The Neckwater",
+   "k": "bay",
+   "p": [
+    706,
+    830
+   ],
+   "d": "A warm, shallow corner of sea in the crook of the Emberneck. Good for prawns and bad for keels."
+  }
+ ],
+ "roads": [
+  [
+   "Khoravand",
+   "Sherivane"
+  ],
+  [
+   "Sherivane",
+   "Anastavar"
+  ],
+  [
+   "Anastavar",
+   "Neyeshan"
+  ],
+  [
+   "Khoravand",
+   "Ardashun"
+  ],
+  [
+   "Ardashun",
+   "Mozdar"
+  ],
+  [
+   "Mozdar",
+   "Abeshuran"
+  ],
+  [
+   "Abeshuran",
+   "Namakhar"
+  ],
+  [
+   "Namakhar",
+   "The Empress's Eye"
+  ],
+  [
+   "Mahrezane",
+   "Qareth"
+  ],
+  [
+   "Zervanah",
+   "Mahrezane"
+  ],
+  [
+   "Zervanah",
+   "Dervanah"
+  ],
+  [
+   "Harvesthome",
+   "Dervanah"
+  ],
+  [
+   "Qareth",
+   "Chrysovane"
+  ],
+  [
+   "Qareth",
+   "The Widow's Light"
+  ],
+  [
+   "Gomrukan",
+   "Duckholm"
+  ],
+  [
+   "Ahanvar",
+   "The Listening Shafts"
+  ]
+ ]
+}

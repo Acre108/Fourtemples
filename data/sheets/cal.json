@@ -1,0 +1,402 @@
+{
+ "id": "cal",
+ "tagline": "Wheat to the walls, iron in the hills and a loan on everything in between.",
+ "land": "Calderon slopes south from the foot of Hallowmere's mountains to the Sunken Sea. Below the foothills lies a belt of dry scrub, then a broad band of wheat with the city in the middle, then warm woods along the coast. The Tamber runs down the eastern side, with a block of iron-bearing highland beyond it. A narrow tail of woodland follows the shore south.",
+ "climate": "Warm and mostly dry. Porthaven's ridge and Hallowmere's mountains catch the rain first, so the north lives on wells and snowmelt. Damp air off the Sunken Sea keeps the southern woods green. Winters are short and mild, and discussed as if they were neither.",
+ "living": "Wheat first, watered by streams from the north. The hills beyond the Tamber give iron, and the woods give olives, cork and balcony timber. The real trade is money: grain, ore and ships are all pledged against something. Fishing is left to people who like getting up early.",
+ "capital": {
+  "d": "The banking city of the Vale, all balconies and long lunches. Bankrupts have their names chiselled off their own front doors. The walls could use a loan."
+ },
+ "known": {
+  "The Harbour Gate": "The one level way to Porthaven, round the harbour end of the ridge. Everything Calderon sends to Velmont by land comes this way."
+ },
+ "ports": {
+  "calp": {
+   "n": "Pilgrim Quay",
+   "d": "The city's harbour, at the mouth of the Pilgrim Water. Ships are built, sold and borrowed against here."
+  }
+ },
+ "towns": [
+  {
+   "n": "Fairweight",
+   "k": "town",
+   "p": [
+    480,
+    652
+   ],
+   "d": "Mill town where the west road crosses the Pilgrim Water. Its public scales settle grain disputes as far off as Porthaven."
+  },
+  {
+   "n": "Tamberford",
+   "k": "town",
+   "p": [
+    546,
+    686
+   ],
+   "d": "Crossing on the Tamber where Brannoch's escorts take over the wagons."
+  },
+  {
+   "n": "Scrivenford",
+   "k": "town",
+   "p": [
+    566,
+    607
+   ],
+   "d": "Toll town on the Dareth road, beyond the upper Tamber. Scriveners here draw up contracts for the road trade."
+  },
+  {
+   "n": "Redworks",
+   "k": "mine",
+   "p": [
+    566,
+    638
+   ],
+   "d": "The iron mine behind half the city's lending. Many of its foremen are Darethi."
+  },
+  {
+   "n": "Lastwell",
+   "k": "village",
+   "p": [
+    507,
+    634
+   ],
+   "d": "Goat village round the only deep well in the scrub. Water is free to travellers. The bucket is hired."
+  },
+  {
+   "n": "Candlepenny",
+   "k": "shrine",
+   "p": [
+    480,
+    626
+   ],
+   "d": "Wayside shrine on the Pilgrim Water. Offerings are counted nightly and earn a modest rate of interest."
+  },
+  {
+   "n": "Low Candle",
+   "k": "port",
+   "p": [
+    508,
+    706
+   ],
+   "d": "Fishing harbour in the south, where older people still pray in Serevani and haggle in Vale."
+  },
+  {
+   "n": "Gatewall",
+   "k": "fort",
+   "p": [
+    446,
+    648
+   ],
+   "d": "A handsome fort inside the Harbour Gate, built to be seen from the road."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Caldwater",
+   "pts": [
+    [
+     522,
+     622
+    ],
+    [
+     521,
+     632
+    ],
+    [
+     524,
+     642
+    ],
+    [
+     524,
+     652
+    ],
+    [
+     521,
+     661
+    ],
+    [
+     514,
+     670
+    ],
+    [
+     506,
+     678
+    ],
+    [
+     498,
+     686
+    ]
+   ],
+   "d": "The city's own river, fed by foothill springs, and the source of its name. Its spring height sets the price of bread."
+  },
+  {
+   "n": "Gravelbrook",
+   "pts": [
+    [
+     499,
+     629
+    ],
+    [
+     496,
+     638
+    ],
+    [
+     498,
+     647
+    ],
+    [
+     494,
+     657
+    ],
+    [
+     492,
+     666
+    ],
+    [
+     487,
+     675
+    ]
+   ],
+   "d": "A scrubland stream that is mostly gravel by midsummer."
+  },
+  {
+   "n": "Redwater",
+   "pts": [
+    [
+     571,
+     643
+    ],
+    [
+     566,
+     648
+    ],
+    [
+     562,
+     653
+    ],
+    [
+     555,
+     655
+    ],
+    [
+     547,
+     658
+    ]
+   ],
+   "d": "Runs red from the iron hills to the Tamber, strongest in spring."
+  },
+  {
+   "n": "Pennybrook",
+   "pts": [
+    [
+     445,
+     641
+    ],
+    [
+     451,
+     645
+    ],
+    [
+     456,
+     651
+    ],
+    [
+     462,
+     658
+    ]
+   ],
+   "d": "Short, quick and reliable, from the ridge to the sea. It turns nine mills and is taxed at each."
+  },
+  {
+   "n": "Tallow Beck",
+   "pts": [
+    [
+     536,
+     683
+    ],
+    [
+     529,
+     687
+    ],
+    [
+     523,
+     693
+    ],
+    [
+     515,
+     695
+    ],
+    [
+     506,
+     700
+    ]
+   ],
+   "d": "A shaded woodland stream. The chandlers of the south wash their wax in it."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Long Wheat",
+   "k": "plain",
+   "p": [
+    508,
+    657
+   ],
+   "r": 12,
+   "d": "Wheat from the Pilgrim Water to the city wall. Families measure their standing by how much of it blocks their view."
+  },
+  {
+   "n": "The Thymelands",
+   "k": "plain",
+   "p": [
+    532,
+    636
+   ],
+   "r": 11,
+   "d": "Thorn, thyme and goats under the mountains. Several companies have tried to irrigate it."
+  },
+  {
+   "n": "The Redstone Heights",
+   "k": "range",
+   "p": [
+    568,
+    648
+   ],
+   "r": 10,
+   "d": "The iron highlands east of the Tamber."
+  },
+  {
+   "n": "The Shipwood",
+   "k": "forest",
+   "p": [
+    521,
+    678
+   ],
+   "r": 13,
+   "d": "Cork, olive and slow-grown oak between the city and the sea. It supplies the shipyards."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Oath Peak",
+   "k": "peak",
+   "p": [
+    568,
+    624
+   ],
+   "d": "The highest of the iron hills, visible from the council hall. Old contracts were sworn facing it."
+  },
+  {
+   "n": "Masons' Bridge",
+   "k": "bridge",
+   "p": [
+    548,
+    626
+   ],
+   "d": "Carries the toll road over the upper Tamber. Every stone has its mason's mark."
+  },
+  {
+   "n": "Redwater Falls",
+   "k": "waterfall",
+   "p": [
+    562,
+    653
+   ],
+   "d": "The Redwater drops off the highlands here. It roars in spring and is a trickle by autumn."
+  },
+  {
+   "n": "The First Vault",
+   "k": "cave",
+   "p": [
+    567,
+    661
+   ],
+   "d": "A dry cave where the first families kept their silver before they had a city. Now it keeps cheese."
+  },
+  {
+   "n": "The Nameless House",
+   "k": "ruin",
+   "p": [
+    502,
+    667
+   ],
+   "d": "A bankrupt's villa with a blank where the name was. Nobody will buy it, though everybody has asked the price."
+  },
+  {
+   "n": "Merchants' Light",
+   "k": "light",
+   "p": [
+    507,
+    721
+   ],
+   "d": "The southern lighthouse, built and kept up by the merchant houses."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Regatta Bay",
+   "k": "bay",
+   "p": [
+    484,
+    688
+   ],
+   "d": "Course of the guilds' annual boat race. Ramming is against the rules, which run to forty pages."
+  },
+  {
+   "n": "Careening Sands",
+   "k": "beach",
+   "p": [
+    471,
+    661
+   ],
+   "d": "A shelving beach of pale sand where ships are run ashore to have their hulls cleaned."
+  },
+  {
+   "n": "Wreckwood Point",
+   "k": "cape",
+   "p": [
+    504,
+    694
+   ],
+   "d": "Low, wooded and hard to see at dusk. Many ships have been lost here."
+  }
+ ],
+ "roads": [
+  [
+   "Fairweight",
+   "Pilgrim Quay"
+  ],
+  [
+   "Calderon",
+   "Lastwell"
+  ],
+  [
+   "Calderon",
+   "Tamberford"
+  ],
+  [
+   "Masons' Bridge",
+   "Redworks"
+  ],
+  [
+   "Masons' Bridge",
+   "Scrivenford"
+  ],
+  [
+   "Calderon",
+   "Low Candle"
+  ],
+  [
+   "Low Candle",
+   "Merchants' Light"
+  ],
+  [
+   "Fairweight",
+   "Candlepenny"
+  ],
+  [
+   "Gatewall",
+   "Fairweight"
+  ]
+ ]
+}

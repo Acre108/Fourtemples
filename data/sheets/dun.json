@@ -1,0 +1,685 @@
+{
+ "id": "dun",
+ "tagline": "Pasture, pits and paperwork, from the Kingswall down to the Calderon toll road.",
+ "land": "A long country, pinched at the waist. The north is cold heath under the Kingswall, with ore in the high ground on both sides. The Kessen crosses the middle through cattle country and empties into the Glass Sea. South of a narrow corridor between Hallowmere's mountains and the Glasswater, the land opens again into wheat, watered by the Selath and the Tarsin.",
+ "climate": "Cold and windy on the northern heath, mild in the middle, warm enough for wheat in the south. Hallowmere's mountains take much of the western rain, so the rivers matter more than the sky. The Glass Sea makes morning fog, which is logged.",
+ "living": "Three mine provinces dig the ore and the capital's pastures supply the leather. Between them they make boots, tools and engines, sold to anyone who pays. The two southern provinces grow the bread, a long haul from the pits. The Glass Sea gives perch, eels and a cheap way to move heavy things.",
+ "capital": {
+  "d": "Seat of House Ostrel. Promotions go up on a public board in the main square, and on posting days the inns open early."
+ },
+ "known": {},
+ "ports": {},
+ "towns": [
+  {
+   "n": "Sanjvar",
+   "k": "town",
+   "p": [
+    628,
+    402
+   ],
+   "d": "The examination town on the Kessen. The name comes from an old Veyrish word for weighing."
+  },
+  {
+   "n": "Charmand",
+   "k": "town",
+   "p": [
+    556,
+    369
+   ],
+   "d": "Tanners and bootmakers, on the Kessen for the water. The name means leather town."
+  },
+  {
+   "n": "Merazgar",
+   "k": "town",
+   "p": [
+    662,
+    382
+   ],
+   "d": "Engine shops driven by the Merazan. The Master of Engines trained here."
+  },
+  {
+   "n": "Kessenbar",
+   "k": "port",
+   "p": [
+    665,
+    416
+   ],
+   "d": "Harbour at the mouth of the Kessen. The name means Kessen shore."
+  },
+  {
+   "n": "Vaznar",
+   "k": "port",
+   "p": [
+    653,
+    449
+   ],
+   "d": "The ore harbour, named for its great scales. Every barge is weighed full and weighed empty."
+  },
+  {
+   "n": "Zarimand",
+   "k": "mine",
+   "p": [
+    648,
+    425
+   ],
+   "d": "An old Veyrish copper town. The street names are poetry and the shafts are numbered."
+  },
+  {
+   "n": "Gruzka",
+   "k": "mine",
+   "p": [
+    580,
+    291
+   ],
+   "d": "An iron pit under the Kingswall. The miners sing in Bohgarian and file their complaints in Darethi."
+  },
+  {
+   "n": "Sorbdar",
+   "k": "mine",
+   "p": [
+    688,
+    319
+   ],
+   "d": "Lead and a little silver. The name means lead house."
+  },
+  {
+   "n": "Mahvar",
+   "k": "fort",
+   "p": [
+    634,
+    317
+   ],
+   "d": "The northern garrison. It is named for the monthly pay parade, which has never been missed."
+  },
+  {
+   "n": "Bajgar",
+   "k": "fort",
+   "p": [
+    701,
+    351
+   ],
+   "d": "The last post before the Ashpeak Pass. The name means toll station."
+  },
+  {
+   "n": "Dahvand",
+   "k": "village",
+   "p": [
+    603,
+    408
+   ],
+   "d": "Where the tithe is handed over to Hallowmere and signed for. The name comes from the word for a tenth."
+  },
+  {
+   "n": "Paymand",
+   "k": "town",
+   "p": [
+    616,
+    565
+   ],
+   "d": "Mill town on the Tarsin, half of it Vale-speaking. The public scales are tested every morning."
+  },
+  {
+   "n": "Selmarane",
+   "k": "town",
+   "p": [
+    652,
+    530
+   ],
+   "d": "Grain market on the Selath, all faded tile and long greetings. A sale takes a minute and the courtesies take an hour."
+  },
+  {
+   "n": "Hesaban",
+   "k": "village",
+   "p": [
+    592,
+    594
+   ],
+   "d": "The Darethi end of the toll road, where accounts with Calderon are checked. The name means reckoners."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Ostrelan",
+   "pts": [
+    [
+     641,
+     300
+    ],
+    [
+     637,
+     313
+    ],
+    [
+     631,
+     327
+    ],
+    [
+     626,
+     342
+    ],
+    [
+     622,
+     357
+    ],
+    [
+     618,
+     373
+    ],
+    [
+     615,
+     385
+    ],
+    [
+     612,
+     393
+    ]
+   ],
+   "d": "Fed by deep springs, so it runs level all year. It was renamed for House Ostrel when the capital was built on it."
+  },
+  {
+   "n": "Merazan",
+   "pts": [
+    [
+     700,
+     324
+    ],
+    [
+     695,
+     338
+    ],
+    [
+     686,
+     350
+    ],
+    [
+     678,
+     361
+    ],
+    [
+     670,
+     372
+    ],
+    [
+     661,
+     386
+    ],
+    [
+     654,
+     397
+    ],
+    [
+     648,
+     405
+    ]
+   ],
+   "d": "Comes off the eastern hills fast and grey, and turns every wheel at Merazgar."
+  },
+  {
+   "n": "Drobka",
+   "pts": [
+    [
+     593,
+     288
+    ],
+    [
+     591,
+     303
+    ],
+    [
+     586,
+     319
+    ],
+    [
+     581,
+     334
+    ],
+    [
+     575,
+     348
+    ],
+    [
+     571,
+     361
+    ],
+    [
+     569,
+     371
+    ]
+   ],
+   "d": "Small and red with iron from Gruzka. Washing hung near it comes out pink."
+  },
+  {
+   "n": "Dahrud",
+   "pts": [
+    [
+     594,
+     418
+    ],
+    [
+     601,
+     412
+    ],
+    [
+     609,
+     407
+    ],
+    [
+     616,
+     402
+    ],
+    [
+     622,
+     397
+    ]
+   ],
+   "d": "Rises by the Hallowmere border. The name means tithe stream."
+  },
+  {
+   "n": "Zarimar",
+   "pts": [
+    [
+     632,
+     429
+    ],
+    [
+     633,
+     438
+    ],
+    [
+     638,
+     447
+    ],
+    [
+     645,
+     455
+    ],
+    [
+     653,
+     460
+    ],
+    [
+     660,
+     463
+    ]
+   ],
+   "d": "Runs out of the copper hills. Prospectors have panned it for gold since Veyr, without much luck."
+  },
+  {
+   "n": "Yakhan",
+   "pts": [
+    [
+     611,
+     478
+    ],
+    [
+     621,
+     484
+    ],
+    [
+     631,
+     490
+    ],
+    [
+     641,
+     495
+    ],
+    [
+     650,
+     497
+    ]
+   ],
+   "d": "Carries the last of Hallowmere's snow down to the Glasswater."
+  },
+  {
+   "n": "Navishar",
+   "pts": [
+    [
+     614,
+     527
+    ],
+    [
+     626,
+     532
+    ],
+    [
+     638,
+     536
+    ],
+    [
+     650,
+     539
+    ],
+    [
+     662,
+     540
+    ],
+    [
+     674,
+     540
+    ]
+   ],
+   "d": "A slow wheatland river. Its Veyrish name means 'the patient scribe', and the Darethi kept it with pleasure."
+  },
+  {
+   "n": "Asiyan",
+   "pts": [
+    [
+     587,
+     577
+    ],
+    [
+     598,
+     583
+    ],
+    [
+     611,
+     587
+    ],
+    [
+     624,
+     586
+    ],
+    [
+     634,
+     582
+    ],
+    [
+     641,
+     577.5
+    ]
+   ],
+   "d": "Twenty mills stand along its length. The name means mill stream."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Sardesh",
+   "k": "moor",
+   "p": [
+    606,
+    325
+   ],
+   "r": 15,
+   "d": "Open northern heath, used mostly for sheep. The name means cold plain."
+  },
+  {
+   "n": "The Pallakan",
+   "k": "range",
+   "p": [
+    617,
+    290
+   ],
+   "r": 11,
+   "d": "Flat-topped foothills of the Kingswall, stepped like a stair. Good ore, poor roads."
+  },
+  {
+   "n": "The Sorb Hills",
+   "k": "range",
+   "p": [
+    702,
+    334
+   ],
+   "r": 8,
+   "d": "The high ground against Ashpeak. The lead is easy to find and hard to get out."
+  },
+  {
+   "n": "The Zarim Heights",
+   "k": "hills",
+   "p": [
+    633,
+    421
+   ],
+   "r": 7,
+   "d": "Copper hills above the Glass Sea. Green streaks in the cliffs show from the water."
+  },
+  {
+   "n": "The Galegan",
+   "k": "plain",
+   "p": [
+    598,
+    364
+   ],
+   "r": 12,
+   "d": "Cattle pasture along the Kessen. Every herd is branded and registered."
+  },
+  {
+   "n": "The Balutan",
+   "k": "forest",
+   "p": [
+    636,
+    476
+   ],
+   "r": 8,
+   "d": "Oak kept for barges and pit props. Each tree is numbered."
+  },
+  {
+   "n": "The Neyzar",
+   "k": "marsh",
+   "p": [
+    628,
+    503
+   ],
+   "r": 5,
+   "d": "Reed marsh above the Selath that changes size with the seasons."
+  },
+  {
+   "n": "The Ostrel Lands",
+   "k": "plain",
+   "p": [
+    650,
+    556
+   ],
+   "r": 12,
+   "d": "Wheat country whose taxes once went east to Saffrane. House Ostrel kept them to pay the army."
+  },
+  {
+   "n": "The Sepahan",
+   "k": "plain",
+   "p": [
+    607,
+    597
+   ],
+   "r": 9,
+   "d": "Neat southern wheat farms, first given to soldiers in place of back pay."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Ostrel Bridge",
+   "k": "bridge",
+   "p": [
+    584,
+    382
+   ],
+   "d": "Stone bridge over the Kessen. Its engineer stood underneath while forty loaded wagons crossed."
+  },
+  {
+   "n": "The Tangar",
+   "k": "gorge",
+   "p": [
+    567,
+    307
+   ],
+   "d": "The Kessen's upper gorge, straight, deep and one cart wide."
+  },
+  {
+   "n": "The Marzan Pass",
+   "k": "pass",
+   "p": [
+    650,
+    293
+   ],
+   "d": "A mule track over to the East March, hardly watched until last autumn. The name means border."
+  },
+  {
+   "n": "Mount Kajar",
+   "k": "peak",
+   "p": [
+    672,
+    305
+   ],
+   "d": "A leaning peak that looks about to fall on the road. The name means crooked."
+  },
+  {
+   "n": "Saatan Spring",
+   "k": "spring",
+   "p": [
+    604,
+    340
+   ],
+   "d": "Gushes every nineteen minutes. Officers set their sandglasses by it."
+  },
+  {
+   "n": "The Proving Ground",
+   "k": "wonder",
+   "p": [
+    648,
+    350
+   ],
+   "d": "A bare hollow where the Master of Engines tests new machines."
+  },
+  {
+   "n": "The Ostrel Stone",
+   "k": "wonder",
+   "p": [
+    682,
+    366
+   ],
+   "d": "Marks the founding of Dareth. No battle was fought, so there are no names on it."
+  },
+  {
+   "n": "Zarimar Falls",
+   "k": "waterfall",
+   "p": [
+    634,
+    440
+   ],
+   "d": "Many small falls on the Zarimar. People throw in coins for luck."
+  },
+  {
+   "n": "Glasswater Light",
+   "k": "light",
+   "p": [
+    661,
+    474
+   ],
+   "d": "Lighthouse where the Glasswater leaves the Glass Sea. Its keepers have measured the lake every day for ninety years."
+  },
+  {
+   "n": "Thousand Lamps Hall",
+   "k": "ruin",
+   "p": [
+    634,
+    549
+   ],
+   "d": "A Veyrish governor's palace with nine hundred and twelve lamp niches, by audit. The dry end stores onions."
+  }
+ ],
+ "coast": [
+  {
+   "n": "Vaznar Bay",
+   "k": "bay",
+   "p": [
+    665,
+    453
+   ],
+   "d": "Sheltered water off Vaznar, where barges wait for a turn on the scales."
+  },
+  {
+   "n": "Cape Zarim",
+   "k": "cape",
+   "p": [
+    657,
+    433
+   ],
+   "d": "A green-streaked headland with a strong current."
+  },
+  {
+   "n": "Tanha Rock",
+   "k": "island",
+   "p": [
+    678,
+    446
+   ],
+   "d": "One small round rock, dangerous to boats at night. The name means alone."
+  }
+ ],
+ "roads": [
+  [
+   "Dunmere",
+   "Sanjvar"
+  ],
+  [
+   "Sanjvar",
+   "Kessenbar"
+  ],
+  [
+   "Dunmere",
+   "Merazgar"
+  ],
+  [
+   "Merazgar",
+   "Kessenbar"
+  ],
+  [
+   "Charmand",
+   "Ostrel Bridge"
+  ],
+  [
+   "Ostrel Bridge",
+   "Dunmere"
+  ],
+  [
+   "Bajgar",
+   "The Ostrel Stone"
+  ],
+  [
+   "Dunmere",
+   "Mahvar"
+  ],
+  [
+   "Mahvar",
+   "The Marzan Pass"
+  ],
+  [
+   "Mahvar",
+   "Sorbdar"
+  ],
+  [
+   "Sorbdar",
+   "Bajgar"
+  ],
+  [
+   "Gruzka",
+   "Saatan Spring"
+  ],
+  [
+   "Saatan Spring",
+   "Dunmere"
+  ],
+  [
+   "Sanjvar",
+   "Zarimand"
+  ],
+  [
+   "Zarimand",
+   "Vaznar"
+  ],
+  [
+   "Vaznar",
+   "Glasswater Light"
+  ],
+  [
+   "Dahvand",
+   "Sanjvar"
+  ],
+  [
+   "Selmarane",
+   "Paymand"
+  ],
+  [
+   "Paymand",
+   "Hesaban"
+  ]
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "id": "iro",
+ "tagline": "One city, one river and enough iron to make it everybody's business.",
+ "land": "Ironford can be crossed on foot in under a week, whichever way you go. The Iron river cuts it in half on the last stretch from Cinder Mere to the sea. Low red hills in the south-east hold the ore, wet forest covers nearly everything else, and the northern shore is cold, windy and mostly left to the birds.",
+ "climate": "Wet and grey, with a west wind straight off the Cold Reach. The rain keeps the hammer streams running all year. Snow lies in the northern pines until spring but seldom lasts a week in the city, where the forges see to it.",
+ "living": "Ore from the hills, charcoal from the woods, and water to drive the hammers. Food has always been bought in. The city stayed neutral and sold ploughshares and swords to anyone with money. Avastria occupied it last summer, and the forges now have one customer.",
+ "capital": {
+  "d": "The forge of the west, at the lowest crossing of the Iron river. A free city until last summer, and now under Avastrian occupation."
+ },
+ "known": {},
+ "ports": {
+  "irop": {
+   "n": "Slagstaithe",
+   "d": "Wharves at the river mouth, built out on furnace waste. Ships too deep for the city load here."
+  }
+ },
+ "towns": [
+  {
+   "n": "Hammerwath",
+   "k": "town",
+   "p": [
+    169,
+    374
+   ],
+   "d": "An upper ford with a row of water hammers. Residents talk loudly, even on holidays."
+  },
+  {
+   "n": "Ruddock Pit",
+   "k": "mine",
+   "p": [
+    174,
+    387
+   ],
+   "d": "The biggest ore pit in the hills. Everyone who works here is red to the elbows, and so is the bread."
+  },
+  {
+   "n": "Smoor",
+   "k": "village",
+   "p": [
+    159,
+    396
+   ],
+   "d": "Charcoal burners' village. Somebody is always awake, because an untended stack burns to nothing."
+  },
+  {
+   "n": "Kovnitsa",
+   "k": "village",
+   "p": [
+    161,
+    361
+   ],
+   "d": "Settled by Bohgarian nailmakers generations ago. Asked if they now speak Avastrian, they say they always did."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Ruddle",
+   "pts": [
+    [
+     177,
+     385
+    ],
+    [
+     173,
+     384.5
+    ],
+    [
+     169,
+     384
+    ],
+    [
+     166,
+     381.5
+    ],
+    [
+     163,
+     379.8
+    ],
+    [
+     159,
+     376.4
+    ]
+   ],
+   "d": "Runs red from the ore pits to the Iron river. Dyers use it. Nobody drinks it twice."
+  },
+  {
+   "n": "Tewel",
+   "pts": [
+    [
+     171,
+     363
+    ],
+    [
+     166,
+     365
+    ],
+    [
+     161,
+     365
+    ],
+    [
+     156,
+     368
+    ],
+    [
+     151,
+     367
+    ],
+    [
+     146,
+     369
+    ]
+   ],
+   "d": "A fast, cold stream from the northern pines, named after the pipe that feeds air to a forge."
+  },
+  {
+   "n": "Gwernow",
+   "pts": [
+    [
+     166,
+     393
+    ],
+    [
+     163,
+     398
+    ],
+    [
+     158,
+     399
+    ],
+    [
+     153,
+     396
+    ],
+    [
+     149,
+     397
+    ],
+    [
+     144.5,
+     395
+    ]
+   ],
+   "d": "Slow and brown, with alders on both banks. Alder makes good charcoal, so the shade keeps moving."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Red Banks",
+   "k": "hills",
+   "p": [
+    174,
+    382
+   ],
+   "r": 6,
+   "d": "Low hills of ironstone under thin soil and oak. Compasses are not much use here."
+  },
+  {
+   "n": "The Fourteen Coppices",
+   "k": "forest",
+   "p": [
+    156,
+    391
+   ],
+   "r": 8,
+   "d": "Woodland in fourteen lots. One is felled each year for charcoal and then left to grow back."
+  },
+  {
+   "n": "The Bellows",
+   "k": "moor",
+   "p": [
+    153,
+    359
+   ],
+   "r": 6,
+   "d": "Stunted pine and heather above the northern shore. The wind drops about twice a year."
+  }
+ ],
+ "marks": [
+  {
+   "n": "The Black Tump",
+   "k": "wonder",
+   "p": [
+    153,
+    372
+   ],
+   "d": "A hill made entirely of old slag, taller than the city's towers. Ships' pilots steer by it."
+  },
+  {
+   "n": "Armsrest Bridge",
+   "k": "bridge",
+   "p": [
+    164,
+    377.2
+   ],
+   "d": "By old custom, travellers gave up their weapons at one end and got them back at the other."
+  },
+  {
+   "n": "The Quench",
+   "k": "gorge",
+   "p": [
+    174,
+    371
+   ],
+   "d": "A narrow cut where the Iron river comes in cold and fast from the east. The spray hisses on rock."
+  },
+  {
+   "n": "The Nail Well",
+   "k": "spring",
+   "p": [
+    168,
+    367
+   ],
+   "d": "A spring so full of iron that it coats whatever is left in it. Smiths drop in a nail for luck."
+  },
+  {
+   "n": "First Furnace",
+   "k": "ruin",
+   "p": [
+    168,
+    390
+   ],
+   "d": "A clay stump in the woods, said to be where the first Ironford bar was made. Apprentices are sent to bow to it."
+  }
+ ],
+ "coast": [
+  {
+   "n": "The Slack Tub",
+   "k": "bay",
+   "p": [
+    143,
+    377
+   ],
+   "d": "The roadstead off the city, named after a smith's cooling trough. It is about as warm."
+  },
+  {
+   "n": "Clinker Point",
+   "k": "cape",
+   "p": [
+    147,
+    361
+   ],
+   "d": "Dark, broken rock on the northern shore. Seals use it, and ships do not."
+  },
+  {
+   "n": "Ochre Strand",
+   "k": "beach",
+   "p": [
+    145,
+    392
+   ],
+   "d": "A beach stained orange by the rivers. The tide moves the colour about but never takes it away."
+  }
+ ],
+ "roads": [
+  [
+   "Ironford",
+   "Armsrest Bridge"
+  ],
+  [
+   "Ironford",
+   "Hammerwath"
+  ],
+  [
+   "Armsrest Bridge",
+   "Ruddock Pit"
+  ],
+  [
+   "Ironford",
+   "Smoor"
+  ],
+  [
+   "Ironford",
+   "Kovnitsa"
+  ]
+ ]
+}

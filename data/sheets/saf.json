@@ -1,0 +1,615 @@
+{
+ "id": "saf",
+ "tagline": "The oldest crown in the east, with good land, tired roads and a long queue of creditors.",
+ "land": "Bare highlands fill the middle and west, and the royal river starts there. The Amber Hills close the north. Between the two lies cold heath, good for sheep and little else. Grassland runs east from the capital to the gulf, and temperate forest covers the south as far as the Oriel wheat. In the north-east a long arm of heath and pine reaches into the outer sea.",
+ "climate": "Mild in the south, raw in the north. Rain crosses the Glass Sea and falls first on the southern forest and the western heights. The peninsula gets the outer sea's wind all year and its ice in winter.",
+ "living": "Iron from the highlands, wool from the heath, fish from the gulf and grain from the far south. All of it is worth something, and most of it is pledged to somebody. Rosewater and amber still sell on the old name. Mirevale brings whatever the crown has banned.",
+ "capital": {
+  "d": "The finest palace in the east, on the last slope of the highlands. The gardens open on feast days, and visitors count the empty plinths."
+ },
+ "ports": {
+  "safp": {
+   "n": "Serapharan",
+   "d": "The royal harbour on the gulf. The dockyard has twelve slips, eleven of them let to people drying fish."
+  }
+ },
+ "towns": [
+  {
+   "n": "Shemiravel",
+   "k": "town",
+   "p": [
+    838,
+    419
+   ],
+   "d": "River town of the rose growers. It boils petals for a month each summer and smells of them until autumn."
+  },
+  {
+   "n": "Orobazeh",
+   "k": "mine",
+   "p": [
+    777,
+    380
+   ],
+   "d": "The crown's iron mines, high and cold. The best seam was pledged to a bank two reigns ago."
+  },
+  {
+   "n": "Ashkeveran",
+   "k": "town",
+   "p": [
+    823,
+    356
+   ],
+   "d": "Wool market of the northern heath, at a ford on the Tahmirane. Prices are shouted in Veyrish and settled in Darethi coin."
+  },
+  {
+   "n": "Taravandeh",
+   "k": "fort",
+   "p": [
+    803,
+    321
+   ],
+   "d": "The last royal fort in the Amber Hills, above the north road. Its garrison is now paid first, and once in silver spoons."
+  },
+  {
+   "n": "Mirzelane",
+   "k": "port",
+   "p": [
+    743,
+    437
+   ],
+   "d": "The kingdom's only harbour on the Glass Sea. It lands trout and has never seen a tide."
+  },
+  {
+   "n": "Sumaveth",
+   "k": "town",
+   "p": [
+    822,
+    446
+   ],
+   "d": "Timber town in the southern forest. It floats oak down the Ilvarend and keeps the straightest trunks for the palace roof."
+  },
+  {
+   "n": "Dervaneshe",
+   "k": "village",
+   "p": [
+    798,
+    466
+   ],
+   "d": "Last stop on the road to Oriel. Pilgrims buy boots here on the way out and sell them on the way back."
+  },
+  {
+   "n": "Bazharene",
+   "k": "town",
+   "p": [
+    861,
+    471
+   ],
+   "d": "Market and mills of the grain country. The royal granary is the largest building, and the echo is excellent."
+  },
+  {
+   "n": "Nerisavane",
+   "k": "port",
+   "p": [
+    894,
+    447
+   ],
+   "d": "Herring port at the mouth of the Ilvarend. The harbour chapel has a gilded roof on its seaward side only."
+  },
+  {
+   "n": "Kelisandar",
+   "k": "port",
+   "p": [
+    880,
+    354
+   ],
+   "d": "Fishing town at the head of the gulf, where the road turns on to the peninsula."
+  },
+  {
+   "n": "Netholm",
+   "k": "port",
+   "p": [
+    912,
+    407
+   ],
+   "d": "A Mirevaler village near the peninsula's tip. The boats come in after dark."
+  }
+ ],
+ "rivers": [
+  {
+   "n": "Amarisande",
+   "pts": [
+    [
+     781,
+     384
+    ],
+    [
+     784,
+     393
+    ],
+    [
+     789,
+     403
+    ],
+    [
+     796,
+     412
+    ],
+    [
+     808,
+     418
+    ],
+    [
+     823,
+     416
+    ],
+    [
+     839,
+     416
+    ],
+    [
+     856,
+     412
+    ],
+    [
+     868,
+     409
+    ],
+    [
+     879,
+     409
+    ]
+   ],
+   "d": "The royal river, from the highlands past the palace to the gulf. Court barges still use it when the crew can be found."
+  },
+  {
+   "n": "Zerevane",
+   "pts": [
+    [
+     800,
+     372
+    ],
+    [
+     812,
+     379
+    ],
+    [
+     826,
+     380
+    ],
+    [
+     841,
+     386
+    ],
+    [
+     857,
+     386
+    ],
+    [
+     868,
+     390
+    ],
+    [
+     879,
+     392
+    ]
+   ],
+   "d": "Comes down brown with iron from the highlands and gives Serapharan its deep water."
+  },
+  {
+   "n": "Tahmirane",
+   "pts": [
+    [
+     804,
+     334
+    ],
+    [
+     810,
+     344
+    ],
+    [
+     820,
+     353
+    ],
+    [
+     832,
+     361
+    ],
+    [
+     843,
+     371
+    ],
+    [
+     851,
+     379
+    ],
+    [
+     857,
+     386
+    ]
+   ],
+   "d": "Drains the northern heath. Wool is washed in its lower pools, and the Zerevane gets the blame for the colour."
+  },
+  {
+   "n": "Ilvarend",
+   "pts": [
+    [
+     790,
+     437
+    ],
+    [
+     803,
+     444
+    ],
+    [
+     821,
+     443
+    ],
+    [
+     838,
+     449
+    ],
+    [
+     856,
+     445
+    ],
+    [
+     875,
+     449
+    ],
+    [
+     896,
+     446
+    ]
+   ],
+   "d": "A slow forest river, usually half covered in floating oak."
+  },
+  {
+   "n": "Oshirane",
+   "pts": [
+    [
+     766,
+     405
+    ],
+    [
+     761,
+     414
+    ],
+    [
+     757,
+     423
+    ],
+    [
+     747,
+     429
+    ],
+    [
+     736,
+     435
+    ]
+   ],
+   "d": "A quick stream off the western heights to the Glass Sea. The trout run up it in autumn, and so does Mirzelane."
+  },
+  {
+   "n": "Pelishtar",
+   "pts": [
+    [
+     834,
+     455
+    ],
+    [
+     845,
+     462
+    ],
+    [
+     859,
+     468
+    ],
+    [
+     874,
+     472
+    ],
+    [
+     888,
+     470
+    ],
+    [
+     900,
+     473
+    ]
+   ],
+   "d": "Turns the mills of the grain country. There are nineteen wheels, and seven still have a working mill behind them."
+  },
+  {
+   "n": "Vashireth",
+   "pts": [
+    [
+     819,
+     322
+    ],
+    [
+     826,
+     327
+    ],
+    [
+     834,
+     331
+    ],
+    [
+     844,
+     332
+    ]
+   ],
+   "d": "Short and steep, out of the Amber Hills. Children pan its gravel for amber after every flood."
+  },
+  {
+   "n": "Elverlode",
+   "pts": [
+    [
+     910,
+     333
+    ],
+    [
+     905,
+     341
+    ],
+    [
+     898,
+     345
+    ],
+    [
+     889,
+     350
+    ],
+    [
+     883,
+     357
+    ]
+   ],
+   "d": "The peninsula's one real river. Its name is Mirevaler, from the days when a toll here was paid in eels."
+  }
+ ],
+ "areas": [
+  {
+   "n": "The Varazhane",
+   "k": "range",
+   "p": [
+    789,
+    366
+   ],
+   "r": 14,
+   "d": "Bare highlands in the middle of the kingdom. They hold the iron and the springs of the royal river."
+  },
+  {
+   "n": "The Dowager's Heath",
+   "k": "moor",
+   "p": [
+    762,
+    359
+   ],
+   "r": 11,
+   "d": "High sheep country beside Ashpeak. It was a wedding gift, and the bride asked if there had been a mistake."
+  },
+  {
+   "n": "The Rosefields",
+   "k": "plain",
+   "p": [
+    845,
+    401
+   ],
+   "r": 13,
+   "d": "Open grassland between the two gulf rivers, with hedged squares of roses wherever the soil allows."
+  },
+  {
+   "n": "The Royal Chase",
+   "k": "forest",
+   "p": [
+    772,
+    444
+   ],
+   "r": 13,
+   "d": "Old forest kept for the king's hunt. The deer have done well out of the crown's finances."
+  },
+  {
+   "n": "The Marriage Portion",
+   "k": "plain",
+   "p": [
+    852,
+    481
+   ],
+   "r": 11,
+   "d": "The best plough land in the kingdom, along the Oriel border. It has been offered with four princesses."
+  },
+  {
+   "n": "The Dastaneh",
+   "k": "moor",
+   "p": [
+    902,
+    350
+   ],
+   "r": 12,
+   "d": "The heath at the root of the peninsula. The name means the hand, from its shape on old maps."
+  },
+  {
+   "n": "The Samarovane",
+   "k": "forest",
+   "p": [
+    897,
+    325
+   ],
+   "r": 11,
+   "d": "Dark pine at the cold end of the kingdom. It grew masts when there was a fleet to put them in."
+  },
+  {
+   "n": "The Namireh",
+   "k": "moor",
+   "p": [
+    846,
+    345
+   ],
+   "r": 12,
+   "d": "Wide wet heath, crossed by a royal road in poor repair. The name means damp."
+  }
+ ],
+ "marks": [
+  {
+   "n": "Bridge of Eleven Bows",
+   "k": "bridge",
+   "p": [
+    810,
+    418
+   ],
+   "d": "Eleven arches, one for each grade of bow. Courtiers cross it practising."
+  },
+  {
+   "n": "Old Kohrazad",
+   "k": "peak",
+   "p": [
+    784,
+    370
+   ],
+   "d": "Highest of the Varazhane. On a clear day it shows both the Glass Sea and the gulf."
+  },
+  {
+   "n": "The Chamberlain's Fall",
+   "k": "waterfall",
+   "p": [
+    785,
+    395
+   ],
+   "d": "The Amarisande drops forty metres in three steps. A chamberlain once announced it to a visiting prince."
+  },
+  {
+   "n": "The Honey Pits",
+   "k": "cave",
+   "p": [
+    828,
+    318
+   ],
+   "d": "Old amber diggings that glow yellow by lamplight. The best pieces have bees in them."
+  },
+  {
+   "n": "Hezaravaneh",
+   "k": "ruin",
+   "p": [
+    748,
+    412
+   ],
+   "d": "A caravan inn built with a thousand beds for the western trade. Goats have most of them now."
+  },
+  {
+   "n": "Sabureh Light",
+   "k": "light",
+   "p": [
+    921,
+    345
+   ],
+   "d": "Eastern light of the peninsula. The name means patient."
+  },
+  {
+   "n": "The Rotting Fleet",
+   "k": "ruin",
+   "p": [
+    907,
+    381
+   ],
+   "d": "Ribs of old Veyrish warships in a row above the beach. The crown could not pay for them."
+  },
+  {
+   "n": "The Weeping Basin",
+   "k": "spring",
+   "p": [
+    788,
+    433
+   ],
+   "d": "A marble pool round a forest spring. Someone has sold the marble on the side that faces away from the road."
+  }
+ ],
+ "coast": [
+  {
+   "n": "The Amaranthine Gulf",
+   "k": "bay",
+   "p": [
+    889,
+    370
+   ],
+   "d": "Long, sheltered water between the mainland and the peninsula. Most of the kingdom's fish comes out of it."
+  },
+  {
+   "n": "Petitioners' Bay",
+   "k": "bay",
+   "p": [
+    856,
+    323
+   ],
+   "d": "A cold northern bay with one good anchorage. Ships wait here for the wind as people wait for the king."
+  },
+  {
+   "n": "Cape Bedrudeh",
+   "k": "cape",
+   "p": [
+    918,
+    414
+   ],
+   "d": "The peninsula's southern point, where ships leave for the outer sea. The name means farewell."
+  },
+  {
+   "n": "Tally Strand",
+   "k": "beach",
+   "p": [
+    898,
+    465
+   ],
+   "d": "Flat sand where Mirevale's boats are not seen to land. Locals keep careful count of them."
+  }
+ ],
+ "roads": [
+  [
+   "Saffrane",
+   "Orobazeh"
+  ],
+  [
+   "Saffrane",
+   "Shemiravel"
+  ],
+  [
+   "Serapharan",
+   "Ashkeveran"
+  ],
+  [
+   "Ashkeveran",
+   "Taravandeh"
+  ],
+  [
+   "Ashkeveran",
+   "Kelisandar"
+  ],
+  [
+   "Kelisandar",
+   "Sabureh Light"
+  ],
+  [
+   "Kelisandar",
+   "Netholm"
+  ],
+  [
+   "Saffrane",
+   "Mirzelane"
+  ],
+  [
+   "Saffrane",
+   "Sumaveth"
+  ],
+  [
+   "Sumaveth",
+   "Nerisavane"
+  ],
+  [
+   "Dervaneshe",
+   "Bazharene"
+  ],
+  [
+   "Bazharene",
+   "Nerisavane"
+  ]
+ ]
+}
