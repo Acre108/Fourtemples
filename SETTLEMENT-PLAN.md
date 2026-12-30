@@ -131,7 +131,7 @@ Each batch is checked, looked at sheet by sheet, and put online before the next 
 
 **Done, 30 December 2026.** 375 places were added to the 19 remaining kingdoms: 69 castles, 44 towns and 262 villages.
 
-- **Borders:** no place stands within 7.5 km of one across a border. Seven pairs of castles or forts face each other within 50 km.
+- **Borders:** no place stands within 7.5 km of one across a border. Eight pairs of castles or forts face each other within 50 km.
 - **Gaps:** in Avastria the average distance to a settlement fell from 96 km to 49 km, and the emptiest point from 348 km to 150 km. That point is deep forest. The next emptiest, in Hallowmere, is among the peaks.
 - **Unchanged:** borders, yields, all 18 trade routes and journey times.
 
