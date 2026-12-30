@@ -26,12 +26,14 @@ Rulings by the project owner. These outrank every other source.
 | 20 | 2026-12-30 | **The Glass Sea stays almost perfectly round.** It needs a cause; see the proposal below. |
 | 21 | 2026-12-30 | **Veyrish hill forts:** Arvandar, which was bought, and Dezh Sorashk, which held out, are confirmed. |
 | 22 | 2026-12-30 | **Names** are grounded fantasy with nods to local history or geography, in the style of the language each place speaks. No joke names. |
+| 23 | 2026-12-30 | **Oriel's capital stands at the Eastern Temple**, with the city around it, at (810,500). Its capital bonus is in the same province. |
+| 24 | 2026-12-30 | **The project repository is public**, including the shared history. |
 
 ## Proposed in map version 2, awaiting confirmation
 
 - Language names, histories, tensions and the language of each province (data/languages.json).
 - The Fifth Temple shaped Hallowmere's round heart.
-- Qareth's capital moves to the harbour (757,762) and Oriel's to the Eastern Temple. The capital bonus (3 iron, 3 wood) moves with them. Other capital sites are placeholders.
+- Qareth's capital moves to the harbour (757,762). The capital bonus (3 iron, 3 wood) moves with it. Other capital sites are placeholders.
 - Working names: the Northern Pass, the Holt Pass, the Pilgrim Pass, the Harbour Gate, the Ashpeak Pass, the Garrow Gap, the Outer Cold.
 - All new rivers, hills, the Saltgate headland and the Mirevale channel (see tools/build-map-v2.js for coordinates).
 - Every road, sea lane, harbour and toll point, and the wagon and courier speeds (data/routes.json).
@@ -42,7 +44,7 @@ Rulings by the project owner. These outrank every other source.
 - Brannoch meets the Sunken Sea only at cliffs, so its one harbour (Swordhaven) stands on Aurenne's southern coast.
 - The Emberland (Aurenne's southern part) is joined to Qareth by a narrow neck of land, the Emberneck.
 - Channels cut to free three isles from the Avastrian coast, harbours for Saltgate (Matins Quay) and Ironford (Slagstaithe), and high ground closing the gap beside the Ashpeak Pass.
-- Ashford, the old seat of House Ashby, is placed in eastern Carrick at (311,610). The briefings name the Ashford lands but not where they are. No strong view either way, so it stays.
+- Ashford, the old seat of House Ashby, is placed in eastern Carrick at (299,613), beside the Wethern. The briefings name the Ashford lands but not where they are. No strong view either way, so it stays.
 - Why the Glass Sea is round: a star fell there before the first kingdoms. Glass from the impact still washes up on its shores, which gives the sea its name.
 
 ## Open

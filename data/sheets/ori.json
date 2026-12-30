@@ -5,7 +5,7 @@
  "climate": "Mild, with long skies and little shelter. Most of the rain has fallen by the time the west wind arrives, so the grass lives on rivers and dew. The fens make their own weather, which is fog.",
  "living": "Cattle, butter and cheese from the Order's herds, sold as far as Saffrane. The coast and the Glass Sea give fish, the fens give reeds and eels, and the north-west gives timber. The Order pays no tax to the crown, and spends the difference on hospitals, bridges and the Witchfinder.",
  "capital": {
-  "d": "City of the Silent Temple and seat of the Prince-Abbot. Its bells have wooden clappers, and its markets trade by hand signs until noon."
+  "d": "The city that grew up round the Silent Temple, and seat of the Prince-Abbot. Its bells have wooden clappers, and its markets trade by hand signs until noon."
  },
  "known": {
   "Eastern Temple": "Dark in every record there is. Monks sweep the steps in felt slippers, and nobody has ever been asked to sing."
@@ -139,23 +139,27 @@
      479
     ],
     [
-     795,
-     489
+     794,
+     488
     ],
     [
      801,
+     494
+    ],
+    [
+     806,
      501
     ],
     [
-     805,
-     513
+     808,
+     512
     ],
     [
-     809,
+     811,
      525
     ],
     [
-     815,
+     816,
      538
     ],
     [
@@ -163,8 +167,8 @@
      549
     ],
     [
-     822,
-     564
+     821.5,
+     564.43
     ]
    ],
    "d": "Runs from the northern wood past the temple and through the capital. Its mill wheels are packed with wool to stop them creaking."
@@ -193,8 +197,8 @@
      518
     ],
     [
-     747,
-     526
+     746.26,
+     525.01
     ]
    ],
    "d": "A brown woodland river, used to float logs down to the Selath."
@@ -229,6 +233,10 @@
     [
      905,
      541
+    ],
+    [
+     904.69,
+     542.24
     ]
    ],
    "d": "Rises in springs in the Vakhfaneh and wanders through the fens. The harbour stands where it gives up."
@@ -261,8 +269,8 @@
      570
     ],
     [
-     829,
-     565
+     823.57,
+     566.86
     ]
    ],
    "d": "The river of the southern pastures. Cattle have trodden its banks so flat that it floods politely, a hand deep."
@@ -291,8 +299,8 @@
      551
     ],
     [
-     719,
-     544
+     718.49,
+     543.41
     ]
    ],
    "d": "Runs off the Khamideh Hills through dairy country. It is white below Samarveneth on washing days."
@@ -353,6 +361,10 @@
     [
      688,
      484
+    ],
+    [
+     688.32,
+     482.72
     ]
    ],
    "d": "Short, cold and clear. It is one of the few streams in Oriel that does not go to the Selath."
@@ -379,6 +391,10 @@
     [
      921,
      554
+    ],
+    [
+     921.36,
+     555.28
     ]
    ],
    "d": "A tidal creek on the headland with many bends. Smugglers use it."
@@ -471,8 +487,8 @@
    "n": "The Waiting Seats",
    "k": "wonder",
    "p": [
-    797,
-    493
+    803,
+    492
    ],
    "d": "Hundreds of stone seats facing the temple, worn hollow by pilgrims from before the Order gave up on waiting."
   },
@@ -480,8 +496,8 @@
    "n": "Selath Falls",
    "k": "waterfall",
    "p": [
-    707,
-    535
+    707.62,
+    534.36
    ],
    "d": "A low step in the Selath, and the loudest thing in Oriel."
   },
@@ -489,8 +505,8 @@
    "n": "Felt Bridge",
    "k": "bridge",
    "p": [
-    784,
-    543
+    789,
+    540.81
    ],
    "d": "A long timber bridge over the Selath, laid with felt. The Order mends it and carters must wrap their wheels."
   },
@@ -588,10 +604,6 @@
   }
  ],
  "roads": [
-  [
-   "Oriel",
-   "Eastern Temple"
-  ],
   [
    "Oriel",
    "Thessavarand"

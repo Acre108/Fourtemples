@@ -112,6 +112,10 @@
     [
      689,
      107
+    ],
+    [
+     691.8,
+     107.47
     ]
    ],
    "d": "The Commune's main river. It is a road for sledges in winter, a road for boats in summer, and neither in the thaw."
@@ -146,6 +150,10 @@
     [
      634,
      71
+    ],
+    [
+     634.31,
+     70.38
     ]
    ],
    "d": "Named for its otters, which are now more often seen as hats."
@@ -214,6 +222,10 @@
     [
      688.8,
      118.8
+    ],
+    [
+     689.88,
+     118.98
     ]
    ],
    "d": "Runs from the heath to the eastern shore. Salmon climb it in late summer, and the bears know the date."
@@ -315,8 +327,8 @@
    "n": "Ledva Steps",
    "k": "waterfall",
    "p": [
-    650,
-    109
+    649.99,
+    109.08
    ],
    "d": "Three low falls that freeze into a blue staircase. Boats are carried round them, and sledges are not always."
   },

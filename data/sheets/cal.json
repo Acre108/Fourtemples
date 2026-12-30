@@ -36,7 +36,7 @@
    "d": "Crossing on the Tamber where Brannoch's escorts take over the wagons."
   },
   {
-   "n": "Scrivenford",
+   "n": "Scriveners' Cross",
    "k": "town",
    "p": [
     566,
@@ -179,8 +179,8 @@
      655
     ],
     [
-     547,
-     658
+     546.56,
+     657.73
     ]
    ],
    "d": "Runs red from the iron hills to the Tamber, strongest in spring."
@@ -290,8 +290,8 @@
    "n": "Masons' Bridge",
    "k": "bridge",
    "p": [
-    548,
-    626
+    548.12,
+    626.07
    ],
    "d": "Carries the toll road over the upper Tamber. Every stone has its mason's mark."
   },
@@ -380,7 +380,7 @@
   ],
   [
    "Masons' Bridge",
-   "Scrivenford"
+   "Scriveners' Cross"
   ],
   [
    "Calderon",

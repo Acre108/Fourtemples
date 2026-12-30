@@ -149,8 +149,8 @@
      350
     ],
     [
-     463,
-     351
+     463.72,
+     350.89
     ]
    ],
    "d": "The river of Holt, from the western heights to the Zelna. Slow, shallow and good to cattle."
@@ -217,7 +217,7 @@
      311
     ],
     [
-     442,
+     442.2,
      308.5
     ]
    ],
@@ -443,8 +443,8 @@
    "n": "Nevesta Falls",
    "k": "waterfall",
    "p": [
-    358,
-    313
+    358.34,
+    312.81
    ],
    "d": "The Olsha drops like a bride's veil here. In a hard winter the veil freezes and boys climb it."
   },
@@ -452,8 +452,8 @@
    "n": "Stavna Bridge",
    "k": "bridge",
    "p": [
-    388,
-    349
+    387.95,
+    349.14
    ],
    "d": "One cart wide. Two lords once met in the middle, and neither would back up."
   },
@@ -566,6 +566,10 @@
   [
    "Stavna Bridge",
    "Seven Candles"
+  ],
+  [
+   "Stavna Bridge",
+   "Brodna"
   ]
  ]
 }

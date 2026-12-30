@@ -220,8 +220,8 @@
      240
     ],
     [
-     748,
-     248
+     745.23,
+     246.29
     ]
    ],
    "d": "The capital's river, and its road to the sea by way of the Strela. Its embankments were built by the Draw."
@@ -298,6 +298,10 @@
     [
      703,
      257
+    ],
+    [
+     703.05,
+     258.74
     ]
    ],
    "d": "Rises in the Kingswall and wanders east through barley to the Strela. It floods each spring, politely, and leaves good soil."
@@ -326,8 +330,8 @@
      268
     ],
     [
-     723,
-     254
+     722.99,
+     254.04
     ]
    ],
    "d": "The name means boundary. It has been the edge of an estate, a province and a language, and has not moved."
@@ -362,6 +366,10 @@
     [
      834,
      285
+    ],
+    [
+     835.35,
+     284.98
     ]
    ],
    "d": "The East March's own river, out of the hills to the eastern sea. Its Veyrish bridges are older than its roads."
@@ -392,6 +400,10 @@
     [
      790,
      204
+    ],
+    [
+     791.37,
+     202.76
     ]
    ],
    "d": "Meltwater river of the north-east. In June it is half a mile wide. By August children walk over it."
@@ -422,6 +434,10 @@
     [
      429,
      184
+    ],
+    [
+     430.22,
+     183.8
     ]
    ],
    "d": "Slow and black, out of the Komarna bogs into Lake Belo. The first river to freeze and the last to admit it is spring."
@@ -582,8 +598,8 @@
      299
     ],
     [
-     273,
-     293
+     274.25,
+     294.87
     ]
    ],
    "d": "Comes off the Kingswall past the tin diggings. Trout avoid it below Olovets and so should you."
@@ -768,8 +784,8 @@
    "n": "Parna Falls",
    "k": "waterfall",
    "p": [
-    435,
-    146
+    432.75,
+    146.89
    ],
    "d": "The Belka drops off the forest shelf here and steams in the frost. It can be seen a day away."
   },
@@ -813,8 +829,8 @@
    "n": "Strela Bridge",
    "k": "bridge",
    "p": [
-    725,
-    253.8
+    725.55,
+    253.52
    ],
    "d": "The third bridge on this spot. The two before it were named after kings."
   },

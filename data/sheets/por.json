@@ -129,6 +129,10 @@
     [
      428,
      658
+    ],
+    [
+     428.6,
+     658.68
     ]
    ],
    "d": "Falls from the pass country to the sea beside the capital. The pass road keeps it company most of the way."
@@ -153,8 +157,8 @@
      631
     ],
     [
-     422,
-     635
+     421.53,
+     634.88
     ]
    ],
    "d": "Runs orange from the iron hills. Shirts washed in it are sold as a local fashion."
@@ -183,8 +187,8 @@
      565
     ],
     [
-     389,
-     564
+     388.86,
+     563.66
     ]
    ],
    "d": "Snowmelt from under the ice, cold enough to stop a pilgrim swearing. It joins the Wethern below the bridge."
@@ -213,8 +217,8 @@
      577
     ],
     [
-     363,
-     575
+     362.8,
+     574.63
     ]
    ],
    "d": "Runs from the first snowmelt until about midsummer. Farmers downstream plan weddings around it."
@@ -239,8 +243,8 @@
      530
     ],
     [
-     362,
-     526.5
+     361.99,
+     526.39
     ]
    ],
    "d": "A small trout stream with an Ordanic name. It carries the northern grasslands' water to the Orrin."
@@ -333,8 +337,8 @@
    "n": "Wethern Tollbridge",
    "k": "bridge",
    "p": [
-    395,
-    561
+    395.09,
+    561.7
    ],
    "d": "Charges by the foot, the hoof and the wheel."
   },

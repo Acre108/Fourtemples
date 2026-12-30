@@ -455,8 +455,8 @@
    "n": "Bridge of Eleven Bows",
    "k": "bridge",
    "p": [
-    810,
-    418
+    809.97,
+    417.74
    ],
    "d": "Eleven arches, one for each grade of bow. Courtiers cross it practising."
   },
@@ -610,6 +610,14 @@
   [
    "Bazharene",
    "Nerisavane"
+  ],
+  [
+   "Saffrane",
+   "Bridge of Eleven Bows"
+  ],
+  [
+   "Bridge of Eleven Bows",
+   "Serapharan"
   ]
  ]
 }

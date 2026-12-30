@@ -212,6 +212,10 @@
     [
      427,
      759
+    ],
+    [
+     427,
+     757.5
     ]
    ],
    "d": "A short river to the Sunken Sea, lined with schools and orchards."
@@ -242,6 +246,10 @@
     [
      378,
      878
+    ],
+    [
+     378.17,
+     878.82
     ]
    ],
    "d": "Carries logs from the Sungrove to the southern ocean."
@@ -294,6 +302,10 @@
     [
      676,
      866
+    ],
+    [
+     677.29,
+     866.57
     ]
    ],
    "d": "A stream too hot to drink at its source and just right for bathing at its mouth."
@@ -465,8 +477,8 @@
    "n": "Procession Bridge",
    "k": "bridge",
    "p": [
-    466,
-    834
+    465.53,
+    833.32
    ],
    "d": "Seven arches over the Blessing, wide enough for the Sovereign's whole household."
   },
@@ -619,6 +631,14 @@
   [
    "Eastclaim",
    "Kettleside"
+  ],
+  [
+   "Tithebarn",
+   "Procession Bridge"
+  ],
+  [
+   "Procession Bridge",
+   "Southern Temple"
   ]
  ]
 }

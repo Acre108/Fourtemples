@@ -180,6 +180,10 @@
     [
      411,
      723
+    ],
+    [
+     411.96,
+     722.7
     ]
    ],
    "d": "Velmont's own river, from the downs past the capital to the Sunken Sea. It runs white after rain on the chalk."
@@ -238,8 +242,8 @@
      666
     ],
     [
-     210,
-     669
+     210.13,
+     668.98
     ]
    ],
    "d": "The river of the wheat valley. It turns nineteen mills before it reaches the Wethern."
@@ -264,8 +268,8 @@
      624
     ],
     [
-     298,
-     614
+     298.06,
+     613.67
     ]
    ],
    "d": "Runs north off the downs through the dairies. By Wheyford it is slightly cloudy, and trout grow fat in it."
@@ -290,8 +294,8 @@
      618
     ],
     [
-     323,
-     612
+     322.97,
+     611.96
     ]
    ],
    "d": "A stream of the dry east, empty for much of the year."
@@ -322,6 +326,10 @@
     [
      200,
      721
+    ],
+    [
+     199.4,
+     721.17
     ]
    ],
    "d": "Brown with oak leaves from end to end. It floats timber down to Hog Landing."
@@ -356,6 +364,10 @@
     [
      389,
      762
+    ],
+    [
+     389.47,
+     762.47
     ]
    ],
    "d": "The only lasting river in the dry south. It thins to a trickle each summer but has never quite failed."
@@ -404,6 +416,10 @@
     [
      351,
      790
+    ],
+    [
+     351.95,
+     791.36
     ]
    ],
    "d": "Runs red from the iron ground. Pilgrims once washed in it and came out looking worse."
@@ -505,8 +521,8 @@
    "n": "Droveway Bridge",
    "k": "bridge",
    "p": [
-    233,
-    629
+    232.44,
+    628.27
    ],
    "d": "Carries the Carrick road over the Wethern. Cattle are driven across it to market."
   },
@@ -541,8 +557,8 @@
    "n": "Ladle Falls",
    "k": "waterfall",
    "p": [
-    238,
-    743
+    238.24,
+    743.2
    ],
    "d": "Ladle Beck drops off the highland in a long curved spout. Ships in the Strip Water fill barrels nearby."
   },

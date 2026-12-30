@@ -192,8 +192,8 @@
      625
     ],
     [
-     673,
-     620
+     673.51,
+     619.56
     ]
    ],
    "d": "The one steady stream on the dry side of the northern Shieldback. Shepherds follow it down to the Tarsin each autumn."
@@ -216,6 +216,10 @@
     [
      704,
      626
+    ],
+    [
+     704.56,
+     628.19
     ]
    ],
    "d": "A short stream with old Darethi measuring posts along it. The name means counted."
@@ -244,8 +248,8 @@
      650
     ],
     [
-     801,
-     662
+     800.88,
+     661.79
     ]
    ],
    "d": "Waters the northern pastures. Its banks are pink with wild pomegranate in spring, and the horses are kept off it."
@@ -458,8 +462,8 @@
      809
     ],
     [
-     614,
-     813
+     614.41,
+     812.84
     ]
    ],
    "d": "A thin stream to the Tamber. Serevani farmers named it for the season when it begins to run."
@@ -592,8 +596,8 @@
    "n": "The Crownless Bridge",
    "k": "bridge",
    "p": [
-    768,
-    648
+    770.73,
+    649.37
    ],
    "d": "Carries the Oriel road over the Tarsin. The twelve bronze emperors on its piers were sold the year the crown ran short."
   },
@@ -646,8 +650,8 @@
    "n": "Bahareh Falls",
    "k": "waterfall",
    "p": [
-    677,
-    768
+    676.89,
+    767.68
    ],
    "d": "Spectacular in spring and dry by summer. The name means spring."
   },

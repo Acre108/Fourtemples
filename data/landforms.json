@@ -40,7 +40,7 @@
   {"n":"First Step Lake","k":"water","p":[586,505],"d":"Meltwater lake below the glacier, and source of the Selath."},
   {"n":"The Mirror","k":"water","p":[411,552],"d":"Meltwater lake below the glacier, and source of the Wethern."},
   {"n":"The Cold Reach","k":"sea","p":[134,455],"d":"The channel between the western isles and Ordan."},
-  {"n":"The Strip Water","k":"sea","p":[232,768],"d":"The channel between the contested strip and the mainland."},
+  {"n":"The Narrows","w":1,"k":"sea","p":[347,821],"d":"The strait between Saltgate and Aurenne, 14 km wide at its tightest. Ships from the Sunken Sea pay Saltgate's toll here."},{"n":"The Strip Water","k":"sea","p":[232,768],"d":"The channel between the contested strip and the mainland."},
   {"n":"The Kingswall","w":1,"k":"range","p":[572,238],"d":"The great northern range, from the Iron river to Ashpeak."},
   {"n":"The Shieldback","w":1,"k":"range","p":[618,712],"d":"The range between Brannoch and Qareth. It takes the rain, which is why Qareth is dry."},
   {"n":"The Amber Hills","k":"range","p":[790,331],"d":"Hills across northern Saffrane."},

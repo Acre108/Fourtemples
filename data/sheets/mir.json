@@ -318,8 +318,8 @@
    "n": "Elver Bridge",
    "k": "bridge",
    "p": [
-    864,
-    712
+    863.96,
+    711.6
    ],
    "d": "The only bridge in Mirevale never pulled up at night."
   },
@@ -414,6 +414,10 @@
   [
    "Smokehythe",
    "Ropewick"
+  ],
+  [
+   "Elver Bridge",
+   "Mirevale"
   ]
  ]
 }

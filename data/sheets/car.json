@@ -22,8 +22,8 @@
    "n": "Ashford",
    "k": "town",
    "p": [
-    311,
-    610
+    299.1,
+    612.9
    ],
    "d": "Old seat of House Ashby on the Wethern. Locals still give directions from where the throne used to be."
   },
@@ -40,8 +40,8 @@
    "n": "Hollinford",
    "k": "town",
    "p": [
-    202,
-    558
+    204.07,
+    553.71
    ],
    "d": "The Orrin crossing on the road to Garrow. Its inns are full of levies going north."
   },
@@ -217,6 +217,10 @@
     [
      243,
      559
+    ],
+    [
+     243.29,
+     557.46
     ]
    ],
    "d": "Falls from the Levy Hills to the Orrin. Hill lads follow it down to join the army."
@@ -241,8 +245,8 @@
      614
     ],
     [
-     235,
-     625
+     235.9,
+     623.01
     ]
    ],
    "d": "Drains the Countfields into the Wethern. Not to be drunk from in fair week."
@@ -434,8 +438,8 @@
    "n": "Musterburn Force",
    "k": "waterfall",
    "p": [
-    271,
-    579
+    270.74,
+    579.44
    ],
    "d": "Three drops on the Musterburn, with a steep path beside them."
   },

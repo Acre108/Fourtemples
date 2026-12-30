@@ -140,8 +140,8 @@
    "n": "Lissenford",
    "k": "town",
    "p": [
-    223,
-    549
+    226.74,
+    548.33
    ],
    "d": "Timber town where the Lissen meets the Orrin. Log rafts are broken up here and sold to Carrick."
   }
@@ -269,8 +269,8 @@
      454
     ],
     [
-     233,
-     452
+     233.35,
+     452.08
     ]
    ],
    "d": "Rises clear from the chalk and waters the capital, where it stops being clear."
@@ -299,8 +299,8 @@
      419
     ],
     [
-     283,
-     416
+     282.78,
+     415.59
     ]
    ],
    "d": "Carries red mine water down to the Hallen. Horses refuse it and miners say it builds character."
@@ -329,8 +329,8 @@
      510
     ],
     [
-     319,
-     516
+     319.1,
+     515.4
     ]
    ],
    "d": "A slow, pale river from the downs to the Orrin. It leaves its best soil on other people's fields."
@@ -365,6 +365,10 @@
     [
      334,
      519
+    ],
+    [
+     333.07,
+     520.42
     ]
    ],
    "d": "Follows a belt of holly and oak down the eastern border country."
@@ -395,6 +399,10 @@
     [
      228,
      557
+    ],
+    [
+     228.53,
+     558.69
     ]
    ],
    "d": "Floats timber from the Lampfells to the Orrin when the spring water is high."
@@ -545,8 +553,8 @@
    "n": "Antler Falls",
    "k": "waterfall",
    "p": [
-    205,
-    412
+    205.23,
+    412.35
    ],
    "d": "The Corrow splits round a rock here and falls in two branching streams."
   },

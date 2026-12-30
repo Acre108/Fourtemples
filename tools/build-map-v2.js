@@ -81,6 +81,10 @@ const rivers=[
  wig([[640,281],[655,268],[680,262],[710,255],[740,250],[770,238],[800,229],[807,227]]),
  wig([[345,281],[320,284],[290,293],[256,297],[210,290],[168,285],[162,285]]),
  wig([[641,766],[630,774],[617,785],[604.6,792.7]],1),wig([[485,611],[482,640],[482,670]]),wig([[742,399],[735,408],[726,417.5]],1)];
+// Close small gaps: a river that starts or ends within 3 units of a lake or the sea is carried just into the water.
+{const edge=p=>{let b=[1e9];for(const r of land.flat())for(let i=1;i<r.length;i++){const a=r[i-1],c=r[i],x=c[0]-a[0],y=c[1]-a[1],n=x*x+y*y,t=n?Math.max(0,Math.min(1,((p[0]-a[0])*x+(p[1]-a[1])*y)/n)):0,q=[a[0]+x*t,a[1]+y*t],d=Math.hypot(p[0]-q[0],p[1]-q[1]);if(d<b[0])b=[d,q]}return b};
+const into=p=>{if(!inMP(p,land))return null;const[d,q]=edge(p);if(d>3)return null;const u=d||1;return d<.01?null:[q[0]+(q[0]-p[0])/u*.5,q[1]+(q[1]-p[1])/u*.5]};
+for(const r of rivers){const a=into(r[0]);if(a)r.unshift(a);const z=into(r.at(-1));if(z)r.push(z)}}
 // ---- 5. Mountain symbols: ridges, not scatter
 let mtn=G.mtn.filter(m=>Math.hypot(m[0]-500,m[1]-500)>138||0).map(m=>[...warp(m),m[2]]);
 for(const a of SPUR){let t=a+(rnd()-.5)*6;const R=RT[Math.floor((a+180)*2)%720];for(let r=44+rnd()*10;r<R-2;r+=13.5){t+=(rnd()-.5)*5;const q=t*Math.PI/180,p=[500+r*Math.cos(q),500+r*Math.sin(q)];if(!mtn.some(m=>Math.hypot(m[0]-p[0],m[1]-p[1])<10))mtn.push([...p,1.55-r/190])}}
@@ -103,8 +107,8 @@ const bioAt=p=>{for(let i=bio.length-1;i>=0;i--)if(inMP(p,bio[i]))return i;retur
 const mix=(o,n,min)=>Object.entries(o).map(([a,b])=>[a,Math.round(b/n*100)]).filter(a=>a[1]>=min).sort((a,b)=>b[1]-a[1]);
 G.bmix={};G.tmix={};G.box={};for(const i in k){const q=k[i].flatMap(p=>p[0]),b=[Math.min(...q.map(p=>p[0])),Math.min(...q.map(p=>p[1])),Math.max(...q.map(p=>p[0])),Math.max(...q.map(p=>p[1]))];G.box[i]=b.map(f1);const B={},T={};let n=0;for(let x=b[0]+1;x<b[2];x+=3)for(let y=b[1]+1;y<b[3];y+=3)if(inMP([x,y],k[i])){n++;const c=bioAt([x,y]);if(c>=0)B[c]=(B[c]||0)+1;const t=tbl([x,y]);T[t]=(T[t]||0)+1}G.bmix[i]=mix(B,n,8).map(a=>[+a[0],a[1]]);G.tmix[i]=mix(T,n,5)}
 G.land=toD(land);G.k=Object.fromEntries(Object.entries(k).map(([a,b])=>[a,toD(b)]));G.bio=bio.map(toD);G.hills=toD(hills);G.fens=toD(bio[9]);G.rivers=rivers.map(lineD);G.mtn=mtn;
-G.names=LF.labels;G.rn=LF.rivers;G.volc=LF.volcanoes;G.seas={...G.seas,'The Outer Cold':[172,852]};
-const CAPS={hal:[500,524],ori:[812,521],qar:[757,762],por:[427,652]};
+G.names=LF.labels;G.rn=LF.rivers;G.volc=LF.volcanoes;G.seas={...G.seas,'The Outer Cold':[172,852]};delete G.seas['The Narrows'];// labelled at the toll strait, in landforms.json
+const CAPS={hal:[500,524],ori:G.temples.e,qar:[757,762],por:[427,652]};
 const caps=K.map(q=>{const p=PRV.find(p=>p[0]==q.id&&p[5]);return[q.id,q.n,CAPS[q.id]||[p[3],p[4]]]});
 const RD=JSON.parse(fs.readFileSync(root+'/data/routes.json')),plan=require('./journey.js');const NET={...require('./routes.js')(land,bio,k,caps,RD),speeds:RD.speeds,terrain:RD.terrain,tolls:RD.tolls,hazards:RD.hazards};
 const rocks=Object.values(RD.hazards).flatMap(z=>z.rocks);for(const p of rocks)if(inMP(p,land))throw Error('rock on land '+p);
@@ -133,7 +137,7 @@ sub('${NPCR.map(([id,c,h])','<g id="npc">${NPCR.map(([id,c,h])');sub("pointer-ev
 
 sub("Unclaimed islands: poor land with a little fishing.","Unclaimed. A cold current off the Ice Wall brings ice, fog and storms, and few captains risk the crossing. Poor land with a little fishing.");
 const extra={'The contested strip':{p:[163,737],k:'dis',s:'Held by Carrick and Aurenne',d:'Carrick holds the north and Aurenne the middle and south. Each claims the whole strip. This is the line between them.'},
- 'Cinder Ford':{p:[243.3,360.8],k:'site',s:'Battlefield, last summer',d:'Where the coalition broke and the last Mage King died, on the upper Iron river. Proposed location.'},
+ 'Cinder Ford':{p:[243.3,360.8],k:'site',s:'Battlefield, last summer',d:'Where the coalition broke and the last Mage King died, on the upper Iron river.'},
  'The Northern Pass':{p:[508,250],k:'pass',s:'Pass through the northern range',d:'The main road between Avastria and Kessmark. Working name.'},
  'The Holt Pass':{p:[348,294],k:'pass',s:'Pass through the northern range',d:'The lesser western crossing, from Avastria into Holt of Varn. Working name.'},
  'The Pilgrim Pass':{p:[441,578],k:'pass',s:'Pass into the Custodians’ mountains',d:'The road from Porthaven up to Hallowmere, held by the Warden of the Pass. Working name.'},
@@ -155,8 +159,8 @@ cut('<ul class="notes">','</section>',`<ul class="notes">
 <li>Hallowmere’s round heart is no accident: the Fifth Temple shaped it. Its outer edge follows spurs and river valleys.</li>
 <li>The outer sea is cold, stormy and thick with ice. Every realm can keep ships, but most fight on land and few sail far out. That is why the western isles belong to nobody.</li>
 <li>The strip west of Saltgate is contested. Carrick holds the north, and Aurenne the middle and south.</li>
-<li>Capitals are marked at provisional sites. Qareth’s now stands on its harbour and Oriel’s around the Eastern Temple.</li>
-<li>Sea, range and pass names are working names, and so are most kingdom and house names outside Avastria. Cinder Ford’s position is proposed.</li>
+<li>Oriel’s capital stands around the Eastern Temple. The other capitals are marked at provisional sites, with Qareth’s on its harbour.</li>
+<li>Sea, range and pass names are working names, and so are most kingdom and house names outside Avastria.</li>
 <li>The map tables are four equal wedges around a round Centre table. Kingdoms keep their own borders, so some reach onto two tables.</li>
 <li>The Fell Commune, Ashpeak and Saltgate are placeholder names for unplayed realms. Ironford is occupied, and a facilitator runs it.</li>
 <li>The four cardinal temples sit exactly on the compass points, each the same distance from the Fifth Temple.</li>
@@ -199,6 +203,8 @@ sub("lay.prov||view=='res'?'':'none';","lay.prov||view=='res'||view=='lang'?'':'
 sub('<g id="riv"','<g id="kb" fill="none" stroke-linejoin="round" pointer-events="none">${Object.values(G.k).map(d=>`<path d="${d}" class="nss" stroke="#06191b" stroke-width="3.6"/>`).join(\'\')}${Object.values(G.k).map(d=>`<path d="${d}" class="nss" stroke="#fff" stroke-width="1.3"/>`).join(\'\')}</g><g id="riv"');
 sub("const RTXT=r=>","const RTXT=r=>view=='lang'?LTX(PRV.find(p=>p[6]===r)):");
 sub(" else if(view=='table')h+="," else if(view=='lang')h+=`<ul>${Object.values(LG).map(l=>`<li title=\"${esc(l.about)}\"><i style=\"background:${l.colour}\"></i><b>${l.name}</b></li>`).join('')}<li>Stripes show a minority language. White lines are kingdom borders.</li></ul>`;\n else if(view=='table')h+=");
+// a capital that shares its point with a temple is drawn beside the temple symbol
+sub("for(const[t,o]of Object.entries(CITY)){const a=P(o.p);","for(const[t,o]of Object.entries(CITY)){const a=P(o.p);if(o.k=='cap'&&Object.values(G.temples).some(q=>q[0]==o.p[0]&&q[1]==o.p[1]))a[0]-=R+9;");
 sub("<h3>Ruling house</h3>","<h3>Languages</h3><ul>${PRV.filter(p=>p[0]==id).sort((a,b)=>b[5]-a[5]).map(p=>`<li>${esc(p[1])}<small>${LTX(p)}</small></li>`).join('')}</ul><h3>Ruling house</h3>");
 if(ATLAS)sub("<h3>Languages</h3><ul>${PRV.filter","${ATL.includes(id)?`<p><a href=\""+ATLAS+"#${id}\">Open the country sheet</a></p>`:''}<h3>Languages</h3><ul>${PRV.filter");
 if(ATLAS){const m=h.match(/<a [^>]*>Southern playtest map[^<]*<\/a>/);if(!m)throw Error("no playtest link");sub(m[0],m[0]+' <a href="'+ATLAS+'" target="_blank" rel="noopener" style="align-self:center;margin-left:12px">Country atlas ↗</a>')}
