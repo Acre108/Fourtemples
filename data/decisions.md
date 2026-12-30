@@ -67,4 +67,4 @@ Rulings by the project owner. These outrank every other source.
 
 ## Open
 
-- Who holds the strip of land on the Emberneck between the drawn borders of Aurenne and Qareth, about 21 km wide and 17 km deep.
+- Who holds the strip of land on the Emberneck between the drawn borders of Aurenne and Qareth, about 400 sq km.

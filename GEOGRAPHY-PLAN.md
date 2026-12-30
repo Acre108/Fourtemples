@@ -190,7 +190,7 @@ Then take the river mouths (6C), the northern valleys and mountain approaches (6
 
 **Done, 30 December 2026.** Coastline, borders, provinces, yields, rivers and all 18 trade itineraries are the same as in Stage 5B. What was measured and decided:
 
-- **Emberneck.** 21.3 km from sea to sea at (673.7,847.5), height about 9. It is now an isthmus on both sheets, and the width, height and lack of any other land route are checked. A strip about 17 km deep on the neck belongs to neither realm. It is a gap left by the drawn borders, reported here and not changed.
+- **Emberneck.** 21.3 km from sea to sea at (673.7,847.5), height about 9. It is now an isthmus on both sheets, and the width, height and lack of any other land route are checked. About 400 sq km on the neck belongs to neither realm. It is a gap left by the drawn borders, reported here and not changed.
 - **Ship sizes.** Small, ordinary and large. Only small ships cross the Zarrine Bar, waiting a day for the tide, or ten days for calm weather in winter. Large ships cannot use Pilotsgate, Skerrow or the two landings on the contested strip. The planner uses an ordinary ship unless told otherwise.
 
   | Swordhaven to Qareth | Spring to autumn | Winter |
