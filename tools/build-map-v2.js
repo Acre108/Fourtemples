@@ -61,6 +61,10 @@ const nz=(x,y)=>[1.5*Math.sin(x/5.1+y/8.3)+1.2*Math.sin(y/3.7-x/9.1+2),1.5*Math.
 const rough=mp=>mp.length?clean(mapMP(mp,p=>{const r=Math.hypot(p[0]-500,p[1]-500);if(r<72)return p;const n=nz(...p);return[p[0]+n[0],p[1]+n[1]]},3.5),3):mp;
 for(const i in LF.terrain){bio[+i]=[];G.bn[+i]=LF.terrain[i]}
 for(const[i,l,w,only]of LF.paint)paint(i,w?buf(l,w,.3):poly(l),only);
+// snowline and salt marsh; the random sequence is put back afterwards, so nothing else on the map shifts
+{const keep=seed,arc=([a,b,r,s])=>{const q=[],n=24;for(let i=0;i<=n;i++){const t=(a+(b-a)*i/n)*Math.PI/180;q.push([500+(s-3*Math.abs(i-n/2)/n*2+2*Math.sin(i*1.7))*Math.cos(t),500+(s-3*Math.abs(i-n/2)/n*2+2*Math.sin(i*1.7))*Math.sin(t)])}for(let i=n;i>=0;i--){const t=(a+(b-a)*i/n)*Math.PI/180;q.push([500+r*Math.cos(t),500+r*Math.sin(t)])}return poly(q)};paint(8,arc(LF.snowline.west),7);paint(7,arc(LF.snowline.east),8);
+ const w=LF.saltmarsh.width,fen=bio[9],near=p=>[0,1,2,3,4,5,6,7].some(a=>inMP([p[0]+2.5*Math.cos(a*.7854),p[1]+2.5*Math.sin(a*.7854)],fen)),runs=[];for(const pg of land)for(const r of pg){if(rA(r)<700&&!r.some(near))continue;let run=[];for(const p of dens(r,4)){if(near(p)&&!LF.saltmarsh.fresh.some(f=>Math.hypot(p[0]-f[0],p[1]-f[1])<f[2]))run.push(p);else{if(run.length>1)runs.push(run);run=[]}}if(run.length>1)runs.push(run)}
+ for(const r of runs)paint(15,buf(r,w,.3),9);seed=keep}
 for(const v of LF.volcanoes)if(v.size&&!inMP(v.p,land))throw Error('volcano at sea '+v.n);
 bio=bio.map(rough);const hills=clean(pc.union(bio[7],bio[8]),6);
 // ---- 4. Rivers (all listed source to mouth unless noted)
@@ -81,6 +85,8 @@ const rivers=[
  wig([[640,281],[655,268],[680,262],[710,255],[740,250],[770,238],[800,229],[807,227]]),
  wig([[345,281],[320,284],[290,293],[256,297],[210,290],[168,285],[162,285]]),
  wig([[641,766],[630,774],[617,785],[604.6,792.7]],1),wig([[485,611],[482,640],[482,670]]),wig([[742,399],[735,408],[726,417.5]],1)];
+// the Tarsin keeps a strip of country green all the way through the scrub
+{const keep=seed;paint(GR,clean(buf(rivers[7].filter(p=>p[0]>655&&p[0]<815).filter((p,i,a)=>!i||Math.hypot(p[0]-a[i-1][0],p[1]-a[i-1][1])>.5),4.2,.3),3),6);seed=keep}
 // Close small gaps: a river that starts or ends within 3 units of a lake or the sea is carried just into the water.
 {const edge=p=>{let b=[1e9];for(const r of land.flat())for(let i=1;i<r.length;i++){const a=r[i-1],c=r[i],x=c[0]-a[0],y=c[1]-a[1],n=x*x+y*y,t=n?Math.max(0,Math.min(1,((p[0]-a[0])*x+(p[1]-a[1])*y)/n)):0,q=[a[0]+x*t,a[1]+y*t],d=Math.hypot(p[0]-q[0],p[1]-q[1]);if(d<b[0])b=[d,q]}return b};
 const into=p=>{if(!inMP(p,land))return null;const[d,q]=edge(p);if(d>3)return null;const u=d||1;return d<.01?null:[q[0]+(q[0]-p[0])/u*.5,q[1]+(q[1]-p[1])/u*.5]};
@@ -106,7 +112,7 @@ K.find(q=>q.id=='car').note+=' Holds the northern end of the contested strip.';K
 const bioAt=p=>{for(let i=bio.length-1;i>=0;i--)if(inMP(p,bio[i]))return i;return-1},tbl=p=>{const x=p[0]-500,y=p[1]-500;if(Math.hypot(x,y)<150)return'Centre';return Math.abs(y)>Math.abs(x)?(y<0?'North':'South'):(x>0?'East':'West')};
 const mix=(o,n,min)=>Object.entries(o).map(([a,b])=>[a,Math.round(b/n*100)]).filter(a=>a[1]>=min).sort((a,b)=>b[1]-a[1]);
 G.bmix={};G.tmix={};G.box={};for(const i in k){const q=k[i].flatMap(p=>p[0]),b=[Math.min(...q.map(p=>p[0])),Math.min(...q.map(p=>p[1])),Math.max(...q.map(p=>p[0])),Math.max(...q.map(p=>p[1]))];G.box[i]=b.map(f1);const B={},T={};let n=0;for(let x=b[0]+1;x<b[2];x+=3)for(let y=b[1]+1;y<b[3];y+=3)if(inMP([x,y],k[i])){n++;const c=bioAt([x,y]);if(c>=0)B[c]=(B[c]||0)+1;const t=tbl([x,y]);T[t]=(T[t]||0)+1}G.bmix[i]=mix(B,n,8).map(a=>[+a[0],a[1]]);G.tmix[i]=mix(T,n,5)}
-G.land=toD(land);G.k=Object.fromEntries(Object.entries(k).map(([a,b])=>[a,toD(b)]));G.bio=bio.map(toD);G.hills=toD(hills);G.fens=toD(bio[9]);G.rivers=rivers.map(lineD);G.mtn=mtn;
+G.land=toD(land);G.k=Object.fromEntries(Object.entries(k).map(([a,b])=>[a,toD(b)]));G.bio=bio.map(toD);G.hills=toD(hills);G.fens=toD(pc.union(bio[9],bio[15]));G.rivers=rivers.map(lineD);G.mtn=mtn;
 const CN=JSON.parse(fs.readFileSync(root+'/data/coasts.json'));G.names=[...LF.labels,...[...CN.shoals,...CN.currents,...CN.shores,...CN.places].filter(c=>c.n).map(c=>({n:c.n,c:1,k:'sea',p:c.p,d:c.d}))];G.rn=LF.rivers;G.volc=LF.volcanoes;G.seas={...G.seas,'The Outer Cold':[172,852]};delete G.seas['The Narrows'];// labelled at the toll strait, in landforms.json
 const CAPS={hal:[500,524],ori:G.temples.e,qar:[757,762],por:[427,652]};
 const caps=K.map(q=>{const p=PRV.find(p=>p[0]==q.id&&p[5]);return[q.id,q.n,CAPS[q.id]||[p[3],p[4]]]});
@@ -130,7 +136,7 @@ NET.trade=RD.trade.map(t=>{const j=plan(NET,t.path[0],t.path.at(-1),{mode:'wagon
 const SH={};for(const f of fs.readdirSync(root+'/data/sheets').filter(f=>f.endsWith('.json'))){try{const s=JSON.parse(fs.readFileSync(root+'/data/sheets/'+f));SH[s.id]=s}catch(e){}}
 for(const s of Object.values(SH))for(const[i,o]of Object.entries(s.ports||{}))if(NET.places[i]){NET.places[i].name=o.n;NET.places[i].d=o.d}
 const ATLAS=LF.atlas||'';
-const RL=require('./relief.js')(require('./elevation.js')());
+const EM=require('./elevation.js')(),RL=require('./relief.js')(EM),CM=require('./climate.js')(EM),RP=require('./climateart.js')(EM,CM),CK=JSON.parse(fs.readFileSync(root+'/data/climate.json','utf8'));
 // ---- 8. Page
 let h=fs.readFileSync(root+'/sources/world-map-original.html','utf8');
 const sub=(a,b)=>{const n=h.split(a).length-1;if(n!==1)throw Error(n+' matches: '+a.slice(0,80));h=h.replace(a,()=>b)};
@@ -161,7 +167,7 @@ for(const p of Object.values(NET.places))if(p.k=='port')extra[p.name]={p:p.p,k:'
 for(const v of LF.volcanoes)extra[v.n]={p:v.p,k:'volc',s:'Volcano',d:v.d};
 sub("const NPCK=","Object.assign(CITY,"+JSON.stringify(extra)+");\nconst NPCK=");
 sub(`<rect x="-5.5" y="-5.5" width="11" height="11" transform="rotate(45)" fill="#f3f5e9" stroke="#06191b" stroke-width="2"/></g>\`;const w`,`\${GL[CITY[t].k||'city']}</g>\`;if(CITY[t].k=='cap'||(CITY[t].k&&z<1.6))continue;const w`);
-sub("'#78a89a'];","'#78a89a','#e6c98c','#5e4444','#c9eef7','#f7f1e2','#7f8f4c'];");
+sub("'#78a89a'];","'#78a89a','#e6c98c','#5e4444','#c9eef7','#f7f1e2','#7f8f4c','#b9a98c'];");
 sub('const TABLES=',`const GL={city:'<rect x="-5.5" y="-5.5" width="11" height="11" transform="rotate(45)" fill="#f3f5e9" stroke="#06191b" stroke-width="2"/>',cap:'<path d="M0,-8L2.2,-2.8L7.8,-2.5L3.5,1.1L4.9,6.6L0,3.5L-4.9,6.6L-3.5,1.1L-7.8,-2.5L-2.2,-2.8Z" fill="#f4e27a" stroke="#06191b" stroke-width="1.8" stroke-linejoin="round"/>',pass:'<path d="M-6,-6Q0,0 -6,6M6,-6Q0,0 6,6" fill="none" stroke="#06191b" stroke-width="5" stroke-linecap="round"/><path d="M-6,-6Q0,0 -6,6M6,-6Q0,0 6,6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>',port:'<circle r="4.6" fill="#7fd0dc" stroke="#06191b" stroke-width="2"/>',dis:'<circle r="6.5" fill="#f3f5e9" stroke="#06191b" stroke-width="2"/><path d="M0,-3.6V.8M0,3V3.4" stroke="#b3203f" stroke-width="2.4" stroke-linecap="round"/>',volc:'<path d="M-8,6L-2.4,-4.5H2.4L8,6Z" fill="#7a3d35" stroke="#06191b" stroke-width="1.8" stroke-linejoin="round"/><path d="M-2.4,-4.5H2.4L1,-1L-.6,-2.6Z" fill="#ff8a4a"/>',site:'<path d="M-6,-6L6,6M6,-6L-6,6" stroke="#06191b" stroke-width="6" stroke-linecap="round"/><path d="M-6,-6L6,6M6,-6L-6,6" stroke="#ff9d7a" stroke-width="2.8" stroke-linecap="round"/>'};
 const TABLES=`);
 sub("City</li><li><i style=\"background:repeating-linear-gradient(-45deg",["cap","pass","site","dis","port","volc"].map((g,i)=>(i?'':'City</li>')+`<li><svg width="18" height="18" viewBox="-9 -9 18 18">\${GL.${g}}</svg>${['Capital','Pass','Battlefield','Disputed line','Harbour (zoom in)','Volcano'][i]}</li>`).join('')+`<li><i style="background:repeating-linear-gradient(-45deg`);
@@ -214,19 +220,22 @@ sub(".s{fill:",".s{paint-order:stroke;stroke:#06191bcc;stroke-width:3px;stroke-l
 const pats=[...new Set(PRV.filter(p=>p[7]&&p[7][1]).map(p=>p[7].join('-')))].map(q=>{const[a,b]=q.split('-');return`<pattern id="lg-${q}" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="${LG.languages[a].colour}"/><rect width="2.8" height="9" fill="${LG.languages[b].colour}"/></pattern>`}).join('');
 sub('<pattern id="occ"',pats+'<pattern id="occ"');
 sub(" res:{n:'Resources'"," elev:{n:'Elevation',c:()=>'transparent'},\n res:{n:'Resources'");
+sub(" elev:{n:'Elevation'"," rain:{n:'Rainfall',c:()=>'transparent'},\n elev:{n:'Elevation'");
 sub(" mage:{n:'Mage rulers'"," lang:{n:'Languages',c:()=>'#2f4442'},\n mage:{n:'Mage rulers'");
 sub("const VIEWS={","const LG="+JSON.stringify(LG.languages)+",LTX=p=>p&&p[7]?`Mostly ${LG[p[7][0]].name}${p[7][1]?', with '+LG[p[7][1]].name+' as the minority language':''}.`:'No settled language.';\nconst VIEWS={");
 sub("e.style.fill=view=='res'?","e.style.fill=view=='lang'?(l=>!l?'':l[1]?`url(#lg-${l.join('-')})`:LG[l[0]].colour)(PRV[+e.dataset.pv][7]):view=='res'?");
 sub("lay.prov||view=='res'?'':'none';","lay.prov||view=='res'||view=='lang'?'':'none';$('#kb').style.display=view=='lang'?'':'none';");
 sub('<g id="riv"','<g id="kb" fill="none" stroke-linejoin="round" pointer-events="none">${Object.values(G.k).map(d=>`<path d="${d}" class="nss" stroke="#06191b" stroke-width="3.6"/>`).join(\'\')}${Object.values(G.k).map(d=>`<path d="${d}" class="nss" stroke="#fff" stroke-width="1.3"/>`).join(\'\')}</g><g id="riv"');
+sub('const RTXT=r=>','const CLT='+JSON.stringify(PRV.map(p=>RP.prov(p[2])))+';\nconst RTXT=r=>');
 sub('const RTXT=r=>','const ELT='+JSON.stringify(PRV.map(p=>RL.prov(p[2])))+';\nconst RTXT=r=>');
-sub("const RTXT=r=>","const RTXT=r=>view=='elev'?ELT[PRV.findIndex(p=>p[6]===r)]:view=='lang'?LTX(PRV.find(p=>p[6]===r)):");
+sub("const RTXT=r=>","const RTXT=r=>view=='rain'||view=='clim'?CLT[PRV.findIndex(p=>p[6]===r)]:view=='elev'?ELT[PRV.findIndex(p=>p[6]===r)]:view=='lang'?LTX(PRV.find(p=>p[6]===r)):");
 sub(" else if(view=='table')h+="," else if(view=='lang')h+=`<ul>${Object.values(LG).map(l=>`<li title=\"${esc(l.about)}\"><i style=\"background:${l.colour}\"></i><b>${l.name}</b></li>`).join('')}<li>Stripes show a minority language. White lines are kingdom borders.</li></ul>`;\n else if(view=='table')h+=");
 // elevation view, and soft shading under the other views while Terrain is on
-sub('<g id="ter" pointer-events="none">','<g id="elv" clip-path="url(#lc)" pointer-events="none"><image href="'+RL.tint+'" width="1000" height="1000"/></g><g id="shd" clip-path="url(#lc)" pointer-events="none"><image href="'+RL.shade+'" width="1000" height="1000"/></g><g id="ter" pointer-events="none">');
-sub("$('#ter').style.display=lay.terrain&&view!='clim'?'':'none';","$('#ter').style.display=lay.terrain&&view!='clim'&&view!='elev'?'':'none';$('#elv').style.display=view=='elev'?'':'none';$('#shd').style.display=lay.terrain&&view!='elev'&&view!='res'?'':'none';");
+sub('<g id="ter" pointer-events="none">','<g id="elv" clip-path="url(#lc)" pointer-events="none"><image href="'+RL.tint+'" width="1000" height="1000"/></g><g id="rai" clip-path="url(#lc)" pointer-events="none"><image href="'+RP.pic+'" width="1000" height="1000"/></g><g id="shd" clip-path="url(#lc)" pointer-events="none"><image href="'+RL.shade+'" width="1000" height="1000"/></g><g id="ter" pointer-events="none">');
+sub("$('#ter').style.display=lay.terrain&&view!='clim'?'':'none';","$('#ter').style.display=lay.terrain&&view!='clim'&&view!='elev'&&view!='rain'?'':'none';$('#elv').style.display=view=='elev'?'':'none';$('#rai').style.display=view=='rain'?'':'none';$('#shd').style.display=lay.terrain&&view!='elev'&&view!='res'?'':'none';");
 sub("$('#mts').style.display=lay.terrain?'':'none';","$('#mts').style.display=lay.terrain&&view!='elev'?'':'none';");
 sub(" else if(view=='table')h+="," else if(view=='elev')h+='<ul>"+RL.BANDS.map(([,c,n])=>'<li><i style="background:'+c+'"></i><b>'+n+'</b></li>').join('')+"<li><i style=\"height:4px;background:#a35fb8\"></i>Watershed</li><li>Heights are relative, not in metres.</li></ul>';\n else if(view=='table')h+=");
+sub(" else if(view=='table')h+="," else if(view=='rain')h+='<ul>"+RP.BANDS.map(([,c,n])=>'<li><i style="background:'+c+'"></i><b>'+n+'</b></li>').join('')+"<li><i style=\"height:4px;background:#fff\"></i>Edge of lasting snow</li><li>Rain comes on the west wind.</li></ul>';\n else if(view=='table')h+=");
 // a capital that shares its point with a temple is drawn beside the temple symbol
 sub("for(const[t,o]of Object.entries(CITY)){const a=P(o.p);","for(const[t,o]of Object.entries(CITY)){const a=P(o.p);if(o.k=='cap'&&Object.values(G.temples).some(q=>q[0]==o.p[0]&&q[1]==o.p[1]))a[0]-=R+9;");
 sub("<h3>Ruling house</h3>","<h3>Languages</h3><ul>${PRV.filter(p=>p[0]==id).sort((a,b)=>b[5]-a[5]).map(p=>`<li>${esc(p[1])}<small>${LTX(p)}</small></li>`).join('')}</ul><h3>Ruling house</h3>");
@@ -234,6 +243,7 @@ if(ATLAS)sub("<h3>Languages</h3><ul>${PRV.filter","${ATL.includes(id)?`<p><a hre
 if(ATLAS){const m=h.match(/<a [^>]*>Southern playtest map[^<]*<\/a>/);if(!m)throw Error("no playtest link");sub(m[0],m[0]+' <a href="'+ATLAS+'" target="_blank" rel="noopener" style="align-self:center;margin-left:12px">Country atlas ↗</a>')}
 sub('<section class="band"><h2>Where the map is provisional</h2>','<section class="band"><h2>Who controls the water</h2><p>Turn on Shoals and ice above the map to see the banks, cliffs, currents and winter ice described here.</p><ul class="notes">'+CN.water.map(([a,b])=>`<li><b style="color:var(--ink)">${a}.</b> ${b}</li>`).join('')+'</ul></section><section class="band"><h2>Where the map is provisional</h2>');
 sub('<section class="band"><h2>Where the map is provisional</h2>','<section class="band"><h2>Where languages cross borders</h2><p>Languages mostly follow the states, but people moved and borders moved faster. Choose Languages above the map to see them.</p><ul class="notes">'+LG.tensions.map(([a,b])=>`<li><b style="color:var(--ink)">${a}.</b> ${b}</li>`).join('')+'</ul></section><section class="band"><h2>Where the map is provisional</h2>');
+sub('<section class="band"><h2>Who controls the water</h2>','<section class="band"><h2>Why the land looks the way it does</h2><p>Choose Rainfall or Climate above the map to see this, and point at a province for its rain and frost-free months.</p>'+RP.profile(CK.profile)+'<ul class="notes">'+CK.boundaries.map(([a,b])=>`<li><b style="color:var(--ink)">${a}.</b> ${b}</li>`).join('')+'</ul></section><section class="band"><h2>Who controls the water</h2>');
 if(/[^\x00-\x7f]*undefined/.test(pats))throw Error('pattern');
 if(!h.includes("claude:search"))h=h.replace("</title>",()=>"</title>\n<meta name=\"claude:search\" content=\"Interactive fantasy world map of the Four Temples: kingdoms, states, temples, climate, resources, languages, roads and sea lanes. Switch layers, zoom, open a kingdom panel, or pick two places to see the route and travel time. A round world on a dark sea.\">");
 fs.writeFileSync(root+'/maps/four-temples-map-v2.html',h);

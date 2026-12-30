@@ -1,6 +1,6 @@
 {
  "note": "Inputs for the elevation model (tools/elevation.js). Heights are relative: 0 is the sea and 100 is the summit at the Fifth Temple. They are not metres. base = height of each terrain type before smoothing. Everything here is proposed.",
- "base": [6,9,15,10,8,8,11,32,42,1,11,14,40,7,19],
+ "base": [6,9,15,10,8,8,11,32,42,1,11,14,40,7,19,1],
  "dome": [[0,100],[14,92],[26,80],[45,68],[70,54],[95,41],[118,31],[140,23],[165,12]],
  "uplift": [
   {"n":"The high plain between the Kingswall and Hallowmere","at":[[378,398],[372,365],[340,345],[375,335],[410,345],[460,325],[515,315],[570,330],[615,350],[650,375]],"r":26,"add":15},

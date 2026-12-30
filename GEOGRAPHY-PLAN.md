@@ -1,6 +1,6 @@
 # Four Temples geography improvement plan
 
-**Status** — Agreed 30 December 2026. Stages 1 to 3 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
+**Status** — Agreed 30 December 2026. Stages 1 to 4 are done. The current map and atlas are the baseline. Each stage should leave both usable on its own.
 
 Start with the local inconsistencies players can see, then the coasts, which shape the politics. Build the full elevation layer next, and use it to refine the climate. The food and trade reviews need only Stage 1, so they can run at any point after it and be confirmed at the end.
 
@@ -112,12 +112,14 @@ Run the new geography check after the rebuild. Inspect the affected locations in
 
 **Depends on Stage 3.** Use elevation, exposure to westerly winds, distance from water and Underfire influence to explain the existing climate. Keep local variation where the country sheets support it.
 
-- [ ] Map the wet western slopes and dry eastern slopes. Check the northern grain belt, Hallowmere’s snowline and the contrast between the warm southern land and cold outer waters.
-- [ ] Trace a profile from Brannoch across the Shieldback into Qareth. Show where scrub becomes desert and where the Tarsin sustains a fertile corridor. Distinguish the White Floor’s closed drainage from the river system.
-- [ ] Map freshwater, brackish marsh and tidal flats in Mirevale. Identify which areas receive river discharge, which flood with the tide, and where households obtain drinking water.
-- [ ] Update terrain, climate descriptions and affected settlement notes together. Record any changes to route times caused by new terrain.
+- [x] Map the wet western slopes and dry eastern slopes. Check the northern grain belt, Hallowmere’s snowline and the contrast between the warm southern land and cold outer waters.
+- [x] Trace a profile from Brannoch across the Shieldback into Qareth. Show where scrub becomes desert and where the Tarsin sustains a fertile corridor. Distinguish the White Floor’s closed drainage from the river system.
+- [x] Map freshwater, brackish marsh and tidal flats in Mirevale. Identify which areas receive river discharge, which flood with the tide, and where households obtain drinking water.
+- [x] Update terrain, climate descriptions and affected settlement notes together. Record any changes to route times caused by new terrain.
 
 **Complete when** each major climate boundary has a physical or established magical explanation, and the world map, regional sheets and seasonal descriptions agree.
+
+**Done, 30 December 2026.** Rain and frost-free months are worked out from the elevation model by `tools/climate.js`; `tools/check-climate.js` compares them with the terrain and the country sheets (29 tests). The causes of each boundary are in `data/climate.json` and shown on the world map, with a cross-section from Brannoch to Mirevale. New terrain: salt marsh along tidal fens, a lower snowline on Hallowmere's west and a higher one on its east, and an unbroken green strip along the Tarsin. No route time changed by more than 0.6 days, and borders and yields are unchanged.
 
 ## Stage 5A — Reconcile farming, settlements and resources
 

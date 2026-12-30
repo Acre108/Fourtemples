@@ -1,0 +1,17 @@
+{
+ "note": "Why each climate boundary is where it is. The rain and season figures come from tools/climate.js. Everything here is proposed except the Underfire (ruling 19), the cold outer sea (ruling 10) and the northern high plain (ruling 26).",
+ "profile": {"y": 690, "from": 488, "to": 930, "alt": "Cross-section from the Sunken Sea through Brannoch, over the Shieldback and across Qareth to Mirevale", "caption": "West to east, about 1,100 km. Heights are exaggerated.",
+  "labels": [[533,"Cork woods"],[594,"The Shieldback"],[633,"Scrub",22],[672,"The Dry Sea",30],[702,"The White Floor",64],[740,"The Dry Sea",30],[790,"Scrub",22],[828,"Fens",34],[884,"Mirevale",34]]},
+ "boundaries": [
+  ["Wet west, dry east","The west wind picks up water over the Cold Reach and drops it on the first high ground it meets. That is why Garrow and Carrick are forest and Oriel is grass."],
+  ["The Dry Sea","The Shieldback takes the last of Brannoch's rain. Just behind it, spring streams off the slopes still feed scrub. Beyond their reach the desert begins, about 150 km east of the crest, and it ends where fog comes in from the eastern sea."],
+  ["The Tarsin's green strip","The river is Hallowmere meltwater, not Qareth rain, so it runs all year through country that could not feed it. The grass is only as wide as the ditches reach."],
+  ["The White Floor","It has no link to any river. Rare floods run in from the Dry Sea, dry up and leave salt."],
+  ["The northern heath","Holt, Kessmark and northern Dunmere are high as well as northern, and the Rudna Heights and the Kingswall take much of their rain. Heath grows where the wind is strongest, and grass on the lower, southern side."],
+  ["Avastria's grain belt","It lies far from the sea, so summers are short but hot, with about four months between frosts. Dust blown off the bare north has settled there for ages and made deep soil. To the north the frost-free season is too short for grain, and to the west the ground is too wet."],
+  ["Hallowmere's snowline","Snow lies lower on the western side, where more of it falls, and higher on the dry east. Goats graze the ground just below it in summer. Most people live lower still. Only the capital, the pilgrim road villages and one mine stay among the snow all year."],
+  ["The warm south","The Underfire heats the ground, so Aurenne and the southern isles are green beside a freezing sea. The warmth fades within a few days' ride of the fire country."],
+  ["Porthaven's thirsty plain","Rain does fall here, but the ground is limestone and drinks it. Water comes back up at places like Carters' Spring, and streams fail by August."],
+  ["Fresh water and salt in Mirevale","Rain and fog feed a dome of fresh water in the middle of the fen, floating on the salt. The rim floods with the tide and is salt marsh, and beyond it lie the mudbanks. No great river reaches the isles: the Tarsin's water stays on Qareth's side of the channels."]
+ ]
+}

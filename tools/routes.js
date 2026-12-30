@@ -10,7 +10,7 @@ module.exports=(land,bio,k,capitals,D,shoals=[],rocks=[])=>{
  const coastal=new Uint8Array(N*N);for(let c=N;c<N*N-N;c++)if(L[c]&&[1,-1,N,-N].some(d=>O[c+d]))coastal[c]=1;
  for(const a of Object.values(P)){if(a.k=='port'){a.c=near(a.p,coastal,1);a.p=xy(a.c)}else a.c=a.k=='sea'?near(a.p,O,1):near(a.p,L,1);a.o=near(a.p,O,1);a.od=Math.hypot(xy(a.o)[0]-a.p[0],xy(a.o)[1]-a.p[1])}
  const inner=new Uint8Array(N*N);for(let c=N*2;c<N*N-N*2;c++)inner[c]=O[c]&&[1,-1,N,-N,2,-2,2*N,-2*N].every(d=>O[c+d])?1:0;
- const base=[2,1.5,1.15,1.35,1,1.3,1.15,5,9,3,1.7,2.2,12,1.4,1.5],lc=new Float32Array(N*N).fill(Infinity),sc=new Float32Array(N*N).fill(Infinity);
+ const base=[2,1.5,1.15,1.35,1,1.3,1.15,5,9,3,1.7,2.2,12,1.4,1.5,3],lc=new Float32Array(N*N).fill(Infinity),sc=new Float32Array(N*N).fill(Infinity);
  for(let c=0;c<N*N;c++){if(L[c]){let v=1.2;B.forEach((g,i)=>{if(g[c])v=base[i]});lc[c]=v}else if(O[c]){const r=rad(c),[x,y]=xy(c);sc[c]=(inner[c]?1:2.2)*(r>455?3:1)*(((x-88)/78)**2+((y-510)/250)**2<1?1.8:1)}}
  for(const m of shoals){const g=ras(m);for(let c=0;c<N*N;c++)if(g[c])sc[c]*=6}for(let c=0;c<N*N;c++)if(rocks.some(r=>Math.hypot(xy(c)[0]-r[0],xy(c)[1]-r[1])<2.6))sc[c]*=6;
  for(const i of['np','hp','pp','hg','ap','gg','ash']){const p=P[i].p;for(let c=0;c<N*N;c++)if(L[c]){const[x,y]=xy(c),d=Math.hypot(x-p[0],y-p[1]);if(d<(i=='ap'||i=='ash'?20:15))lc[c]=Math.min(lc[c],1.2+d*.06)}}

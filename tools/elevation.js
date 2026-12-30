@@ -16,7 +16,7 @@ module.exports=()=>{
  const far=blur(L.LAND,14),R=blur(base,3);
  const dome=r=>{const d=E.dome;for(let i=1;i<d.length;i++)if(r<d[i][0]){const u=(r-d[i-1][0])/(d[i][0]-d[i-1][0]);return d[i-1][1]+(d[i][1]-d[i-1][1])*u}return 0};
  const nz=(x,y)=>Math.sin(x/7.3+y/11.9)*Math.sin(y/6.1-x/13.7+2)+.6*Math.sin(x/3.1-y/4.7+1)*Math.sin(y/2.9+x/5.3);
- for(let c=0;c<NN;c++)if(L.LAND[c]){const x=c%N+.5,y=Math.floor(c/N)+.5,f=far[c];let h=R[c]+6*Math.max(0,f-.5);const t=T[c],r=hyp(x-500,y-500);if(r<165){const d=dome(r);h=d>h?d:h}for(const u of E.uplift){const d=wdist([x,y],u.at)/u.r;if(d<3)h+=u.add*Math.exp(-d*d/2)}h+=nz(x,y)*(t==9?.15:t==7||t==8?2.2:.3);R[c]=Math.max(.6,h)}
+ for(let c=0;c<NN;c++)if(L.LAND[c]){const x=c%N+.5,y=Math.floor(c/N)+.5,f=far[c];let h=R[c]+6*Math.max(0,f-.5);const t=T[c],r=hyp(x-500,y-500);if(r<165){const d=dome(r);h=d>h?d:h}for(const u of E.uplift){const d=wdist([x,y],u.at)/u.r;if(d<3)h+=u.add*Math.exp(-d*d/2)}h+=nz(x,y)*(t==9||t==15?.15:t==7||t==8?2.2:.3);R[c]=Math.max(.6,h)}
  const bump=(p,w,f)=>{const m=Math.ceil(w*3.2);for(let y=-m;y<=m;y++)for(let x=-m;x<=m;x++){const q=[p[0]+x,p[1]+y];if(q[0]<0||q[1]<0||q[0]>=N||q[1]>=N)continue;const c=cell(q);if(L.LAND[c])f(c,Math.exp(-(x*x+y*y)/(2*w*w)))}};
  for(const[x,y,s]of L.G.mtn)bump([x,y],3.6*Math.max(.7,s),(c,g)=>{R[c]+=(hyp(x-500,y-500)<150?7:19)*s*g});
  const pk=[...L.LF.volcanoes,...L.IDS.flatMap(i=>sheets[i].marks.filter(m=>m.k=='peak'))];for(const m of pk){const h=E.peaks[m.n];if(!h)continue;const b=R[cell(m.p)];bump(m.p,m.n=='Mount Aurel'?9:3.5,(c,g)=>{R[c]+=Math.max(0,h-b)*g});let top=0;bump(m.p,2,c=>top=Math.max(top,R[c]));bump(m.p,1.3,c=>top=Math.max(top,R[c]));const lift=Math.max(0,top+3-R[cell(m.p)]);if(lift)bump(m.p,1.8,(c,g)=>{R[c]+=lift*g})}

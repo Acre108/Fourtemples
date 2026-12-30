@@ -1,7 +1,7 @@
 // Usage: node tools/check-sheet.js <id>|all [--shot]   Validates sheet data against the map. --shot also saves a picture of the sheet.
 const fs=require('fs'),L=require('./sheetlib.js'),{execFileSync,spawnSync}=require('child_process');const arg=process.argv[2],shot=process.argv.includes('--shot');
 const TK=['town','village','fort','port','shrine','mine'],AK=['forest','hills','range','moor','marsh','plain','valley','sand','lava','ice'],MK=['peak','volcano','waterfall','gorge','spring','cave','ruin','bridge','light','battlefield','wonder','pass'],CK=['bay','cape','island','strait','beach','lagoon'];
-const WANT={forest:[1,3,5,0,2,7,4,6],marsh:[9,0,4,2,3,5],sand:[10,6,13],lava:[11],ice:[0,8,12],range:[7,8,14,11],hills:[0,7,14,2,4,3,5,6,1,11]};
+const WANT={forest:[1,3,5,0,2,7,4,6],marsh:[9,15,0,4,2,3,5],sand:[10,6,13],lava:[11],ice:[0,8,12],range:[7,8,14,11],hills:[0,7,14,2,4,3,5,6,1,11]};
 const load=i=>JSON.parse(fs.readFileSync(L.root+'/data/sheets/'+i+'.json','utf8'));const ids=arg=='all'?fs.readdirSync(L.root+'/data/sheets').filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5)):[arg];let bad=0;const names={};
 const X=(a,b,c,d)=>{const o=(p,q,r)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);return o(a,b,c)*o(a,b,d)<0&&o(c,d,a)*o(c,d,b)<0};
 const fixed=new Set([...L.LF.labels.map(l=>l.n),...L.RIV.map(r=>r.n),...L.LF.volcanoes.map(v=>v.n),...Object.values(L.NAMES),'Northern Temple','Eastern Temple','Southern Temple','Western Temple','Fifth Temple','Sunken Sea','The Narrows'].map(s=>s.toLowerCase()));

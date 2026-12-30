@@ -21,4 +21,4 @@ module.exports=M=>{const{N,H,L,root,riv,body}=M,NN=N*N,rgb=h=>[1,3,5].map(i=>par
  const shade=Uint8Array.from(sh,(v,c)=>on[c]?v:SH/2),sp=Array.from({length:SH},(_,s)=>{const f=(s-SH/2)/(SH/2);return f<0?[8,18,20,Math.round(-f*150)]:[255,250,232,Math.round(f*105)]});
  const prov=d=>{let n=0,s=0,m=0;const g=L.rings(d);const xs=g.flat().map(p=>p[0]),ys=g.flat().map(p=>p[1]);const inn=p=>{let c=false;for(const r of g)for(let i=0,j=r.length-1;i<r.length;j=i++){const a=r[i],b=r[j];if((a[1]>p[1])!=(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])c=!c}return c};for(let y=Math.min(...ys);y<Math.max(...ys);y+=3)for(let x=Math.min(...xs);x<Math.max(...xs);x+=3)if(inn([x,y])){const h=H[M.cell([x,y])];n++;s+=h;m=Math.max(m,h)}let b=0;while(b<BANDS.length-1&&s/n>=BANDS[b+1][0])b++;return n?`Mostly ${BANDS[b][2].toLowerCase().replace('the summit','summit')}. Average height ${Math.round(s/n)}, highest ${Math.round(m)}, where the sea is 0 and the Fifth Temple 100.`:'Low islands.'};
  return{tint:png(N,tint,pal),shade:png(N,shade,sp),BANDS,prov}};
-module.exports.BANDS=BANDS;
+module.exports.BANDS=BANDS;module.exports.png=png;
