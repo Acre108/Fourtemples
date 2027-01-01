@@ -94,6 +94,9 @@ Rulings by the project owner. These outrank every other source.
 - **Hallowmere’s winter stores** leave Porthaven six weeks before winter instead of a month, because the road now climbs to the summit.
 - **The war view** of the pixel-art map, in `data/war.json`: ten frontlines (two at war, eight standoffs) and seventeen marked lands. Readings that go beyond the sources: Avastria West March and Garrow North as devastated; Garrow West and Northeast and Holt of Varn West and Northwest, Oriel South, Qareth North, Brannoch Northwest and Velmont South as fortified; and the names of the fronts.
 - **Realm colours on the province view** of the pixel-art map (`tools/tiny/provinces.js`): close to the atlas colours, moved where neighbours looked alike, with new colours for Ashpeak, Ironford, Saltgate and the Fell Commune. Land taken by Avastria is striped in its old owner's colour.
+- **Small isles far out in the open ocean** (`data/outer-isles.json`), cold in the north and warm in the south near the Smoker. Five are named: Tikhaya, Belaya Shapka, Yelnik, the Cinders and Postlude. Two have a village: Tikhaya Pristan, where sealers from the Fell coast winter, and Driftsend on Postlude, settled from Aurenne and claimed by nobody. None lies north of Krayna.
+- **The Ice Wall runs all the way round** the known world on the pixel-art map, mostly hidden in cloud.
+- **Mirevale’s towns stand in open swamp** on the pixel-art map: scattered stilt houses joined by crooked plank walks, with no cut canals.
 
 ## Open
 

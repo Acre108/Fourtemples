@@ -13,5 +13,6 @@ module.exports=(plan,{u,v,R,r1,w,d,ang=0,rnd})=>{const S=[],L=[],Wt=[],c=Math.co
   courts:()=>{for(let b=-R;b<R;b+=d+.22)for(let a=-R;a<R;a+=w+.2)if(rnd()>.12)put(a+(rnd()-.5)*.14,b,(Math.floor(rnd()*3)-1)*.12)},
   gardens:()=>{const g=w*2+d+.5,h=d*3+.5;lane([0,-R],[0,R*1.1],.15);for(let i=-3;i<3;i++)for(let j=-3;j<=3;j++){const a=(i+.5)*(g+.35),b=j*h;for(const[x,y]of[[-1,-1],[0,-1],[1,-1],[-1,1],[0,1],[1,1],[-1,0],[1,0]])put(a+x*(w+.06),b+y*(d+.06))}},
   scatter:()=>{for(let i=0;i<R*R*30;i++){const a=rnd()*6.283,r=r1+rnd()*(R-r1);put(r*Math.cos(a),r*Math.sin(a)*.94,Math.round((rnd()-.5)*6)*.2)}},
-  canals:()=>{const g=w+.85;for(let i=-9;i<=9;i++){const a=(i+.5)*g;if(Math.abs(a)<R)Wt.push([at(a,-Math.sqrt(R*R-a*a)-.4),at(a,Math.sqrt(R*R-a*a)+.4)])}for(const b of[-R*.45,R*.45])Wt.push([at(-R-.5,b),at(R+.5,b)]);for(let i=-9;i<=9;i++)for(let b=-R;b<R;b+=d+.17)put(i*g,b)}};
+  // stilt houses wherever the swamp allows, no two in line
+  fen:()=>{const A=[];for(let i=0;i<R*R*60;i++){const a=rnd()*6.283,r=r1+Math.sqrt(rnd())*(R-r1),x=r*Math.cos(a),y=r*Math.sin(a)*.94;if(A.some(q=>hyp(q[0]-x,(q[1]-y)*1.15)<w*.9+.64))continue;A.push([x,y]);put(x,y,(rnd()-.5)*1.5)}}};
  if(!P[plan])throw Error('no plan '+plan);P[plan]();S.sort((a,b)=>a[3]-b[3]);return{sites:S,lanes:L,water:Wt}};
