@@ -75,6 +75,9 @@ Rulings by the project owner. These outrank every other source.
 | 69 | 2026-12-30 | **How each kingdom builds:** homes, temples, castles and street plans for all twenty kingdoms and nine mixed borderlands, as in `data/architecture.json`. Accepted for drawing the whole world; details may change after a full review. |
 | 70 | 2027-01-01 | **Each Great Temple has its realm’s capital around it:** Avastria at the Northern Temple (500,190), Garrow at the Western (190,500), Aurenne at the Southern (500,810), Hallowmere at the Fifth (500,500), as Oriel already was at the Eastern (ruling 23). Avastria is the largest city. Replaces ruling 52 and changes ruling 38 for these four. Each capital’s production bonus moves with it, and holding one of these capitals now means holding its temple. |
 | 71 | 2027-01-01 | **The Great Temples are machines at the core:** dark shafts, girders, trusses, pipes and cables, with each realm’s own stonework built round them. |
+| 72 | 2027-01-01 | **Relations between the twenty countries** at the opening of the main game are as in `data/relations.json`: war, cold war, hostile, neutral, friendly or firm allies for each pair. Avastria and Saffrane are in a cold war, not at war; Brannoch and Aurenne have withdrawn from the Restoration War without a peace treaty; the Fell Commune is in open revolt but has not been attacked. |
+| 73 | 2027-01-01 | **The heirs of Veyr are in a cold war with each other:** Saffrane, Oriel, Qareth and Mirevale, all six pairs. Veyr is the great failing kingdom of the east. Changes ruling 72 for those pairs. |
+| 74 | 2027-01-01 | **Two more cold wars:** Calderon with Brannoch, and Velmont with Saltgate. Brannoch still escorts Calderon's trade road for a fee. Changes ruling 72 for those pairs. |
 
 ## Proposed, awaiting confirmation
 
@@ -89,6 +92,8 @@ Rulings by the project owner. These outrank every other source.
 - **Four towns on the old capital sites**, which keep the roads and harbour links that met there: Stolnitsa (691,211), Cadingwold (261,455), Introit (421,817) and Almsrest in the Lee (500,524).
 - **Provinces renamed with the move:** the provinces that hold the temples, until now Avastria East, Garrow Southwest and Aurenne East, take their realms’ names. The old capital provinces become Avastria Northeast, Garrow Central and Aurenne Central. In ruling 30, “Aurenne East” is now the province of Aurenne.
 - **Hallowmere’s winter stores** leave Porthaven six weeks before winter instead of a month, because the road now climbs to the summit.
+- **The war view** of the pixel-art map, in `data/war.json`: ten frontlines (two at war, eight standoffs) and seventeen marked lands. Readings that go beyond the sources: Avastria West March and Garrow North as devastated; Garrow West and Northeast and Holt of Varn West and Northwest, Oriel South, Qareth North, Brannoch Northwest and Velmont South as fortified; and the names of the fronts.
+- **Realm colours on the province view** of the pixel-art map (`tools/tiny/provinces.js`): close to the atlas colours, moved where neighbours looked alike, with new colours for Ashpeak, Ironford, Saltgate and the Fell Commune. Land taken by Avastria is striped in its old owner's colour.
 
 ## Open
 
