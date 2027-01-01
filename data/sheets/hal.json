@@ -5,7 +5,7 @@
  "climate": "Cold at every height and season. Western slopes take the rain and the deepest snow, and the snow that never melts reaches lower there. Eastern slopes are dry, bright and windy, and live on meltwater. The pilgrim road needs clearing from autumn to spring, and every household owes some weeks of it.",
  "living": "Mines ring the mountain, and goats graze whatever is too steep to dig. Terraces grow barley, turnips and patience. It is never enough, so winter food comes up the pilgrim road from Porthaven. Tithes arrive the same way and go back down to Calderon's banks. Mule tracks link the outer valleys, but no wheel has survived one.",
  "capital": {
-  "d": "Seat of the Prince-Priest and the Custodians, with the Conclave next door. The archive has six centuries of treaties and a list of who broke each one."
+  "d": "Seat of the Prince-Priest and the Custodians, built round the temple on the summit. The archive has six centuries of treaties and a list of who broke each one."
  },
  "known": {
   "Fifth Temple": "Dormant, at the summit of the world. The Custodians sweep the steps daily and write down that nothing happened."
@@ -274,6 +274,15 @@
     535
    ],
    "d": "Goat farms on the rainy south-western slope. Moss is dried here to line boots, cradles and the walls of the hostel at Lowbell."
+  },
+  {
+   "n": "Almsrest",
+   "k": "town",
+   "p": [
+    500,
+    524
+   ],
+   "d": "The last town below the summit, on a sheltered shelf beside the Almswater. Carts change teams here before the climb to the capital."
   }
  ],
  "rivers": [
@@ -579,7 +588,7 @@
      573
     ]
    ],
-   "d": "Melts out of the ice above the capital, runs past every door in stone channels and joins the Grace Water below. It is never quite frozen."
+   "d": "Melts out of the ice below the capital, runs past every door in Almsrest in stone channels and joins the Grace Water below. It is never quite frozen."
   }
  ],
  "areas": [
@@ -691,7 +700,7 @@
     529
    ],
    "r": 4,
-   "d": "The shelf below the summit where the capital stands. The peak takes the north wind, and the slope faces what sun there is."
+   "d": "The shelf below the summit where Almsrest stands. The peak takes the north wind, and the slope faces what sun there is."
   }
  ],
  "marks": [
@@ -858,7 +867,7 @@
    "Underhallow"
   ],
   [
-   "Hallowmere",
+   "Almsrest",
    "Stillwatch"
   ],
   [
@@ -904,6 +913,10 @@
   [
    "Pennorrin",
    "Mossrest"
+  ],
+  [
+   "Hallowmere",
+   "Almsrest"
   ]
  ],
  "filled": 1

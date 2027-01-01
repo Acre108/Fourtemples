@@ -73,6 +73,8 @@ Rulings by the project owner. These outrank every other source.
 | 67 | 2026-12-30 | **Whether priests may marry** is one of the central questions that separate the denominations of the faith. |
 | 68 | 2026-12-30 | **Every played house has a castle as its major seat**, including the ten that had none. |
 | 69 | 2026-12-30 | **How each kingdom builds:** homes, temples, castles and street plans for all twenty kingdoms and nine mixed borderlands, as in `data/architecture.json`. Accepted for drawing the whole world; details may change after a full review. |
+| 70 | 2027-01-01 | **Each Great Temple has its realm’s capital around it:** Avastria at the Northern Temple (500,190), Garrow at the Western (190,500), Aurenne at the Southern (500,810), Hallowmere at the Fifth (500,500), as Oriel already was at the Eastern (ruling 23). Avastria is the largest city. Replaces ruling 52 and changes ruling 38 for these four. Each capital’s production bonus moves with it, and holding one of these capitals now means holding its temple. |
+| 71 | 2027-01-01 | **The Great Temples are machines at the core:** dark shafts, girders, trusses, pipes and cables, with each realm’s own stonework built round them. |
 
 ## Proposed, awaiting confirmation
 
@@ -83,7 +85,10 @@ Rulings by the project owner. These outrank every other source.
 - **Ten new major seats:** existing castles Highstaple (Harrow), Longvault (Sable) and Packstone (Ravel); new castles Mastcourt (Dellacourt) and Highmews (Kestrel) in Velmont, Fairhand (Hale) and Smokeglass (Mallory) in Calderon, Openlatch (Marlowe) and Tallygarth (Vance) in Porthaven, and Baldric (Ystrad) in Brannoch.
 - **Each branch’s answer on married priests** (`data/faith.json`): the Great Church no, the Western Rite yes, the Temple of Aurenne expects it, the Quiet Order never, the northern parishes disputed, the Vale undecided. The Great Church treats western priests’ marriages as void and their children as illegitimate.
 - **Slight tides inside the Sunken Sea**, shown on the pixel-art map (`maps/tiny/`). The strong tides stay outside, as at the Zarrine Bar.
-- **The look of the five Great Temples** on the pixel-art map: the Western a tall lamp tower in a ring of timber pillars, the Southern a white colonnade open to its flame, the Eastern plain steps up to a dark door, the Northern a cold grey dome among bare pillars, and the Fifth the green dome already drawn.
+- **The look of the five Great Temples** on the pixel-art map (`tools/tiny/temples.js`), following ruling 71. Western: a steel lamp tower held by stone fins in a ring of timber pillars. Southern: a white colonnade round the burner, under an open dome of ribs. Eastern: plain brick steps and a dark door, with still cranes over a square pit. Northern: a cold grey dome, torn open, tied by cables to bare pylons. Fifth: the green dome on a toothed ring, braced to six towers. A white slab shines in the shafts of the two lit temples; the other three are dark.
+- **Four towns on the old capital sites**, which keep the roads and harbour links that met there: Stolnitsa (691,211), Cadingwold (261,455), Introit (421,817) and Almsrest in the Lee (500,524).
+- **Provinces renamed with the move:** the provinces that hold the temples, until now Avastria East, Garrow Southwest and Aurenne East, take their realms’ names. The old capital provinces become Avastria Northeast, Garrow Central and Aurenne Central. In ruling 30, “Aurenne East” is now the province of Aurenne.
+- **Hallowmere’s winter stores** leave Porthaven six weeks before winter instead of a month, because the road now climbs to the summit.
 
 ## Open
 
@@ -93,3 +98,4 @@ Rulings by the project owner. These outrank every other source.
 
 - Hairline gaps between borders, none larger than about 450 sq km, come from the drawing. The nearest realm holds them. The Emberneck strip (ruling 31) is the only one with a meaning.
 - The pixel-art map is generated from the atlas by `node tools/tiny/build.js` and shows spring of Year One. Positions follow the atlas; buildings, trees and ships are drawn far larger than scale, and mountain shapes between recorded heights are decoration. The atlas wins if they differ.
+- On the pixel-art map only, `tools/tiny/net.js` joins roads that run side by side, squares up river crossings and adds footpaths to lone villages the atlas leaves without a road. Darkhythe and Hushwick stay off the road on purpose. Crossings that canon calls a ford or a ferry have no bridge.

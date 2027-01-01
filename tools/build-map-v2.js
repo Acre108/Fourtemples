@@ -102,7 +102,7 @@ const P=n=>PRV.find(p=>p[1]==n);
 PRV.splice(PRV.findIndex(p=>p[0]=='car'),0,['car','Carrick Far Southwest','',0,0,0,[0,0,0,6,0,5,'forest']]);
 const STRIP={'Carrick Far Southwest':strip.n,'Aurenne Northwest':strip.m,'Aurenne West':strip.s};
 const cap=(from,to,main,old)=>{const a=P(from),b=P(to);a[5]=0;a[6][4]-=3;a[6][5]-=3;b[5]=1;b[6][4]+=3;b[6][5]+=3;a[1]=old;b[1]=main};
-cap('Qareth','Qareth Southeast','Qareth','Qareth Central');cap('Oriel','Oriel Northeast','Oriel','Oriel Central');
+cap('Qareth','Qareth Southeast','Qareth','Qareth Central');cap('Oriel','Oriel Northeast','Oriel','Oriel Central');cap('Avastria','Avastria East','Avastria','Avastria Northeast');cap('Garrow','Garrow Southwest','Garrow','Garrow Central');cap('Aurenne','Aurenne East','Aurenne','Aurenne Central');
 const realms=pc.union(...Object.values(k));const free=pc.difference(land,realms);
 for(const p of PRV){if(STRIP[p[1]]){const m=STRIP[p[1]],r=m.map(q=>q[0]).sort((a,b)=>rA(b)-rA(a))[0];p[2]=toD(m);let A=0,x=0,y=0;for(let i=1;i<r.length;i++){const c=r[i-1][0]*r[i][1]-r[i][0]*r[i-1][1];A+=c;x+=(r[i-1][0]+r[i][0])*c;y+=(r[i-1][1]+r[i][1])*c}p[3]=f1(x/3/A);p[4]=f1(y/3/A);continue}const own=p[0]=='isle'?free:k[p[0]];let m=clean(pc.intersection(W(p[2]),own),1);p[2]=toD(m);const w=warp([p[3],p[4]]);p[3]=f1(w[0]);p[4]=f1(w[1])}
 for(const p of PRV)if(p[0]!='isle'){p[7]=LG.provinces[p[1]];if(!p[7]||p[7].some(l=>!LG.languages[l]))throw Error('no language: '+p[1])}
@@ -115,7 +115,8 @@ G.bmix={};G.tmix={};G.box={};for(const i in k){const q=k[i].flatMap(p=>p[0]),b=[
 G.land=toD(land);{const b=[[664,838],[683,838],[683,856],[664,856]],m=pc.difference(pc.intersection(land,poly(b)),...Object.values(k)),ar=r=>Math.abs(r.reduce((s,p,i)=>{const q=r[(i+1)%r.length];return s+p[0]*q[1]-q[0]*p[1]},0)/2);m.sort((a,b)=>ar(b[0])-ar(a[0]));G.noman=toD([m[0]])}// the strip on the Emberneck that neither side holds
 G.k=Object.fromEntries(Object.entries(k).map(([a,b])=>[a,toD(b)]));G.bio=bio.map(toD);G.hills=toD(hills);G.fens=toD(pc.union(bio[9],bio[15]));G.rivers=rivers.map(lineD);G.mtn=mtn;
 const CN=JSON.parse(fs.readFileSync(root+'/data/coasts.json'));G.names=[...LF.labels,...[...CN.shoals,...CN.currents,...CN.shores,...CN.places].filter(c=>c.n).map(c=>({n:c.n,c:1,k:'sea',p:c.p,d:c.d}))];G.rn=LF.rivers;G.volc=LF.volcanoes;G.seas={...G.seas,'The Outer Cold':[172,852]};delete G.seas['The Narrows'];// labelled at the toll strait, in landforms.json
-const CAPS={hal:[500,524],ori:G.temples.e,qar:[757,762],por:[427,652]};
+const CAPS={hal:G.temples.f,ava:G.temples.n,gar:G.temples.w,aur:G.temples.s,ori:G.temples.e,// ruling 70: each great temple has its realm's capital around it
+ qar:[757,762],por:[427,652]};
 const caps=K.map(q=>{const p=PRV.find(p=>p[0]==q.id&&p[5]);return[q.id,q.n,CAPS[q.id]||[p[3],p[4]]]});
 const RD=JSON.parse(fs.readFileSync(root+'/data/routes.json')),plan=require('./journey.js');const CO=JSON.parse(fs.readFileSync(root+'/data/coasts.json'));
 const cha=(p,n=2)=>{for(let k=0;k<n;k++)p=p.flatMap((a,i)=>{const b=p[(i+1)%p.length];return[[a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75]]});return p};
@@ -185,7 +186,7 @@ cut('<ul class="notes">','</section>',`<ul class="notes">
 <li>The outer sea is cold, stormy and thick with ice. Every realm can keep ships, but most fight on land and few sail far out. That is why the western isles belong to nobody.</li>
 <li>The strip west of Saltgate is contested. Carrick holds the north, and Aurenne the middle and south.</li>
 <li>The middle of the Emberneck, between the customs huts of Aurenne and Qareth, is no man’s land. Other hairline gaps between borders are only the drawing: the nearest realm holds them.</li>
-<li>Oriel’s capital stands around the Eastern Temple. Qareth’s stands on its harbour.</li>
+<li>Each of the five temples has its realm’s capital around it. Qareth’s capital stands on its harbour.</li>
 <li>Most kingdom and house names outside Avastria are still working names.</li>
 <li>The map tables are four equal wedges around a round Centre table. Kingdoms keep their own borders, so some reach onto two tables.</li>
 <li>The Fell Commune, Ashpeak and Saltgate are placeholder names for unplayed realms. Ironford is occupied, and a facilitator runs it.</li>
@@ -278,4 +279,4 @@ for(const n in STRIP){const p=P(n);console.log('strip:',n,Math.round(area(STRIP[
 for(const p of PRV)if(!p[2]||!inMP([p[3],p[4]],p[0]=='isle'?free:k[p[0]]))console.log('province centre outside own realm:',p[1]);
 
 console.log('network: nodes',NET.nodes.length,'edges',NET.edges.length,'far ports',Object.values(NET.places).filter(p=>p.k=='port'&&p.far>4).map(p=>p.name+' '+p.far).join()||'none');
-for(const[a,b]of [['wm','wt'],['ava','wt'],['iro','wt'],['gar','saf'],['gar','ori'],['car','gar'],['vel','cal'],['por','hal'],['saf','qar'],['aur','bra'],['holt','kess'],['ava','mir'],['aur','car']]){const r=['army','wagon','courier'].map(m=>{const j=plan(NET,a,b,{mode:m});return m+' '+j.days.toFixed(0)+'d'});const j=plan(NET,a,b),l=plan(NET,a,b,{by:'land'}),w=plan(NET,a,b,{winter:true});console.log((a+'-'+b).padEnd(9),j.km+'km sea '+j.seaKm,r.join(', '),'| army land',l?l.days.toFixed(0)+'d '+l.km+'km '+[...new Set(l.edges.flatMap(i=>NET.edges[i].r||[]))]:'none','| winter',w?w.days.toFixed(0)+'d':'closed')}
+for(const[a,b]of [['wm','gar'],['ava','gar'],['iro','gar'],['gar','saf'],['gar','ori'],['car','gar'],['vel','cal'],['por','hal'],['saf','qar'],['aur','bra'],['holt','kess'],['ava','mir'],['aur','car']]){const r=['army','wagon','courier'].map(m=>{const j=plan(NET,a,b,{mode:m});return m+' '+j.days.toFixed(0)+'d'});const j=plan(NET,a,b),l=plan(NET,a,b,{by:'land'}),w=plan(NET,a,b,{winter:true});console.log((a+'-'+b).padEnd(9),j.km+'km sea '+j.seaKm,r.join(', '),'| army land',l?l.days.toFixed(0)+'d '+l.km+'km '+[...new Set(l.edges.flatMap(i=>NET.edges[i].r||[]))]:'none','| winter',w?w.days.toFixed(0)+'d':'closed')}

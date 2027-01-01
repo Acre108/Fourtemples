@@ -5,7 +5,7 @@
  "climate": "Wet snow comes off the western sea and settles in the forests. The east is drier and the wind there has nothing to stop it. The north coast is iced in for most of the year. The grain belt lies far from any sea, so its summers are hot but short: about four months without frost, and everybody is busy for all of them.",
  "living": "Timber in the west, ore along the Kingswall, fish and seal on the coasts, and rye and barley from the grain belt. Not much of the country can feed itself, so grain is counted at every stop on its way to somewhere colder. Merit now decides who does the counting. The roads are good, because the Mage Kings needed them for the Draw.",
  "capital": {
-  "d": "Once the seat of the Mage Kings, now of the revolutionary council. The Stolna runs through it, past a long row of plinths with nobody on them."
+  "d": "Capital of the revolutionary council, built round the silent temple by the Draw. A long row of plinths leads up to the steps, with nobody on them."
  },
  "known": {
   "Northern Temple": "Silent since the revolution. The doors are guarded, the floor is swept and the lamps hold no oil.",
@@ -36,7 +36,7 @@
     664,
     195
    ],
-   "d": "Iron pits upstream of the capital, much enlarged since the revolution. The name comes from the ore."
+   "d": "Iron pits upstream of Stolnitsa, much enlarged since the revolution. The name comes from the ore."
   },
   {
    "n": "Mlynarka",
@@ -189,7 +189,7 @@
     697,
     224
    ],
-   "d": "Guards the road south out of the capital. The city garrison sleeps in what were guest bedrooms, eleven to a room, and draws its water from the old kitchen well."
+   "d": "Guards the road south out of Stolnitsa. The garrison sleeps in what were guest bedrooms, eleven to a room, and draws its water from the old kitchen well."
   },
   {
    "n": "Ambarna",
@@ -315,7 +315,7 @@
     713,
     227
    ],
-   "d": "Grows the capital's cabbages on river silt by the Stolna. The pickling sheds run from first frost until the barrels run out."
+   "d": "Grows Stolnitsa's cabbages on river silt by the Stolna. The pickling sheds run from first frost until the barrels run out."
   },
   {
    "n": "Kazarka",
@@ -594,7 +594,7 @@
     738,
     194
    ],
-   "d": "Cuts hay from the Seldra flats in six weeks of hard work. It feeds the capital's horses for the other forty-six."
+   "d": "Cuts hay from the Seldra flats in six weeks of hard work. It feeds Stolnitsa's horses for the other forty-six."
   },
   {
    "n": "Golandeh",
@@ -676,6 +676,15 @@
     246
    ],
    "d": "Potters working river clay on the upper Belka. Medenka buys the crucibles, and the cracked ones edge the gardens."
+  },
+  {
+   "n": "Stolnitsa",
+   "k": "town",
+   "p": [
+    691,
+    211
+   ],
+   "d": "Foundry and market town on the Stolna, where the coast road meets the road to Fell. Ore from Zhelezar is weighed here before it goes west."
   }
  ],
  "rivers": [
@@ -719,7 +728,7 @@
      246.29
     ]
    ],
-   "d": "The capital's river, and its road to the sea by way of the Strela. Its embankments were built by the Draw."
+   "d": "Stolnitsa's river, and its road to the sea by way of the Strela. Its embankments were built by the Draw."
   },
   {
    "n": "Rzhana",
@@ -1452,11 +1461,11 @@
  ],
  "roads": [
   [
-   "Avastria",
+   "Stolnitsa",
    "Zhelezar"
   ],
   [
-   "Avastria",
+   "Stolnitsa",
    "Narodin"
   ],
   [
@@ -1469,10 +1478,10 @@
   ],
   [
    "Brodenka",
-   "Northern Temple"
+   "Avastria"
   ],
   [
-   "Northern Temple",
+   "Avastria",
    "Svechna"
   ],
   [
@@ -1520,7 +1529,7 @@
    "Svechna"
   ],
   [
-   "Avastria",
+   "Stolnitsa",
    "Seldyanka"
   ],
   [
@@ -1552,7 +1561,7 @@
    "Kapustna"
   ],
   [
-   "Avastria",
+   "Stolnitsa",
    "Kapustna"
   ],
   [
@@ -1698,6 +1707,10 @@
   [
    "Zhelezar",
    "Uglinka"
+  ],
+  [
+   "Avastria",
+   "Rosstan"
   ]
  ],
  "filled": 1

@@ -19,7 +19,7 @@ check('source',L.RIV,L.IDS.flatMap(id=>sheets[id].rivers.map(r=>({n:r.n,l:r.pts,
 const h=fs.readFileSync(L.root+'/maps/four-temples-atlas.html','utf8'),i=h.indexOf('const T='),T=JSON.parse(h.slice(i+8,h.indexOf('\n',i)).replace(/;\s*$/,''));const ln=d=>L.rings(d)[0];
 check('atlas',T.riv.map((d,i)=>({n:T.rn[i],l:ln(d)})),L.IDS.flatMap(id=>T.S[id].items.filter(x=>x.path).map(x=>({n:x.n,l:ln(x.path),id}))),L.IDS.flatMap(id=>T.S[id].items.filter(x=>x.g=='marks').map(m=>({...m,id}))),id=>[...T.roads.map(r=>ln(r[1])),...T.S[id].roads.map(ln)],.9);
 // fixed places
-const cap=Object.fromEntries(L.capitals.map(c=>[c[0],c[2]])),T5=L.G.temples;if(dist(cap.ori,T5.e))say('places','Oriel','the city stands at the Eastern Temple',T5.e,dist(cap.ori,T5.e));
+const cap=Object.fromEntries(L.capitals.map(c=>[c[0],c[2]])),T5=L.G.temples;for(const[c,t]of[['ava','n'],['ori','e'],['aur','s'],['gar','w'],['hal','f']])if(dist(cap[c],T5[t]))say('places',L.NAMES[c],'the capital stands at its great temple',T5[t],dist(cap[c],T5[t]));
 const nar=(L.G.names.find(l=>l.n=='The Narrows')||{}).p||L.G.seas['The Narrows'],toll=L.NET.places.nar.p;if(dist(nar,toll)>5)say('places','The Narrows label','should mark the toll strait',toll,dist(nar,toll));
 for(const i of['salt','aur'])if(!T.S[i].items.some(x=>x.n=='The Narrows'))out.push('places: The Narrows is missing from sheet '+i);
 const cf=L.proj(L.NET.places.cf.p,L.RIV.find(r=>r.n=='Iron river').l);if(cf.d>TOL)say('places','Cinder Ford','should sit on the Iron river',cf.q,cf.d);

@@ -24,7 +24,7 @@
   "iro": ["buys", "A forge city with almost no fields. It eats what the West March lets it buy."]
  },
  "provinces": {
-  "Avastria East": "The smallest of the three grain provinces, but the best watered. The Belka keeps its fields cropped every year.",
+  "Avastria": "The smallest of the three grain provinces, but the best watered. The Belka keeps its fields cropped every year.",
   "Avastria Southeast": "The widest fields and the least rain. Half the land rests each year to store water, so it yields no more than its neighbours.",
   "Avastria East 2": "Broad fields with fair soil. About a third lies fallow at any time.",
   "Porthaven": "Barley on the dry plain, watered from wells and springs in the limestone.",
@@ -36,11 +36,11 @@
   "Mirevale": "The autumn food is mostly the eel run. The barley grows on banks of dredged mud.",
   "Brannoch": "Wheat grows wherever a ditch reaches and nowhere else.",
   "Brannoch South": "Wheat grows wherever a ditch reaches and nowhere else.",
-  "Aurenne East": "The temple wheat. It has come in thin since the Sowing Stone began to fade.",
+  "Aurenne": "The temple wheat. It has come in thin since the Sowing Stone began to fade.",
   "Aurenne Southeast": "Black soil that would feed many more. Ash falls and forest keep the farms few, and vines and beans take the best of it.",
   "Velmont East": "Dry grass that lives on wells. The herds have it, and most families fish the Sunken Sea.",
   "Garrow North": "Clearings cut from the forest. They are small, wet and manured by the oxen that plough them.",
-  "Aurenne": "The soil would grow wheat, but the wood belongs to the crown and may not be cleared.",
+  "Aurenne Central": "The soil would grow wheat, but the wood belongs to the crown and may not be cleared.",
   "Oriel Northwest": "Good grass that the Order keeps as wood pasture.",
   "Oriel South": "It could be ploughed. The Order prefers herds, and the rain is thin.",
   "Oriel Southwest": "It could be ploughed. The Order prefers herds, and the rain is thin.",
@@ -50,14 +50,14 @@
  },
  "depends": [
   {"n": "Aurenne on Velmont's food", "main": {"t": "Velmont, harbour to harbour", "a": "velp", "b": "aurp", "by": "sea"}, "alt": [{"t": "Calderon, harbour to harbour", "a": "calp", "b": "aurp", "by": "sea"}, {"t": "Brannoch by road", "a": "bra", "b": "aur", "by": "land"}], "v": "Tension", "d": "Aurenne has other sellers. Calderon would lend it the money as well, and Brannoch is still owed last year's. Neither has food in spring, and Velmont does."},
-  {"n": "Hallowmere on Porthaven's road", "main": {"t": "Porthaven by the Pilgrim Pass", "a": "por", "b": "hal", "by": "land"}, "alt": [], "v": "No way round", "d": "There is no second cart road. Harvest comes in at the start of autumn, so the last carts must leave Porthaven about a month before winter."},
+  {"n": "Hallowmere on Porthaven's road", "main": {"t": "Porthaven by the Pilgrim Pass", "a": "por", "b": "hal", "by": "land"}, "alt": [], "v": "No way round", "d": "There is no second cart road. Harvest comes in at the start of autumn, so the last carts must leave Porthaven about six weeks before winter."},
   {"n": "Qareth on Brannoch's wheat", "main": {"t": "Brannoch by road", "a": "bra", "b": "qar", "by": "land"}, "alt": [{"t": "Velmont by sea, in small ships", "a": "velp", "b": "qar", "by": "sea", "ship": "small"}, {"t": "Dunmere by road", "a": "dun", "b": "qar", "by": "land"}], "v": "Costly choice", "d": "Velmont's food is as quick by sea, but it pays Saltgate at the Narrows and then has to cross the Zarrine Bar in small ships. Brannoch needs the money, so each side has a hold on the other."},
   {"n": "Kessmark on Velmont's food", "main": {"t": "Round by Calderon and Dunmere", "a": "vel", "b": "kess", "by": "land", "via": ["por", "cal", "dun"]}, "alt": [{"t": "Through Ordan and Holt, before the war", "a": "vel", "b": "kess", "by": "land", "via": ["car", "gar", "gg", "holt"]}], "v": "Works", "d": "The way round the war is longer but easier going, and costs no more time than the old road. Cattle walk it, and cheese and salt beef go by cart. Nobody hauls loose grain so far, because the oxen would eat it. Instead, Velmont's grain is sold in Calderon and the price buys southern Dunmere wheat for Kessmark."},
   {"n": "Brannoch on Swordhaven", "main": {"t": "Swordhaven, on Aurenne's coast", "a": "bra", "b": "brap", "by": "land"}, "alt": [{"t": "Calderon's harbour", "a": "bra", "b": "calp", "by": "land"}], "v": "Tension", "d": "Swordhaven opens straight on to the southern ocean, but Aurenne can close it. Calderon's harbour is only a little further, but every ship from there pays at the Narrows."},
   {"n": "The Sunken Sea on Saltgate", "main": {"t": "Calderon to the Narrows", "a": "calp", "b": "salp", "by": "sea", "via": ["nar"]}, "alt": [{"t": "Calderon to Swordhaven by road", "a": "cal", "b": "brap", "by": "land"}], "v": "Costly choice", "d": "There is no other way out by water. Light, dear goods can go overland to Swordhaven and miss the toll. Grain and iron are too heavy for it."},
   {"n": "Saffrane on Oriel's roads", "main": {"t": "Saffrane to Qareth by road", "a": "saf", "b": "qar", "by": "land"}, "alt": [{"t": "Saffrane to Qareth by sea", "a": "safp", "b": "qar", "by": "sea", "via": ["cha"]}], "v": "Costly choice", "d": "The sea is quicker, but it runs through Mirevale's channels. The crown must ask either the Prince-Abbot or the smugglers."},
   {"n": "Carrick on Porthaven's arms", "main": {"t": "Porthaven by road", "a": "por", "b": "car", "by": "land"}, "alt": [{"t": "Calderon by sea, past the Narrows", "a": "calp", "b": "carp", "by": "sea"}], "v": "Costly choice", "d": "Ships are quicker, but Saltgate counts and taxes every crate, so everyone soon knows what Carrick has bought."},
-  {"n": "The West March on the grain belt", "main": {"t": "The Northern Temple to the camp", "a": "nt", "b": "wm", "by": "land"}, "alt": [{"t": "The capital to the camp", "a": "ava", "b": "wm", "by": "land"}], "v": "Works", "d": "Avastria East, the nearest grain province, supplies the front. Ox teams eat part of every load, so a hungry winter in the grain belt is felt in the trenches by spring."},
+  {"n": "The West March on the grain belt", "main": {"t": "The capital to the camp", "a": "ava", "b": "wm", "by": "land"}, "alt": [{"t": "The eastern grain lands, by Stolnitsa", "a": "sto", "b": "wm", "by": "land"}], "v": "Works", "d": "The fields round the capital, the nearest grain country, supply the front. Ox teams eat part of every load, so a hungry winter in the grain belt is felt in the trenches by spring."},
   {"n": "Dunmere and Saffrane on Ashpeak", "main": {"t": "Over the Ashpeak Pass", "a": "dun", "b": "saf", "by": "land", "via": ["ap", "ash"]}, "alt": [{"t": "Round through Oriel", "a": "dun", "b": "saf", "by": "land", "via": ["ori"]}], "v": "Works", "d": "The pass saves little time in good weather and loses it in winter. Ashpeak's real advantage is that it does not ask what is in the cart, and Oriel does."}
  ]
 }

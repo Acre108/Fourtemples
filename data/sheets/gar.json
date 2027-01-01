@@ -1,11 +1,11 @@
 {
  "id": "gar",
  "tagline": "Wet forest, long memories and a temple still burning above a bad shore.",
- "land": "Forest covers the west from the sea to the capital, cut by the Hallen, which runs from the eastern heights to the Western Temple. East of Garrow the trees give way to open grass and the Crown Downs. Bare highlands close the north-east, broken by the Garrow Gap. The Iron river marks most of the north and the Orrin most of the south.",
+ "land": "Forest covers the west, from the capital on its shore to the edge of the downs, cut by the Hallen, which comes down from the eastern heights. East of Cadingwold the trees give way to open grass and the Crown Downs. Bare highlands close the north-east, broken by the Garrow Gap. The Iron river marks most of the north and the Orrin most of the south.",
  "climate": "Rain arrives from the Cold Reach and stays. The western woods are wet all year and foggy in autumn. The downs are drier, with a wind that sheep tolerate better than people. Snow closes the high mines first and leaves them last.",
  "living": "Venison, hides, furs and timber from the west, wool from the downs and iron from the north-east. Grain grows in cleared land in the north and on better soil in the south-east. It is never quite enough, so beef and cheese come up from Velmont at a price everyone in Garrow can quote.",
  "capital": {
-  "d": "Capital of Ordan, at the edge of the forest and the grass. The royal hall has one long table, and seats at it are counted."
+  "d": "Capital of Ordan, wrapped round the burning temple above a bad shore. The royal hall has one long table, and seats at it are counted."
  },
  "known": {
   "Western Temple": "Lit, and visible from the hills by night. Village healers face it when they light their lamps at dusk.",
@@ -154,7 +154,7 @@
    ],
    "fam": "House Garrow",
    "seat": 1,
-   "d": "The king's own castle, where the downs road meets the Cading. He was born here, and the kitchens still send his broth to the capital each morning."
+   "d": "The king's own castle, where the downs road meets the Cading. He was born here, and the kitchens still send his broth to the capital in sealed crocks."
   },
   {
    "n": "Sloegarth",
@@ -201,7 +201,7 @@
     247,
     477
    ],
-   "d": "A went is an old word for a way, and three meet near here: from the temple, the capital and Carrick. Wheelwrights do well."
+   "d": "A went is an old word for a way, and three meet near here: from the capital, Cadingwold and Carrick. Wheelwrights do well."
   },
   {
    "n": "Peatwath",
@@ -391,6 +391,15 @@
     399
    ],
    "d": "Ploughland in the Clearings, named for one enormous stump. The village holds its meetings on top, and there is room for everyone."
+  },
+  {
+   "n": "Cadingwold",
+   "k": "town",
+   "p": [
+    261,
+    455
+   ],
+   "d": "Market town where the forest meets the grass, watered by the Cading. Timber from the west is traded here for wool from the downs."
   }
  ],
  "rivers": [
@@ -520,7 +529,7 @@
      452.08
     ]
    ],
-   "d": "Rises clear from the chalk and waters the capital, where it stops being clear."
+   "d": "Rises clear from the chalk and waters Cadingwold, where it stops being clear."
   },
   {
    "n": "Pell",
@@ -900,7 +909,7 @@
  ],
  "roads": [
   [
-   "Garrow",
+   "Cadingwold",
    "Stonewade"
   ],
   [
@@ -912,7 +921,7 @@
    "Corrowmouth"
   ],
   [
-   "Garrow",
+   "Cadingwold",
    "Guestbridge"
   ],
   [
@@ -928,7 +937,7 @@
    "Merestow"
   ],
   [
-   "Garrow",
+   "Cadingwold",
    "Fleecestow"
   ],
   [
@@ -952,7 +961,7 @@
    "Blackadit"
   ],
   [
-   "Garrow",
+   "Cadingwold",
    "Hurstead"
   ],
   [
@@ -960,11 +969,11 @@
    "Lissenford"
   ],
   [
-   "Western Temple",
+   "Garrow",
    "Skerrow"
   ],
   [
-   "Garrow",
+   "Cadingwold",
    "Cadingholt"
   ],
   [
@@ -992,11 +1001,11 @@
    "Cragwern"
   ],
   [
-   "Western Temple",
+   "Garrow",
    "Hallenward"
   ],
   [
-   "Garrow",
+   "Cadingwold",
    "Threewents"
   ],
   [
@@ -1044,8 +1053,12 @@
    "Orrinhope"
   ],
   [
-   "Western Temple",
+   "Garrow",
    "Pennowen"
+  ],
+  [
+   "Garrow",
+   "Cadingwold"
   ]
  ],
  "filled": 1

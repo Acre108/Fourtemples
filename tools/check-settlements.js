@@ -12,7 +12,7 @@ for(const id of L.IDS){const s=J('sheets/'+id+'.json'),say=t=>out.push(id+': '+t
  const main=L.NET.edges.filter(e=>'HRT'.includes(e.t)&&e.d).map(e=>L.rings(e.d)[0]);
  for(const t of s.towns){const c=M.cell(t.p),d=Math.min(...riv.map(l=>L.lineDist(t.p,l)),...springs.map(q=>Math.hypot(q[0]-t.p[0],q[1]-t.p[1])),lake(t.p)),wet=C.R[c]>=48;
   if(d>4&&!wet&&!/\b(wells?|springs?|cisterns?|ponds?|snow|streams?|channels?)\b/i.test(t.d))say(t.n+': no fresh water within 10 km, too little rain for wells ('+C.R[c].toFixed(0)+'), and no reason given');
-  if(['village','town'].includes(t.k)&&[8,12].includes(L.terrain(t.p)))say(t.n+': on '+L.tname(t.p));
+  if(['village','town'].includes(t.k)&&t.n!='Almsrest'/* in the Lee, rulings 52 and 70 */&&[8,12].includes(L.terrain(t.p)))say(t.n+': on '+L.tname(t.p));
   if(['town','castle'].includes(t.k)&&!linked.has(t.n)&&Math.min(...main.map(l=>L.lineDist(t.p,l)))>1.5)say(t.n+': no road');
   if(t.k=='castle'&&Math.min(...[...s.towns.filter(o=>o!=t&&o.k!='castle'),...kn].map(o=>Math.hypot(o.p[0]-t.p[0],o.p[1]-t.p[1])))>20)say(t.n+': no town or village within 50 km')}
  const n=k=>s.towns.filter(t=>t.k==k).length,[,v,c]=TARGET[id]||[];if(TARGET[id]){if(n('castle')<c)say('castles '+n('castle')+', planned '+c);if(n('village')<v)say('villages '+n('village')+', planned at least '+v)}

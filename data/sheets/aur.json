@@ -5,7 +5,7 @@
  "climate": "Warm and damp, though the Ice Wall is close. Heat rising from the Underfire keeps frost off the fields and fills the winter with fog. Rain comes from the west and thins out towards Brannoch.",
  "living": "Timber, fish and one real stretch of wheat beside the temple. That wheat needs the Sowing Stone, which has been fading since the Northern Temple fell silent. Black soil under the Emberland grows vines and beans. The rest of the bread comes over the Narrows from Velmont, which Aurenne would rather not discuss.",
  "capital": {
-  "d": "The Sovereign rules, judges and leads prayers here. The processions start at the palace steps and end at the temple."
+  "d": "The Sovereign rules, judges and leads prayers here, with the flame burning behind the throne. Processions start at the palace steps and end at the temple."
  },
  "known": {
   "Southern Temple": "Lit, and never out of House Aurel's hands. The Sovereign carries the first sheaf in here at harvest."
@@ -155,7 +155,7 @@
    ],
    "fam": "House Aurel",
    "seat": 1,
-   "d": "The dynasty's own house, on the road south of the capital. Its chapel lamp is lit from the temple flame each winter and carried here on foot."
+   "d": "The dynasty's own house, on the road south of Introit. Its chapel lamp is lit from the temple flame each winter and carried here on foot."
   },
   {
    "n": "Nocturn",
@@ -390,6 +390,15 @@
     914
    ],
    "d": "Black beans grow as high as the eaves on these old flows. The harvest supper has one dish, served eleven ways."
+  },
+  {
+   "n": "Introit",
+   "k": "town",
+   "p": [
+    421,
+    817
+   ],
+   "d": "Timber and harbour-road town halfway between the two coasts. Carts from both harbours meet at its wells before they turn east for the capital."
   }
  ],
  "rivers": [
@@ -822,7 +831,7 @@
  ],
  "roads": [
   [
-   "Aurenne",
+   "Introit",
    "Plainsong"
   ],
   [
@@ -830,11 +839,11 @@
    "Lauds"
   ],
   [
-   "Aurenne",
+   "Introit",
    "Canticle"
   ],
   [
-   "Aurenne",
+   "Introit",
    "Tithebarn"
   ],
   [
@@ -843,7 +852,7 @@
   ],
   [
    "Firstsheaf",
-   "Southern Temple"
+   "Aurenne"
   ],
   [
    "Firstsheaf",
@@ -883,10 +892,10 @@
   ],
   [
    "Procession Bridge",
-   "Southern Temple"
+   "Aurenne"
   ],
   [
-   "Aurenne",
+   "Introit",
    "Candlemas"
   ],
   [
@@ -968,6 +977,10 @@
   [
    "Penitence",
    "Chalice"
+  ],
+  [
+   "Aurenne",
+   "Introit"
   ]
  ],
  "filled": 1

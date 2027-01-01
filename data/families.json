@@ -31,7 +31,7 @@
   {"realm":"por","n":"House Vance"},
   {"realm":"bra","n":"House Ystrad"}
  ],
- "castleProvinces": ["Aurenne","Aurenne East","Brannoch","Calderon","Velmont","Porthaven","Qareth","Saltgate"],
+ "castleProvinces": ["Aurenne","Aurenne Central","Brannoch","Calderon","Velmont","Porthaven","Qareth","Saltgate"],
  "targetsNote": "New towns, new villages and castles planned for each realm (SETTLEMENT-PLAN.md).",
  "targets": {"aur":[4,17,5],"bra":[3,14,4],"cal":[3,14,5],"vel":[2,15,7],"por":[3,14,5],"car":[4,17,4],"gar":[4,18,5],"iro":[0,2,1],"salt":[1,3,1],"hal":[0,10,3],"holt":[1,12,4],"kess":[1,12,3],"ava":[6,39,8],"fell":[2,6,1],"dun":[2,16,5],"ash":[0,2,1],"saf":[3,14,4],"ori":[1,13,5],"qar":[3,20,7],"mir":[5,16,2]}
 }

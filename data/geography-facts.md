@@ -46,14 +46,14 @@ x grows east, y grows south, the centre is 500,500, and one unit is 2.5 km. Heig
 | Qareth (capital) | 757,762 | Qareth | 8 | 11 km | 12 km |
 | Mirevale (capital) | 895,679 | Mirevale | 4 | 71 km | 3 km |
 | Brannoch (capital) | 563,763 | Brannoch | 11 | 165 km | 15 km |
-| Aurenne (capital) | 421,817 | Aurenne | 11 | 101 km | 36 km |
+| Aurenne (capital) | 500,810 | Aurenne | 11 | 114 km | 52 km |
 | Calderon (capital) | 527,653.1 | Calderon | 16 | 108 km | 8 km |
 | Velmont (capital) | 305,699 | Velmont | 12 | 201 km | 1 km |
 | Porthaven (capital) | 427,652 | Porthaven | 6 | 15 km | 11 km |
 | Carrick (capital) | 195,595 | Carrick | 11 | 68 km | 9 km |
-| Garrow (capital) | 261,455 | Garrow | 13 | 177 km | 9 km |
-| Hallowmere (capital) | 500,524 | Hallowmere | 76 | 208 km | 5 km |
-| Avastria (capital) | 691,211 | Avastria | 18 | 182 km | 0 km |
+| Garrow (capital) | 190,500 | Garrow | 16 | 30 km | 30 km |
+| Hallowmere (capital) | 500,500 | Hallowmere | 100 | 203 km | 53 km |
+| Avastria (capital) | 500,190 | Avastria | 13 | 114 km | 48 km |
 
 ## Main rivers
 
@@ -159,11 +159,11 @@ Merchant wagons and ordinary ships.
 
 | Route | km | Days | Days in winter | Tolls |
 |---|---|---|---|---|
-| Beef and cheese for Ordan | 908 | 36 | 47 | none |
+| Beef and cheese for Ordan | 719 | 30 | 39 | none |
 | Food for Kessmark | 1,993 | 80 | 105 | Porthaven |
 | Food across the Narrows | 164 | 6 | 7 | none |
-| Hallowmere's winter stores | 460 | 31 | 44 | Porthaven, Porthaven's Warden |
-| Church tithes to the bank | 756 | 43 | 59 | Porthaven's Warden, Porthaven |
+| Hallowmere's winter stores | 529 | 37 | 52 | Porthaven, Porthaven's Warden |
+| Church tithes to the bank | 825 | 49 | 67 | Porthaven's Warden, Porthaven |
 | Arms and remedies for Carrick | 831 | 33 | 44 | none |
 | The escorted road | 346 | 14 | 18 | none |
 | The toll road | 919 | 37 | 49 | none |
@@ -175,7 +175,7 @@ Merchant wagons and ordinary ships.
 | The Ashpeak crossing | 697 | 41 | 68 | Ashpeak |
 | Ironford's forges | 167 | 8 | 11 | none |
 | Supplies for the West March | 1,665 | 67 | 87 | none |
-| Kessmark wool | 946 | 40 | 56 | none |
+| Kessmark wool | 362 | 17 | 25 | none |
 | Calderon shipping to the ocean | 615 | 11 | 14 | Saltgate |
 
 ## Provinces
@@ -184,11 +184,11 @@ Farmland, grazing and woods are in thousands of km².
 
 | Province | Type | Food a year | Area | Farmland | Grazing | Woods | Rain | Frost-free months | Shore km |
 |---|---|---|---|---|---|---|---|---|---|
-| Avastria (capital) | mine | 6 | 42.2 | 4.4 | 23.2 | 0 | 35 | 3.7 | 0 |
+| Avastria Northeast | mine | 6 | 42.2 | 4.4 | 23.2 | 0 | 35 | 3.7 | 0 |
 | Avastria West March 2 | forest | 6 | 33.7 | 0.9 | 1.3 | 14.5 | 283 | 4.1 | 420 |
 | Avastria North 3 | fishing | 16 | 56.2 | 0 | 0.6 | 3.1 | 177 | 3 | 258 |
 | Avastria Southwest | mine | 6 | 43.2 | 0 | 14.1 | 15.6 | 129 | 4.1 | 0 |
-| Avastria East | breadbasket | 30 | 43.4 | 12.3 | 24.3 | 8.6 | 60 | 3.5 | 0 |
+| Avastria (capital) | breadbasket | 30 | 43.4 | 12.3 | 24.3 | 8.6 | 60 | 3.5 | 0 |
 | Avastria East March 2 | mine | 6 | 51.6 | 0.6 | 30.2 | 0 | 26 | 3.9 | 163 |
 | Avastria North 2 | forest | 6 | 56.6 | 0 | 5.5 | 8.3 | 81 | 3.2 | 88 |
 | Avastria Northwest | forest | 6 | 33.1 | 0 | 0.8 | 29 | 148 | 3.7 | 23 |
@@ -237,12 +237,12 @@ Farmland, grazing and woods are in thousands of km².
 | Brannoch South | grain | 24 | 29.9 | 10.9 | 12.8 | 0 | 51 | 9.5 | 0 |
 | Brannoch Northwest | grain | 24 | 38.3 | 18 | 5.8 | 29.3 | 233 | 8.5 | 5 |
 | Brannoch East | mine | 6 | 19.1 | 12.3 | 14.2 | 0 | 238 | 8.1 | 5 |
-| Aurenne (capital) | forest | 6 | 66.4 | 40.8 | 16.9 | 49.4 | 177 | 9.9 | 423 |
+| Aurenne Central | forest | 6 | 66.4 | 40.8 | 16.9 | 49.4 | 177 | 9.9 | 423 |
 | Aurenne Far East | fishing | 16 | 29.2 | 15.2 | 5.6 | 21.2 | 146 | 10.4 | 600 |
 | Aurenne Northwest | forest | 6 | 21.4 | 9.7 | 0.8 | 20.6 | 239 | 9.4 | 298 |
 | Aurenne Southeast | fishing | 16 | 63.3 | 28.1 | 13.8 | 36.4 | 230 | 10.5 | 885 |
 | Aurenne West | fishing | 16 | 20.5 | 7.1 | 1 | 13.9 | 313 | 10.5 | 618 |
-| Aurenne East | grain | 24 | 51.2 | 32.6 | 31.3 | 6.6 | 96 | 10.1 | 403 |
+| Aurenne (capital) | grain | 24 | 51.2 | 32.6 | 31.3 | 6.6 | 96 | 10.1 | 403 |
 | Calderon (capital) | grain | 24 | 17 | 7.3 | 5.3 | 6.6 | 95 | 7.5 | 0 |
 | Calderon West | grain | 24 | 15.9 | 6 | 6 | 1.9 | 109 | 7 | 125 |
 | Calderon Northeast | mine | 6 | 14.9 | 6.6 | 9.8 | 0 | 56 | 6.1 | 0 |
@@ -262,11 +262,11 @@ Farmland, grazing and woods are in thousands of km².
 | Carrick Far Northeast | grain | 24 | 24.7 | 14 | 9.8 | 14.9 | 70 | 6.8 | 128 |
 | Carrick Southwest | grain | 24 | 30 | 15.7 | 3 | 27 | 259 | 8.1 | 170 |
 | Carrick Northeast | grain | 24 | 26.2 | 13.7 | 10.9 | 15.3 | 111 | 7 | 0 |
-| Garrow (capital) | hunting | 12 | 22.3 | 10.7 | 4.6 | 17.7 | 72 | 5.7 | 0 |
+| Garrow Central | hunting | 12 | 22.3 | 10.7 | 4.6 | 17.7 | 72 | 5.7 | 0 |
 | Garrow Northeast | mine | 6 | 41.4 | 25.2 | 32.4 | 2.1 | 135 | 4.9 | 0 |
 | Garrow West | hunting | 12 | 43.7 | 14.5 | 0.1 | 43.6 | 207 | 5.7 | 125 |
 | Garrow Southeast | grain | 24 | 45.9 | 28.7 | 22.1 | 23.7 | 79 | 6.1 | 0 |
-| Garrow Southwest | forest | 6 | 27.2 | 6.4 | 1.1 | 23.3 | 240 | 6 | 60 |
+| Garrow (capital) | forest | 6 | 27.2 | 6.4 | 1.1 | 23.3 | 240 | 6 | 60 |
 | Garrow North | grain | 24 | 27.1 | 10.8 | 4.5 | 21.2 | 120 | 5.6 | 50 |
 | Fell Commune (capital) | hunting | 12 | 35.3 | 0 | 6.1 | 0 | 57 | 2.9 | 105 |
 | Fell Commune Northwest | fishing | 16 | 15.7 | 0 | 0.1 | 0 | 90 | 2.6 | 85 |
