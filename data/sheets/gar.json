@@ -1,11 +1,11 @@
 {
  "id": "gar",
- "tagline": "Wet forest, long memories and a temple still burning above a bad shore.",
- "land": "Forest covers the west, from the capital on its shore to the edge of the downs, cut by the Hallen, which comes down from the eastern heights. East of Cadingwold the trees give way to open grass and the Crown Downs. Bare highlands close the north-east, broken by the Garrow Gap. The Iron river marks most of the north and the Orrin most of the south.",
+ "tagline": "Timber, iron and blue-green fire, round a temple still burning above a bad shore.",
+ "land": "Forest covers the west, from the capital on its shore to the edge of the downs, cut by the Hallen. East of Cadingwold the trees give way to open grass and the Crown Downs. Bare highlands close the north-east, broken by the Garrow Gap. The Iron river marks most of the north and the Orrin most of the south. Hillforts of timber, iron and stone watch the roads between, each with a small blue-green fire of its own.",
  "climate": "Rain arrives from the Cold Reach and stays. The western woods are wet all year and foggy in autumn. The downs are drier, with a wind that sheep tolerate better than people. Snow closes the high mines first and leaves them last.",
- "living": "Venison, hides, furs and timber from the west, wool from the downs and iron from the north-east. Grain grows in cleared land in the north and on better soil in the south-east. It is never quite enough, so beef and cheese come up from Velmont at a price everyone in Garrow can quote.",
+ "living": "Venison, hides, furs and timber from the west, wool from the downs and iron from the north-east. The iron straps the long halls, caps the towers and keeps three foundries lit in the capital. Grain grows in the north and on better soil in the south-east. It is never quite enough, so beef and cheese come up from Velmont at a price everyone in Garrow can quote.",
  "capital": {
-  "d": "Capital of Ordan, wrapped round the burning temple above a bad shore. The royal hall has one long table, and seats at it are counted."
+  "d": "Capital of Ordan, round the burning temple. Foundries, wired pylons and rune stones stand inside an iron-bound wall. Seats at the royal hall's one long table are counted."
  },
  "known": {
   "Western Temple": "Lit, and visible from the hills by night. Village healers face it when they light their lamps at dusk.",
@@ -255,7 +255,7 @@
     252,
     489
    ],
-   "d": "Oak woods and pig pasture around a deep well. Couples and traders stop here for witnesses on the way to swear at the Hand Stone."
+   "d": "Oak woods and pigs round a deep well. Its people came from Penhallen, and no window faces the mountain. Couples stop here for witnesses on the way to the Hand Stone."
   },
   {
    "n": "Rushgill",
@@ -735,7 +735,7 @@
     508
    ],
    "r": 13,
-   "d": "Oak forest between the Hallen and the Orrin. Bargains made under its trees are held to be binding."
+   "d": "Oak forest between the Hallen and the Orrin. Bargains under its trees are binding, a custom from the years when nobody would sign a paper that a priest might read."
   },
   {
    "n": "The Horse Leas",
@@ -770,6 +770,15 @@
  ],
  "marks": [
   {
+   "n": "Penhallen",
+   "k": "crater",
+   "p": [
+    270,
+    486
+   ],
+   "d": "A drowned crater in a ruined town. Hallowmere's fire fell here 520 years ago, after the town chose its own bishop. Ordanic children are told not to point at the mountain."
+  },
+  {
    "n": "Lamp Knowe",
    "k": "peak",
    "p": [
@@ -803,7 +812,7 @@
     262,
     478
    ],
-   "d": "A standing stone, shoulder high and worn smooth on one side by people swearing to it."
+   "d": "A standing stone, shoulder high and worn smooth on one side by people swearing to it. It stood at the edge of Penhallen, and the side facing the mountain is black glass."
   },
   {
    "n": "Antler Falls",

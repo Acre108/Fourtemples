@@ -3,3 +3,4 @@ data/renders/
 *.tmp
 maps/tiny/
 maps/architecture/
+maps/tiny-chunks.json

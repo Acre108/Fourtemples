@@ -185,7 +185,7 @@
     772,
     440
    ],
-   "d": "Foresters who fence the Royal Chase and feed its deer in hard winters. In other winters, their neighbours note, the smoke smells of venison."
+   "d": "Foresters who fence the Royal Chase and feed its deer in hard winters. They won't fence Khamushaveh. At dusk every house puts its lamps out and nobody faces west."
   },
   {
    "n": "Chaharsuveth",
@@ -598,7 +598,7 @@
     444
    ],
    "r": 13,
-   "d": "Old forest kept for the king's hunt. The deer have done well out of the crown's finances."
+   "d": "Old forest kept for the king's hunt. It grew over the fields of Khamushaveh, and no king has ever ridden as far as the ruins."
   },
   {
    "n": "The Marriage Portion",
@@ -642,6 +642,15 @@
   }
  ],
  "marks": [
+  {
+   "n": "Khamushaveh",
+   "k": "crater",
+   "p": [
+    785,
+    456
+   ],
+   "d": "Place of Silence, a city of scholars who taught that the gods had stopped speaking. Hallowmere's fire answered them 430 years ago. Deer graze in the lecture halls."
+  },
   {
    "n": "Bridge of Eleven Bows",
    "k": "bridge",

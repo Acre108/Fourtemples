@@ -1,11 +1,11 @@
 {
  "id": "ori",
- "tagline": "Wide grass, slow water and a temple that has never said a word.",
+ "tagline": "Wide grass, slow water and stepped temples that have never said a word.",
  "land": "Oriel is one great plain, tilted gently east. The Selath crosses it from Dunmere to the sea and collects nearly every stream on the way. There is woodland in the north and north-west, and low downs in the south that pass for hills. East of the capital the ground sinks into fens, and beyond them a flat headland pokes into the eastern sea. The north-west corner touches the Glass Sea.",
  "climate": "Mild, with long skies and little shelter. Most of the rain has fallen by the time the west wind arrives, so the grass lives on rivers and dew. The fens make their own weather, which is fog.",
- "living": "Cattle, butter and cheese from the Order's herds, sold as far as Saffrane. The coast and the Glass Sea give fish, the fens give reeds and eels, and the north-west gives timber. The Order pays no tax to the crown, and spends the difference on hospitals, bridges and the Witchfinder.",
+ "living": "Cattle, butter and cheese from the Order's herds, sold as far as Saffrane. The coast and the Glass Sea give fish, the fens give reeds and eels, and the north-west gives timber. River mud makes brick for the stepped temples, one to every town. The Order pays no tax to the crown, and spends the difference on hospitals, bridges and the Witchfinder.",
  "capital": {
-  "d": "The city that grew up round the Silent Temple, and seat of the Prince-Abbot. Its bells have wooden clappers, and its markets trade by hand signs until noon."
+  "d": "Seat of the Prince-Abbot, round the Silent Temple. Eight brick temples stand about it on stone paving, unlit. Bells are wooden, and markets use hand signs until noon."
  },
  "known": {
   "Eastern Temple": "Dark in every record there is. Monks sweep the steps in felt slippers, and nobody has ever been asked to sing."

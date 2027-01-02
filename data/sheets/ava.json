@@ -333,7 +333,7 @@
     654,
     188
    ],
-   "d": "Charcoal for the Zhelezar furnaces. The nearest trees went long ago, so the wood now comes in by sledge."
+   "d": "Charcoal for the Zhelezar furnaces. The nearest trees went long ago, so wood comes in by sledge, the long way round Gorelets. Drivers won't cross the burnt ground."
   },
   {
    "n": "Nerpino",
@@ -1276,6 +1276,15 @@
   }
  ],
  "marks": [
+  {
+   "n": "Gorelets",
+   "k": "crater",
+   "p": [
+    667,
+    170
+   ],
+   "d": "Burnt Place. Hallowmere's fire fell 480 years ago, over unpaid tithes, and nobody kept the town's real name. Spruce has the streets. Sledge drivers go by without talking."
+  },
   {
    "n": "Golova",
    "k": "peak",

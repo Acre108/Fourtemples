@@ -9,6 +9,10 @@ When
  | What happened
  | Who tells it differently
  | 
+520 to 340 years ago
+ | Fire from the summit at Hallowmere destroys five towns that defied it: Penhallen, Gorelets, Khamushaveh, Sukhtaneh and Tollminster. It has not been seen since.
+ | Most people call it the wrath of the gods. A few scholars suspect the High Church itself, and wonder if it still works.
+ | 
 About 300 years ago
  | Bohgaria seizes the Western Temple, holds it for nine years and marches on the Southern. An alliance throws it back. The Accord of the Summit rules that no one may command all four cardinal temples, and the Custodians are set to guard it.
  | Ordan remembers the Nine Winters. The exiles would rather it didn’t come up.
@@ -57,6 +61,8 @@ This winter
  | 
 
 ## New ideas worth checking
+
+- The five burnt towns, with their dates and offences, are new. Nobody knows whether the High Church can still do it.
 
 - Ordan is only forty years old, and the dying king made it himself. That raises the stakes when he goes.
 

@@ -268,7 +268,7 @@
     335,
     678
    ],
-   "d": "The downs' flocks are washed and clipped here in early summer. Shearers are paid by the fleece and fed by the hour."
+   "d": "The downs' flocks are washed and clipped here in early summer. Children learn to count the seconds after a flash on the mountain, though nobody alive has seen one."
   },
   {
    "n": "Newhearth",
@@ -742,6 +742,15 @@
  ],
  "marks": [
   {
+   "n": "Tollminster",
+   "k": "crater",
+   "p": [
+    312,
+    676
+   ],
+   "d": "The last town struck, 340 years ago, for shutting its gates to the tithe carts. The minster door still stands with nothing behind it. Farmers leave a loaf there."
+  },
+  {
    "n": "The Burnt Carts",
    "k": "ruin",
    "p": [
@@ -784,7 +793,7 @@
     319,
     667
    ],
-   "d": "Cool chalk tunnels holding forty thousand cheeses. The oldest is older than the Compact and is not for sale."
+   "d": "Cool chalk tunnels holding forty thousand cheeses, first dug as shelters after Tollminster. The oldest cheese is older than the Compact and is not for sale."
   },
   {
    "n": "Ladle Falls",

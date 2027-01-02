@@ -12,9 +12,9 @@ Start on the high plain between the Kingswall and Hallowmere. Holt of Varn, Kess
 
 Follow the Kessen into the Glass Sea. The lake stands above the Selath, which receives its outflow through the Glasswater. The plateau gives the Kessen the height it needs to feed the lake in turn. One decision about drainage has given three countries a common landscape. That is the most successful change to come out of the [elevation review](GEOGRAPHY-PLAN.md#stage-3--establish-elevation-and-drainage).
 
-The symmetry of the temples helps here. Each cardinal temple stands 775 kilometres from the Fifth. A traveller still faces a different journey in every direction. The Western Temple has a rocky approach by sea. Oriel has grown around the Eastern Temple on an open plain. At the centre, the Custodians live on a sheltered shelf below the summit, with the Almswater close by.
+The symmetry of the temples helps here. Each cardinal temple stands 775 kilometres from the High Church. A traveller still faces a different journey in every direction. The Western Temple has a rocky approach by sea. Oriel has grown around the Eastern Temple on an open plain. At the centre, the Custodians live on a sheltered shelf below the summit, with the Almswater close by.
 
-I would keep the Glass Sea almost perfectly round and leave some mystery around Hallowmere. The fallen star and the Fifth Temple’s role in shaping the mountain remain proposed explanations. The river system works whichever stories the inhabitants believe.
+I would keep the Glass Sea almost perfectly round and leave some mystery around Hallowmere. The fallen star and the High Church’s role in shaping the mountain remain proposed explanations. The river system works whichever stories the inhabitants believe.
 
 ## What spring reveals about power
 

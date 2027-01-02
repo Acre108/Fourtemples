@@ -2,7 +2,7 @@
 
 Current figures, measured from the map and its models by `node tools/facts.js`. Do not edit by hand. `node tools/check-all.js` fails if this file is out of date. The figures for the original map are in [geography-facts-original-map.md](geography-facts-original-map.md).
 
-x grows east, y grows south, the centre is 500,500, and one unit is 2.5 km. Heights are relative: the sea is 0 and the Fifth Temple 100. Rain is on a scale where 38 is enough for wheat without a river. Rulings are in [decisions.md](decisions.md); a figure here can still rest on a proposal.
+x grows east, y grows south, the centre is 500,500, and one unit is 2.5 km. Heights are relative: the sea is 0 and the High Church 100. Rain is on a scale where 38 is enough for wheat without a river. Rulings are in [decisions.md](decisions.md); a figure here can still rest on a proposal.
 
 ## Realms
 
@@ -37,7 +37,7 @@ x grows east, y grows south, the centre is 500,500, and one unit is 2.5 km. Heig
 | Eastern Temple | 810,500 | Oriel | 11 | 209 km | 10 km |
 | Southern Temple | 500,810 | Aurenne | 11 | 114 km | 52 km |
 | Western Temple | 190,500 | Garrow | 16 | 30 km | 30 km |
-| Fifth Temple | 500,500 | Hallowmere | 100 | 203 km | 53 km |
+| The High Church | 500,500 | Hallowmere | 100 | 203 km | 53 km |
 | Holt of Varn (capital) | 375,347 | Holt of Varn | 26 | 208 km | 6 km |
 | Kessmark (capital) | 511,313 | Kessmark | 33 | 336 km | 13 km |
 | Dunmere (capital) | 621,371 | Dunmere | 24 | 161 km | 6 km |

@@ -1,23 +1,86 @@
 {
- "note": "May a priest marry? One of the central questions that separate the branches of the faith (ruling 67). The branches' answers are proposed. The id is the value of vows in houses.json. free: 1 if someone in this branch's orders may marry.",
+ "note": "The two churches and the smaller ones. 'sides' are the five churches, 'tenets' what the two big ones disagree about, 'history' how they parted. 'people' gives each country's believers in the order of 'sides', out of 100; 'local' does the same for provinces that differ from their country. tools/check-faith.js holds the world total to about 60, 30 and 10. 'branches' are their answers on married priests (ruling 67); the id is the value of vows in houses.json, and free is 1 if someone in those orders may marry. All of it is proposed unless decisions.md says otherwise.",
+ "sides": [
+  {"id":"summit","n":"The High Church","call":"High Church","folk":"Conclavists","c":"#e6bd4a","size":"high","d":"The church of the mountain, named after the great building at its summit and led by the Pontiff and the Conclave at Hallowmere. Aurenne keeps its own customs inside it."},
+  {"id":"hearth","n":"The Hearth Church","call":"Hearth","folk":"Hearthfolk","c":"#cf5638","size":"low","d":"The low church. Priests marry, services are in the language of the village and every house keeps its own lamp. Its two wings are the Western Rite, which has a pontiff, and the Plain Parishes, which want none."},
+  {"id":"quiet","n":"The Quiet Order","call":"Quiet Order","folk":"the Quiet","c":"#4d86b0","size":"small","d":"Oriel's monks. The gods chose silence in the East and meant it, so magic is a trespass."},
+  {"id":"crown","n":"The Crown Rite","call":"Crown Rite","folk":"Crown Rite","c":"#9a68c4","size":"small","d":"What is left of the Mage Kings' own church, now in exile in Holt. It holds that mages are born ordained."},
+  {"id":"landing","n":"The Landing","call":"Landing","folk":"Landing folk","c":"#45ab94","size":"small","d":"Boat chapels of the isles. They have no clergy and no creed beyond taking people in, and nobody is asked what they believed before."}
+ ],
+ "tenets": [
+  {"q":"Who stands before the gods","summit":"The priest stands between the people and the flame.","hearth":"Anyone may light a lamp and pray. A priest is a neighbour with a duty."},
+  {"q":"Who leads","summit":"The Pontiff and the Conclave, for the whole world.","hearth":"The parish chooses its priest. The Western Rite also has a pontiff, and the Plain Parishes want none."},
+  {"q":"May a priest marry","summit":"No. A priest belongs to all the temples, and heirs would turn an office into an inheritance.","hearth":"Yes. Someone who may not make the greatest oath of all has no business hearing other people's."},
+  {"q":"Magic","summit":"For it, in the right hands. The gift is a calling, so mages rise high and spells are worked at the altar under licence.","hearth":"Against it in worship and in rule. A gift is not a rank. The Western Rite allows village healers, and the Plain Parishes allow nobody."},
+  {"q":"The language of worship","summit":"The old temple tongue, sung by trained clergy.","hearth":"Whatever the village speaks, read aloud, with lessons for anyone who wants to read it for themselves."},
+  {"q":"The tithe","summit":"Sent up to Hallowmere, which shares it out again.","hearth":"Kept in the parish, counted in public, and spent on the poor first."},
+  {"q":"The building","summit":"The best that can be built. Gold, height and light teach what words cannot.","hearth":"A plain room with a lamp and benches. What was spent on a dome was not spent on bread."},
+  {"q":"Crowns and mage rulers","summit":"A ruler may be consecrated. Aurenne's sovereign is high priest as well.","hearth":"A ruler is a layman with a job. Nobody rules by gift or by blessing."},
+  {"q":"Why the Northern Temple went dark","summit":"A crime. Ordained hands were driven away from the flame.","hearth":"A judgement. Priests blessed the Draw, and the flame was fed with people."},
+  {"q":"Defending the temples","summit":"By law, through the Accord. The Conclave would not call a crusade.","hearth":"Divided. The Western Rite would die for the flame, and the Plain Parishes say a lamp at home does as well."}
+ ],
+ "history": [
+  {"when":"520 to 340 years ago","d":"The Five Fires. Five towns that defied Hallowmere are destroyed from the summit, one after another: Penhallen, Gorelets, Khamushaveh, Sukhtaneh and Tollminster. Most people call it the wrath of the gods, and nobody defies the High Church openly again for a very long time."},
+  {"when":"160 years ago","d":"The Famine Tithe. Villages starve in Velmont beside loaded tithe carts. Farmers who have burned the carts start to hold their own services and keep their own tithe."},
+  {"when":"For generations","d":"Hallowmere's priests bless the Draw in Bohgaria. In Kessmark people still go to temple, but the first Plain Parishes meet round the Draw Boards."},
+  {"when":"Two years ago","d":"The Iron Revolution. The mage clergy lose the north, and Plain Parishes spread behind the army through Avastria without being asked to."},
+  {"when":"This winter","d":"The Winter Schism. The Conclave refuses a crusade for the Western Temple. The western clergy walk out, raise a pontiff and give the low church a crown to stand behind."}
+ ],
+ "people": {
+  "hal":[97,2,1,0,0],"aur":[95,4,1,0,0],"bra":[93,6,1,0,0],"salt":[76,20,0,0,4],"cal":[79,18,1,0,2],"por":[76,20,2,0,2],"vel":[43,54,1,0,2],
+  "gar":[27,70,0,3,0],"car":[23,77,0,0,0],"iro":[30,68,0,2,0],"holt":[36,22,0,42,0],"kess":[31,67,0,2,0],"ava":[37,57,1,5,0],"fell":[45,51,0,4,0],
+  "dun":[69,28,3,0,0],"ash":[92,6,2,0,0],"saf":[86,3,11,0,0],"ori":[28,1,70,0,1],"qar":[88,4,5,0,3],"mir":[49,15,4,0,32],"isle":[50,30,0,0,20]
+ },
+ "local": {
+  "Garrow Southeast":[44,55,0,1,0],"Carrick Far Southwest":[58,42,0,0,0],"Carrick Far Northeast":[40,60,0,0,0],
+  "Velmont Northwest":[25,74,0,0,1],"Velmont South":[57,41,0,0,2],"Velmont East":[52,46,0,0,2],
+  "Avastria West March":[24,74,0,2,0],"Avastria West March 2":[24,74,0,2,0],"Avastria East March":[82,10,8,0,0],"Avastria East March 2":[82,10,8,0,0],"Avastria":[33,60,1,6,0],
+  "Kessmark South":[41,58,0,1,0],"Holt of Varn":[30,16,0,54,0],"Dunmere Northwest":[50,48,2,0,0],"Dunmere Southeast":[66,20,14,0,0],"Dunmere Southwest":[80,18,2,0,0],
+  "Saffrane South":[72,2,26,0,0],"Qareth North":[72,3,24,0,1],"Porthaven Northwest":[58,40,0,0,2],"Aurenne Northwest":[78,21,0,0,1]
+ },
+ "realms": {
+  "hal":{"st":"summit","d":"Seat of the Pontiff and the Conclave, and home of the High Church. Since the winter it guards beds for western clergy and refuses to call them clergy."},
+  "aur":{"st":"summit","d":"In the High Church on its own terms. The sovereign is high priest and temple clergy are expected to marry, by a privilege older than the rule against it."},
+  "bra":{"st":"summit","d":"Follows Aurenne, with less ceremony. Chaplains march with the companies and need only their commander's leave to marry."},
+  "salt":{"st":"summit","d":"Kept the High Church when it left Aurenne and stopped sending the tithe. Every church of the world has a chapel somewhere on the quays."},
+  "cal":{"st":"summit","d":"Banks the tithes of the High Church, so it stays loyal and very well informed. Guild halls are quietly rented to Hearth preachers."},
+  "por":{"st":"summit","d":"Pilgrims to Hallowmere pay for the city, so it keeps the High Church. Hearth travellers get the same soup at the same price."},
+  "vel":{"st":"split","d":"The low church began here, beside the burnt tithe carts. The Commonwealth will not choose, and many villages have a parish of each kind."},
+  "gar":{"st":"hearth","d":"Shelters the pontiff of the Western Rite, who is the king's brother. Both of them are mages, which the plainer Hearthfolk find hard to explain."},
+  "car":{"st":"hearth","d":"Western Rite almost to a village, except in the south, where the Serevani farms keep the High Church. The levies pray in their own words."},
+  "iro":{"st":"hearth","d":"The forge districts went over to the Western Rite with the rest of the west. Avastria's garrison lets them meet and writes down who came."},
+  "holt":{"st":"crown","d":"The exiled court keeps the Crown Rite, and the Mage Queen still licenses its priests. The shepherds were High Church before it arrived and mostly still are."},
+  "kess":{"st":"hearth","d":"The home of the Plain Parishes. Priests are elected like anyone else, and no mage may speak at a service. People remember who blessed the Draw."},
+  "ava":{"st":"none","d":"Takes no side. The state registers every church and funds none. But Hearth parishes ask for no mages, gold or tithe abroad, so they get their permits first."},
+  "fell":{"st":"none","d":"The Commune leaves worship to each village. Most gather in the bathhouse or the school, since those are warm, and that has made them Hearthfolk."},
+  "dun":{"st":"none","d":"Faith is a private matter and every church is audited alike. Most people are High Church, and the engineers' towns lean to the Hearth."},
+  "ash":{"st":"summit","d":"High Church by habit. The prince has asked both sides what they would pay to use the road, and has had one answer."},
+  "saf":{"st":"summit","d":"The crown is High Church and seats an archbishop in the Conclave. It admires the Quiet Order, which it once gave its lands, and cannot tax."},
+  "ori":{"st":"quiet","d":"The Quiet Order rules here. High Church priests are made welcome if they leave their magic and most of their music at the gate."},
+  "qar":{"st":"summit","d":"High Church, with a licensed mage at the larger altars. The guild insists on it and the Quiet Order keeps a list of their names."},
+  "mir":{"st":"split","d":"People brought every church there is, and then stopped asking. The Landing has grown up between them in boat sheds and net lofts."}
+ },
  "branches": [
-  {"id":"great","n":"The Great Church","where":"Hallowmere, the Conclave, and most parishes of the centre and east","a":"No","free":0,
+  {"id":"great","n":"The High Church","where":"Hallowmere, the Conclave, and most parishes of the centre, south and east.","a":"No","free":0,
    "why":"A priest serves all the temples, so no single house may have a claim on one. A married priest has heirs, and heirs would turn a temple into an inheritance, which the Accord of the Summit exists to prevent.",
    "edge":"A widow or widower may take vows and keep their children, as Prince-Priest Eusebius did. To marry, a priest must first give up every office. Everyone who sits in the Conclave is held to this rule, whatever is done at home."},
-  {"id":"west","n":"The Western Rite","where":"Garrow and Carrick","a":"Yes","free":1,
-   "why":"An oath is sworn aloud with a hand on the listener's shoulder. Someone who may not make the greatest oath of all has no business hearing other people's.",
-   "edge":"Village priests in the west kept spouses for generations and paid the Conclave a fine for it. Since this winter's break they pay nothing, and even the pontiff may marry. The Great Church calls these marriages void and the children illegitimate, so an inheritance can depend on who is judging it."},
-  {"id":"south","n":"The Temple of Aurenne","where":"Aurenne, and Brannoch with less ceremony","a":"They should","free":1,
+  {"id":"south","n":"The Temple of Aurenne","where":"Aurenne, and Brannoch with less ceremony. Part of the High Church, by old privilege","a":"They should","free":1,
    "why":"The blessing passes by blood. The sovereign is high priest, so an unmarried one is a danger to the harvest, and a childless one is worse.",
    "edge":"Temple clergy need the sovereign's leave to marry. Brannoch's chaplains need only their commander's, and the service takes about four minutes. The Archbishop of the South took the Conclave's vow in order to sit there, and is the one senior priest in Aurenne who may not marry."},
+  {"id":"west","n":"The Western Rite","where":"Garrow, Carrick and Ironford. The larger wing of the Hearth Church","a":"Yes","free":1,
+   "why":"An oath is sworn aloud with a hand on the listener's shoulder. Someone who may not make the greatest oath of all has no business hearing other people's.",
+   "edge":"Village priests in the west kept spouses for generations and paid the Conclave a fine for it. Since this winter's break they pay nothing, and even the pontiff may marry. The High Church calls these marriages void and the children illegitimate, so an inheritance can depend on who is judging it."},
+  {"id":"plain","n":"The Plain Parishes","where":"Kessmark, Avastria, the Fell Commune and much of Velmont. The other wing of the Hearth Church","a":"Yes, like anyone","free":1,
+   "why":"A priest is a citizen whom the parish has chosen, and needs nobody's leave. Choosing one with a family is thought sensible, since they know what things cost.",
+   "edge":"Avastria registers the marriage and leaves out the word priest. Velmont's High Church parishes look away when their own clergy do the same."},
+  {"id":"crown","n":"The Crown Rite","where":"The exiled court in Holt of Varn","a":"By licence","free":1,
+   "why":"The Mage Kings let priests marry by royal licence, and sold the licences. Mages are born ordained, so a priest's marriage is a matter for the crown.",
+   "edge":"The High Church objected for centuries and took a share. The Mage Queen still issues licences, though there are fewer buyers."},
   {"id":"quiet","n":"The Quiet Order","where":"Oriel","a":"Never","free":0,
    "why":"In the East the gods made no promises. A wedding is a promise spoken aloud, so the Order's members do not make one.",
    "edge":"Vows are for life, and there is no leaving to marry. Prince-Abbots therefore come from House Solenne by way of nephews and nieces, which makes the marriages of the unvowed Solennes a matter of state."},
-  {"id":"north","n":"The northern parishes","where":"Kessmark, Holt of Varn and the lands Avastria holds","a":"Disputed","free":1,
-   "why":"The Mage Kings let priests marry by royal licence, and sold the licences. The Great Church objected and took a share.",
-   "edge":"In Holt the Mage Queen still issues licences. Kessmark's Assembly says a priest is a citizen and needs nobody's leave. Avastria registers the marriage and leaves out the word priest."},
-  {"id":"vale","n":"The Vale parishes","where":"Velmont, Calderon and Porthaven","a":"Undecided","free":0,
-   "why":"The Vale keeps the Great Church's rule on paper. Many of its villages grew up under Aurenne, and still expect the priest to have a family.",
-   "edge":"Velmont's parishes look away, Calderon's draw up a contract that avoids the word marriage, and Porthaven asks which side of the pass the couple came from. Each side of the schism would like the Vale to choose."}
+  {"id":"landing","n":"The Landing","where":"Mirevale and a few harbours","a":"No priests","free":1,
+   "why":"Nobody is ordained. Whoever owns the boat shed holds the lamp, and their marriage is their own business.",
+   "edge":"The Landing will marry a priest of any other church, and does not write down which one."}
  ]
 }

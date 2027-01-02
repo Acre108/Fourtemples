@@ -115,7 +115,7 @@ G.bmix={};G.tmix={};G.box={};for(const i in k){const q=k[i].flatMap(p=>p[0]),b=[
 G.land=toD(land);{const b=[[664,838],[683,838],[683,856],[664,856]],m=pc.difference(pc.intersection(land,poly(b)),...Object.values(k)),ar=r=>Math.abs(r.reduce((s,p,i)=>{const q=r[(i+1)%r.length];return s+p[0]*q[1]-q[0]*p[1]},0)/2);m.sort((a,b)=>ar(b[0])-ar(a[0]));G.noman=toD([m[0]])}// the strip on the Emberneck that neither side holds
 G.k=Object.fromEntries(Object.entries(k).map(([a,b])=>[a,toD(b)]));G.bio=bio.map(toD);G.hills=toD(hills);G.fens=toD(pc.union(bio[9],bio[15]));G.rivers=rivers.map(lineD);G.mtn=mtn;
 const CN=JSON.parse(fs.readFileSync(root+'/data/coasts.json'));G.names=[...LF.labels,...[...CN.shoals,...CN.currents,...CN.shores,...CN.places].filter(c=>c.n).map(c=>({n:c.n,c:1,k:'sea',p:c.p,d:c.d}))];G.rn=LF.rivers;G.volc=LF.volcanoes;G.seas={...G.seas,'The Outer Cold':[172,852]};delete G.seas['The Narrows'];// labelled at the toll strait, in landforms.json
-const CAPS={hal:G.temples.f,ava:G.temples.n,gar:G.temples.w,aur:G.temples.s,ori:G.temples.e,// ruling 70: each great temple has its realm's capital around it
+const CAPS={hal:G.temples.f,ava:G.temples.n,gar:G.temples.w,aur:G.temples.s,ori:G.temples.e,// ruling 70: each great temple, and the High Church, has its realm's capital around it
  qar:[757,762],por:[427,652]};
 const caps=K.map(q=>{const p=PRV.find(p=>p[0]==q.id&&p[5]);return[q.id,q.n,CAPS[q.id]||[p[3],p[4]]]});
 const RD=JSON.parse(fs.readFileSync(root+'/data/routes.json')),plan=require('./journey.js');const CO=JSON.parse(fs.readFileSync(root+'/data/coasts.json'));
@@ -182,16 +182,16 @@ sub("City</li><li><i style=\"background:repeating-linear-gradient(-45deg",["cap"
 sub("$('#o').innerHTML=out}","{const km=[500,250,100,50,25].find(n=>n/2.5*k<=190)||25,w=km/2.5*k,Y=Hh-16;out+=`<g pointer-events=\"none\"><path d=\"M14,${Y-5}V${Y}H${14+w}V${Y-5}\" fill=\"none\" stroke=\"#06191b\" stroke-width=\"5\"/><path d=\"M14,${Y-5}V${Y}H${14+w}V${Y-5}\" fill=\"none\" stroke=\"#f3f5e9\" stroke-width=\"2\"/><text class=\"t\" x=\"14\" y=\"${Y-10}\" font-size=\"13\">${km} km</text></g>`}\n $('#o').innerHTML=out}");
 cut('<ul class="notes">','</section>',`<ul class="notes">
 <li>One map unit is 2.5 km. The land is about 2,200 km from north to south.</li>
-<li>Hallowmere’s round heart is deliberate. The Fifth Temple shaped it. Its outer edge follows spurs and river valleys.</li>
+<li>Hallowmere’s round heart is deliberate. The High Church shaped it. Its outer edge follows spurs and river valleys.</li>
 <li>The outer sea is cold, stormy and thick with ice. Every realm can keep ships, but most fight on land and few sail far out. That is why the western isles belong to nobody.</li>
 <li>The strip west of Saltgate is contested. Carrick holds the north, and Aurenne the middle and south.</li>
 <li>The middle of the Emberneck, between the customs huts of Aurenne and Qareth, is no man’s land. Other hairline gaps between borders are only the drawing: the nearest realm holds them.</li>
-<li>Each of the five temples has its realm’s capital around it. Qareth’s capital stands on its harbour.</li>
+<li>Each of the four temples, and the High Church, has its realm’s capital around it. Qareth’s capital stands on its harbour.</li>
 <li>Most kingdom and house names outside Avastria are still working names.</li>
 <li>The map tables are four equal wedges around a round Centre table. Kingdoms keep their own borders, so some reach onto two tables.</li>
 <li>The Fell Commune, Ashpeak and Saltgate are placeholder names for unplayed realms. Ironford is occupied, and a facilitator runs it.</li>
-<li>The four cardinal temples sit exactly on the compass points, each the same distance from the Fifth Temple.</li>
-<li>Heights are relative: the sea is 0 and the Fifth Temple 100. They come from a model that makes every river run downhill, and no figure is in metres.</li>
+<li>The four cardinal temples sit exactly on the compass points, each the same distance from the High Church.</li>
+<li>Heights are relative: the sea is 0 and the High Church 100. They come from a model that makes every river run downhill, and no figure is in metres.</li>
 <li>The ring around the world is the Ice Wall. Nobody at the table knows what lies past it.</li></ul>`);
 sub("Absorbs Ashford\\'s lands.'","Absorbs Ashford\\'s lands. Holds the northern end of the contested strip.'");sub("the end of the proper order of the world.'","the end of the proper order of the world. Holds the middle and south of the contested strip, and claims the rest.'");
 // shoals, cliffs, currents and ice, drawn under the land; cliffs on top of it
@@ -263,6 +263,9 @@ sub('<section class="band"><h2>Who controls the water</h2>','<section class="ban
 if(/[^\x00-\x7f]*undefined/.test(pats))throw Error('pattern');
 if(!h.includes("claude:search"))h=h.replace("</title>",()=>"</title>\n<meta name=\"claude:search\" content=\"Interactive fantasy world map of the Four Temples: kingdoms, states, temples, climate, resources, languages, roads and sea lanes. Switch layers, zoom, open a kingdom panel, or pick two places to see the route and travel time. A round world on a dark sea.\">");
 sub('<h2>Where the map is provisional</h2>','<h2>Notes on the map</h2>');
+// the church on the summit is no temple (ruling 78)
+for(const[a,b]of[["f:{n:'Fifth Temple',d:'Dormant, in the Custodians’ mountains. Hallowmere keeps it and the Conclave sits beside it.'","f:{n:'The High Church',d:'At the summit of the world. Five times, long ago, the wrath of the gods went out from it. A few scholars suspect more than wrath, and wonder if it still works.'"],["T.five?'The central temple':","T.five?'Seat of the faith':"]])sub(a,b);
+h=h.replace(/It keeps the dormant Fifth Temple/g,'It keeps the High Church').replace(/The central temple state in/g,'The church state in').replace(/keepers of the dormant Fifth Temple/g,'keepers of the High Church');if(/Fifth Temple|central temple/.test(h))throw Error('the High Church is still called a temple: '+h.match(/.{60}(Fifth Temple|central temple).{40}/)[0]);
 fs.writeFileSync(root+'/maps/four-temples-map-v2.html',h);
 h=h.replace('</body>',()=>fs.readFileSync(root+'/tools/keep-fields.html','utf8').trim()+'</body>');fs.writeFileSync(root+'/maps/four-temples-map-v2.html',h);
 // ---- 9. Checks

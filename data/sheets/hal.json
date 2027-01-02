@@ -1,14 +1,14 @@
 {
  "id": "hal",
  "tagline": "One great mountain, six rivers of ice and a single cart road to the top.",
- "land": "Hallowmere is one round massif, highest in the middle, with the Fifth Temple on the summit. Six glaciers run out from the ice around it, and each feeds a river that leaves the country as soon as it can. Between the glaciers stand bare spurs. Outside them lies a broad ring of highland, cut by steep valleys where nearly everyone lives.",
+ "land": "Hallowmere is one round massif, highest in the middle, with the High Church on the summit. Six glaciers run out from the ice around it, and each feeds a river that leaves the country as soon as it can. Between the glaciers stand bare spurs. Outside them lies a broad ring of highland, cut by steep valleys where nearly everyone lives.",
  "climate": "Cold at every height and season. Western slopes take the rain and the deepest snow, and the snow that never melts reaches lower there. Eastern slopes are dry, bright and windy, and live on meltwater. The pilgrim road needs clearing from autumn to spring, and every household owes some weeks of it.",
  "living": "Mines ring the mountain, and goats graze whatever is too steep to dig. Terraces grow barley, turnips and patience. It is never enough, so winter food comes up the pilgrim road from Porthaven. Tithes arrive the same way and go back down to Calderon's banks. Mule tracks link the outer valleys, but no wheel has survived one.",
  "capital": {
-  "d": "Seat of the Prince-Priest and the Custodians, built round the temple on the summit. The archive has six centuries of treaties and a list of who broke each one."
+  "d": "Seat of the Prince-Priest and the Custodians, built round the High Church. The archive has six centuries of treaties, a list of who broke each one, and one locked room."
  },
  "known": {
-  "Fifth Temple": "Dormant, at the summit of the world. The Custodians sweep the steps daily and write down that nothing happened."
+  "The High Church": "At the summit of the world. Five times, long ago, the wrath of the gods went out from it. A few scholars suspect more than wrath, and wonder if it still works."
  },
  "ports": {},
  "towns": [
@@ -145,7 +145,7 @@
     532,
     466
    ],
-   "d": "Silver for the temple lamps, dug above the last grass. The miners melt snow to drink."
+   "d": "Silver for the lamps of the High Church, dug above the last grass. The miners melt snow to drink."
   },
   {
    "n": "Stillwatch",
@@ -228,7 +228,7 @@
     517,
     372
    ],
-   "d": "Beekeepers on a sunny ledge near the foot of the Thawwater. The wax goes up to the temple and the honey is sold in Thawmarket."
+   "d": "Beekeepers on a sunny ledge near the foot of the Thawwater. The wax goes up to the High Church and the honey is sold in Thawmarket."
   },
   {
    "n": "Kozarnya",
@@ -620,7 +620,7 @@
     484
    ],
    "r": 13,
-   "d": "High empty spurs west of the temple. Nothing grows, and nobody has been told to try."
+   "d": "High empty spurs west of the High Church. Nothing grows, and nobody has been told to try."
   },
   {
    "n": "The Long Valley",
@@ -711,7 +711,7 @@
     478,
     463
    ],
-   "d": "A leaning summit with one shoulder raised. It is said to be waiting for the temple to say something."
+   "d": "A leaning summit with one shoulder raised. It is said to be waiting for the High Church to speak again. Nobody else is."
   },
   {
    "n": "Mount Contrition",

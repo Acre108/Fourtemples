@@ -1,5 +1,5 @@
 // Builds the relative elevation model from the coast, terrain, ranges, passes, lakes and rivers in map-v2.json, data/elevation.json and the sheets.
-// Used by the map and atlas builds and by tools/check-elevation.js. Heights: 0 sea, 100 the summit at the Fifth Temple.
+// Used by the map and atlas builds and by tools/check-elevation.js. Heights: 0 sea, 100 the summit at the High Church.
 const fs=require('fs'),L=require('./sheetlib.js'),N=L.N,NN=N*N,E=JSON.parse(fs.readFileSync(L.root+'/data/elevation.json','utf8'));
 const sheets=Object.fromEntries(L.IDS.map(i=>[i,JSON.parse(fs.readFileSync(L.root+'/data/sheets/'+i+'.json','utf8'))])),hyp=Math.hypot;
 const cell=p=>Math.min(N-1,Math.max(0,Math.floor(p[1])))*N+Math.min(N-1,Math.max(0,Math.floor(p[0]))),D8=[1,-1,N,-N,N+1,N-1,-N+1,-N-1];
@@ -61,4 +61,4 @@ module.exports=()=>{
 if(require.main===module){console.time('model');const M=module.exports();console.timeEnd('model');const f=p=>p.slice(0,2).map(Math.round)+'';
  for(const k of['raised','cut'])for(const a of M.notes[k])console.log(k,a.n,a.by.toFixed(1),f(a.p),L.NAMES[L.realmAt(a.p)]||'');for(const a of M.notes.sinks.sort((a,b)=>b.n-a.n))console.log('sink',f(a.p),'deep',a.by.toFixed(1),'cells',a.n,L.NAMES[L.realmAt(a.p)]||'');
  for(const k of M.lakes)console.log('lake',k.n,'level',k.z.toFixed(1),'raw',k.raw.toFixed(1),k.out?'drains by '+k.out.map(r=>r.n):'closed');for(const r of M.riv.filter(r=>r.main))console.log(r.n.padEnd(14),r.z[0].toFixed(1),'->',r.z.at(-1).toFixed(1),r.to.b===0?'sea':r.to.b?M.lakes[r.to.b-1].n:r.to.r.n);for(const p of E.passes)console.log('pass',p.n,'height',M.H[cell(p.p)].toFixed(1),'crest nearby',(p.crest||0).toFixed(0));
- const P=[['Fifth Temple',[500,500]],['Hallowmere',[500,524]],...M.sheets.hal.towns.map(t=>[t.n,t.p])];console.log(P.map(([n,p])=>n+' '+M.H[cell(p)].toFixed(0)).join(', '))}
+ const P=[['High Church',[500,500]],['Hallowmere',[500,524]],...M.sheets.hal.towns.map(t=>[t.n,t.p])];console.log(P.map(([n,p])=>n+' '+M.H[cell(p)].toFixed(0)).join(', '))}

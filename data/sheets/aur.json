@@ -1,11 +1,11 @@
 {
  "id": "aur",
- "tagline": "Green fields over old fire, with the Southern Temple burning in the middle.",
- "land": "Aurenne is in three parts. The heartland lies between the Sunken Sea and the southern ocean, wooded in the west and open round the temple. The Emberland, across a narrow sound, is black rock and forest under Mount Aurel, tied to Qareth by a neck of land. The third part is the middle and south of the contested strip.",
+ "tagline": "White towns and violet fire on old volcanic ground, round a temple still burning.",
+ "land": "The heartland lies between the Sunken Sea and the southern ocean, wooded in the west and open round the temple. The Emberland, across a narrow sound, is black rock and forest under Mount Aurel, tied to Qareth by a neck of land. The third part is the middle and south of the contested strip. Towns are white and red-tiled on black lava stone, with marble statues by the square and dark towers that burn violet.",
  "climate": "Warm and damp, though the Ice Wall is close. Heat rising from the Underfire keeps frost off the fields and fills the winter with fog. Rain comes from the west and thins out towards Brannoch.",
  "living": "Timber, fish and one real stretch of wheat beside the temple. That wheat needs the Sowing Stone, which has been fading since the Northern Temple fell silent. Black soil under the Emberland grows vines and beans. The rest of the bread comes over the Narrows from Velmont, which Aurenne would rather not discuss.",
  "capital": {
-  "d": "The Sovereign rules, judges and leads prayers here, with the flame burning behind the throne. Processions start at the palace steps and end at the temple."
+  "d": "White marble and dark towers round the Southern Temple, tied together by violet light. The Sovereign rules, judges and leads prayers here. An aqueduct brings the water."
  },
  "known": {
   "Southern Temple": "Lit, and never out of House Aurel's hands. The Sovereign carries the first sheaf in here at harvest."

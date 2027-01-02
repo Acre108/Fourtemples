@@ -1,5 +1,5 @@
-// The five Great Temples: dark machinery at the core, and each realm's own stonework built round it.
-// Western and Southern are lit, so a white slab shines in the shaft; the Northern, Eastern and Fifth are dark.
+// The four Great Temples and the High Church: dark machinery at the core, and each realm's own stonework built round it.
+// Western and Southern are lit, so a white slab shines in the shaft; the Northern, the Eastern and the High Church are dark.
 const X=require('./kit.js'),{W:WT}=require('./arch.js'),{M,T,S,K,hash,DARK,LIT}=X,TAU=6.2832,mod=(a,n)=>((a%n)+n)%n;
 // riveted panels: seams, vents and missing plates. lit adds a few small lamps
 const panel=(pw=11,ph=8,lit=0)=>(s,t,k)=>{const i=Math.floor(s/pw),j=Math.floor(t/ph),a=mod(s,pw),b=mod(t,ph),h=hash(i,j,5);if(a<1||b<1)return k-1.3;if(lit&&hash(i,j,9)>.8&&a>=3&&a<6&&b>=3&&b<5)return 1000+LIT;if(h>.84)return 1000+DARK;if(h>.66&&b>2&&b<ph-1)return k-(mod(s,2)<1?1.6:0);return k+(h-.4)*.9};
@@ -58,7 +58,7 @@ module.exports=(kit,u0,v0,z0)=>{
    const top=t+1.2+2.1*.86*Math.sin(1.3);band(.34,.62,top-.05,.16,M.basalt,M.slate,16,girder);mast(.32,.14,top,top+1.3,3,4,.06,M.slate,.6);next();kit.prism(kit.ring(u0,v0,.3,8),z0+top+1.3,z0+top+1.42,M.slate,null,M.snow);kit.lathe(u0,v0,z0+top+1.42,[[.22,0],[.26,.2],[.12,.45],[.01,.5]],M.basalt,null,8);
    ang(10).forEach((a,i)=>{const r=3.72,h=i%5==3?1:2.3,[x,y]=at(a,r);next();kit.lathe(x,y,z0-.3,[[.27,0],[.2,h+.3]],M.rock,T.ash,8);kit.prism(kit.ring(x,y,.24,8),z0+h*.55,z0+h*.55+.12,M.basalt);kit.prism(kit.ring(x,y,.23,8),z0+h,z0+h+.1,M.basalt,null,M.snow);if(h>2){next();path(sag(at(a,r,h+.05),at(a,.6,top+.05),.4,9),.038,M.basalt,1.6)}next();path([at(a,r-.1,.12),at(a,2.9,.16),at(a,2.5,t+.1)],.09,M.slate,2.8,pipe)})},lights:[]},
  // Hallowmere: the green dome on a toothed ring, dormant, with towers braced to it by steel arms
- 'Fifth Temple':{r:3.7,h:5.2,draw(){const t=podium(4,3.5,.3,.22,2.1,M.stone,M.snow);stair(3.55,6,t,1.1,M.stone);shaft(2.1,t,0);mast(1,.9,.05,2.3,4,8,.085);drum(.62,.62,.05,2.3,M.basalt,panel(8,8));
+ 'The High Church':{r:3.7,h:5.2,draw(){const t=podium(4,3.5,.3,.22,2.1,M.stone,M.snow);stair(3.55,6,t,1.1,M.stone);shaft(2.1,t,0);mast(1,.9,.05,2.3,4,8,.085);drum(.62,.62,.05,2.3,M.basalt,panel(8,8));
    const A=ang(16,.196),pier=f=>A.forEach(a=>{if((Math.sin(a)>0)!=f)return;const[x,y]=at(a,2.25);next();kit.box(x,y,a,.4,.26,z0+t-.02,z0+t+.85,M.stone,T.ash);kit.box(x,y,a,.48,.34,z0+t+.8,z0+t+.92,M.stone)});pier(false);next();for(const a of ang(8,.1))bar(at(a,2.1,t+.1),at(a,.95,1.5),.09,M.slate,Math.sin(a)>0?3:1.8,girder);pier(true);
    band(1.85,2.45,t+.9,.14,M.stone,M.snow,30);band(1.7,2.16,t+1.04,.26,M.basalt,M.slate,32,panel(6,9));for(const a of ang(26,.05)){next();const[x,y]=at(a,2.24);if(Math.sin(a)>-.75)kit.box(x,y,a,.2,.2,z0+t+1.06,z0+t+1.3,M.slate)}
    dome(1.78,t+1.28,.84,M.copper,{n:16,top:1.3,rib:M.slate,open:(i,j)=>{const a=mod(.1+(i+.5)*TAU/16,TAU);return j>0&&j<4&&(a>1.2&&a<2||a>.1&&a<.6)||hash(i,j,77)>.94},tex:(s,y,k)=>k-(mod(y,6)<1?.8:0)});const top=t+1.28+1.78*.84*Math.sin(1.3);

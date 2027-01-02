@@ -1,0 +1,20 @@
+{
+ "note": "Sworn ties and claims between countries, for the diplomatic view of the pixel map. Nothing here is new: each entry restates the tie given in data/relations.json for that pair, or a holding in data/war.json. In a bond, from is the lesser party and to the greater. real is 0 where the tie survives only on paper. tools/check-relations.js checks it.",
+ "bonds": [
+  {"from":"bra","to":"aur","kind":"Vassal","real":1,"d":"Brannoch holds its crown from Aurenne."},
+  {"from":"car","to":"gar","kind":"Sworn","real":1,"d":"Carrick is sworn to Garrow's king."},
+  {"from":"kess","to":"ava","kind":"Protected","real":1,"d":"Kessmark is under Avastria's protection."},
+  {"from":"iro","to":"ava","kind":"Occupied","real":1,"d":"Ironford is occupied by Avastria."},
+  {"from":"ori","to":"saf","kind":"Vassal on paper","real":0,"d":"Saffrane is Oriel's sovereign on paper."},
+  {"from":"qar","to":"saf","kind":"Vassal by charter","real":0,"d":"Saffrane is Qareth's sovereign by charter. No dues have been paid for six years."},
+  {"from":"fell","to":"ava","kind":"In revolt","real":0,"d":"The Fell Commune is in revolt against Avastria."}
+ ],
+ "claims": [
+  {"by":"aur","on":["vel"],"with":"vel","d":"Aurenne claims Velmont as a province."},
+  {"by":"saf","on":["dun"],"with":"dun","d":"Saffrane claims Dunmere as a rebel province."},
+  {"by":"holt","on":["kess"],"with":"kess","d":"The exiles in Holt claim Kessmark as crown land."},
+  {"by":"holt","on":["ava"],"with":"ava","d":"The exiles in Holt claim Avastria's throne."},
+  {"by":"aur","provinces":["Carrick Far Southwest"],"with":"car","d":"Aurenne claims Carrick's part of the western strip."},
+  {"by":"car","provinces":["Aurenne Northwest","Aurenne West"],"with":"aur","d":"Carrick claims Aurenne's part of the western strip."}
+ ]
+}

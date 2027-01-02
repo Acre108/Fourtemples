@@ -61,7 +61,7 @@
     833,
     703
    ],
-   "d": "Fen village on stilts. The name means among the reeds. Its water comes from inland ponds."
+   "d": "Fen village on stilts. The name means among the reeds. Families who fled Sukhtaneh settled here because water doesn't burn. They drink from inland ponds."
   },
   {
    "n": "Gomrukan",
@@ -405,7 +405,7 @@
     819,
     683
    ],
-   "d": "Rose growers above the lower Tarsin, who water the bushes from wells. The petals are boiled for scent, and May is very pleasant."
+   "d": "Rose growers above the lower Tarsin, who water the bushes from wells. The first came from Sukhtaneh's gardens after the fire. One bush a row is left uncut for the dead."
   },
   {
    "n": "Ternholm",
@@ -874,6 +874,15 @@
   }
  ],
  "marks": [
+  {
+   "n": "Sukhtaneh",
+   "k": "crater",
+   "p": [
+    813,
+    702
+   ],
+   "d": "A rich market city that sold its own pardons, cheaper than the Church's. Hallowmere's fire fell 390 years ago. Traders nearby still quote no prices on a holy day."
+  },
   {
    "n": "The Crownless Bridge",
    "k": "bridge",
